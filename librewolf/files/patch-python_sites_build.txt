@@ -1,4 +1,4 @@
---- python/sites/build.txt.orig	2026-11-25 00:55:24 UTC
+--- python/sites/build.txt.orig	2026-11-04 21:25:27 UTC
 +++ python/sites/build.txt
 @@ -1,6 +1,6 @@ pth:third_party/python/vsdownload
  requires-python:>=3.10
