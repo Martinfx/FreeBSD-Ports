@@ -1,4 +1,4 @@
---- python/sites/mach.txt.orig	2026-10-28 16:23:22 UTC
+--- python/sites/mach.txt.orig	2026-12-07 13:38:33 UTC
 +++ python/sites/mach.txt
 @@ -59,13 +59,14 @@ pth:xpcom/idl-parser
  # glean-sdk may not be installable if a wheel isn't available
