@@ -1,4 +1,4 @@
---- src/base/compiler_specific.h.orig	2026-11-24 12:50:30 UTC
+--- src/base/compiler_specific.h.orig	2026-12-13 22:48:31 UTC
 +++ src/base/compiler_specific.h
 @@ -733,6 +733,7 @@ inline constexpr bool AnalyzerAssumeTrue
  #if __has_cpp_attribute(clang::preserve_most) &&             \

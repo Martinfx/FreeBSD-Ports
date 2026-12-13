@@ -1,4 +1,4 @@
---- src/ui/events/event.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/events/event.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/events/event.cc
 @@ -408,7 +408,7 @@ std::string LocatedEvent::ToString() con
  MouseEvent::MouseEvent(const PlatformEvent& native_event)
@@ -9,7 +9,7 @@
        movement_(GetMouseMovementFromNative(native_event)),
  #endif
        pointer_details_(GetMousePointerDetailsFromNative(native_event)) {
-@@ -664,7 +664,7 @@ std::unique_ptr<Event> MouseWheelEvent::
+@@ -665,7 +665,7 @@ std::unique_ptr<Event> MouseWheelEvent::
    return std::make_unique<MouseWheelEvent>(*this);
  }
  
@@ -18,7 +18,7 @@
  // This value matches Windows, Fuchsia WHEEL_DELTA, and (roughly) Firefox on
  // Linux.
  // static
-@@ -927,7 +927,7 @@ void KeyEvent::InitializeNative() {
+@@ -928,7 +928,7 @@ void KeyEvent::InitializeNative() {
      SetFlags(flags() | EF_IS_REPEAT);
    }
  

@@ -1,4 +1,4 @@
---- src/device/vr/openxr/openxr_graphics_binding.h.orig	2026-11-24 12:50:30 UTC
+--- src/device/vr/openxr/openxr_graphics_binding.h.orig	2026-12-13 22:48:31 UTC
 +++ src/device/vr/openxr/openxr_graphics_binding.h
 @@ -142,7 +142,7 @@ class OpenXrGraphicsBinding {
    // Return if the graphics binding supports multiple XR layers.

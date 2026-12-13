@@ -1,4 +1,4 @@
---- src/components/feature_engagement/public/tracker.h.orig	2026-11-24 12:50:30 UTC
+--- src/components/feature_engagement/public/tracker.h.orig	2026-12-13 22:48:31 UTC
 +++ src/components/feature_engagement/public/tracker.h
 @@ -249,7 +249,7 @@ class Tracker : public KeyedService, pub
      Dismissed(feature);

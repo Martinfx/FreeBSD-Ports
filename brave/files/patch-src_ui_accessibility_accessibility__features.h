@@ -1,6 +1,6 @@
---- src/ui/accessibility/accessibility_features.h.orig	2026-11-24 12:50:30 UTC
+--- src/ui/accessibility/accessibility_features.h.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/accessibility/accessibility_features.h
-@@ -391,7 +391,7 @@ AX_BASE_EXPORT BASE_DECLARE_FEATURE(kMac
+@@ -387,7 +387,7 @@ AX_BASE_EXPORT BASE_DECLARE_FEATURE(kMac
  AX_BASE_EXPORT bool IsMacAccessibilityTextOperationEnabled();
  #endif  // BUILDFLAG(IS_MAC)
  

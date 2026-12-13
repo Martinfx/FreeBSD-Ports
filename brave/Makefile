@@ -1,6 +1,6 @@
 PORTNAME=	brave
 DISTVERSIONPREFIX=	v
-DISTVERSION=	1.100.59
+DISTVERSION=	1.101.63
 TSV=		7.0.2
 CATEGORIES=	www
 MASTER_SITES=	https://commondatastorage.googleapis.com/chromium-browser-official/:chromium \
@@ -39,14 +39,13 @@ ONLY_FOR_ARCHS_REASON=	the Chromium build is only supported on amd64 and aarch64
 # "config.projects.chrome.tag" in src/brave/package.json.  The tarball is
 # Google's official -lite one, the same www/chromium fetches: it leaves out
 # test data and the like, which the brave target does not need.  (Up to 1.99
-# this came from chromium-linux-tarballs, which had not published 158.0.8127.92
-# when 1.100.59 came out.)
-CHROME_VERSION=	158.0.8127.92
+# this came from chromium-linux-tarballs, which publishes only some releases.)
+CHROME_VERSION=	159.0.8154.59
 
 # The FreeBSD patches for the Chromium tree in files/ are the ones of
 # www/chromium, rewritten for the src/ prefix this port unpacks Chromium into
 # and regenerated against the tree as brave-core patches it.  They follow
-# www/chromium 158.0.8127.36.
+# www/chromium 159.0.8154.58.
 #
 # Chromium generates the C++ side of some of its Rust code (web bundles and
 # isolated web apps, private verification tokens, incremental font transfer,
@@ -72,7 +71,7 @@ GH_PROJECT=	brave-browser
 GH_TUPLE=	brave:brave-core:v${DISTVERSION}:core/src/brave \
 		brave-intl:bat-native-tweetnacl:8b424ccf29957fe01c88c36076fd32006a357887:tweetnacl/src/brave/vendor/bat-native-tweetnacl \
 		brave:gn-project-generators:b76e14b162aa0ce40f11920ec94bfc12da29e5d0:gnprojgen/src/brave/vendor/gn-project-generators \
-		brave:web-discovery-project:30044d0f3c3874b7bed05306a1a2243a256310ee:wdp/src/brave/vendor/web-discovery-project \
+		brave:web-discovery-project:a550ae78be8d535ce297d0764732d8e6956343b3:wdp/src/brave/vendor/web-discovery-project \
 		brave-intl:bat-native-bip39wally-core:547a7810333d821e29b8f55126aba031aa0d5fcd:bip39wally/src/brave/third_party/bip39wally-core-native \
 		chfast:ethash:e4a15c3d76dc09392c7efd3e30d84ee3b871e9ce:ethash/src/brave/third_party/ethash/src \
 		bitcoin:bitcoin:8105bce5b384c72cf08b25b7c5343622754e7337:bitcoincore/src/brave/third_party/bitcoin-core/src \
@@ -248,7 +247,8 @@ GN_BASE_ARGS=	target_os="freebsd" target_cpu="${GN_CPU}" \
 		fatal_linker_warnings=false is_clang=true \
 		rust_crubit_root="//third_party/rust-toolchain" \
 		rust_sysroot_absolute="${LOCALBASE}" \
-		treat_warnings_as_errors=false use_allocator_shim=false \
+		treat_warnings_as_errors=false use_alloc_token=false \
+		use_allocator_shim=false \
 		use_custom_libcxx=true use_custom_libunwind=true use_lld=true \
 		use_partition_alloc=true use_partition_alloc_as_malloc=false \
 		use_reclient=false use_remoteexec=false use_siso=false \

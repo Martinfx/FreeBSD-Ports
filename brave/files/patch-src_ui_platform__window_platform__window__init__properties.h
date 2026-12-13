@@ -1,6 +1,6 @@
---- src/ui/platform_window/platform_window_init_properties.h.orig	2026-11-24 12:50:30 UTC
+--- src/ui/platform_window/platform_window_init_properties.h.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/platform_window/platform_window_init_properties.h
-@@ -56,7 +56,7 @@ class WorkspaceExtensionDelegate;
+@@ -55,7 +55,7 @@ class WorkspaceExtensionDelegate;
  class ScenicWindowDelegate;
  #endif
  
@@ -9,7 +9,7 @@
  class X11ExtensionDelegate;
  #endif
  
-@@ -120,7 +120,7 @@ struct COMPONENT_EXPORT(PLATFORM_WINDOW)
+@@ -116,7 +116,7 @@ struct COMPONENT_EXPORT(PLATFORM_WINDOW)
  
    PlatformWindowShadowType shadow_type = PlatformWindowShadowType::kDefault;
  

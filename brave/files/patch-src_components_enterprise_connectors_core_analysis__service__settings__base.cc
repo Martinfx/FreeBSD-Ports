@@ -1,4 +1,4 @@
---- src/components/enterprise/connectors/core/analysis_service_settings_base.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/enterprise/connectors/core/analysis_service_settings_base.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/enterprise/connectors/core/analysis_service_settings_base.cc
 @@ -283,7 +283,7 @@ void AnalysisServiceSettingsBase::ParseV
    const char* verification_key = kKeyWindowsVerification;

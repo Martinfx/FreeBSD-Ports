@@ -1,4 +1,4 @@
---- src/mojo/core/embedder/features.h.orig	2026-11-24 12:50:30 UTC
+--- src/mojo/core/embedder/features.h.orig	2026-12-13 22:48:31 UTC
 +++ src/mojo/core/embedder/features.h
 @@ -14,7 +14,7 @@
  namespace mojo {

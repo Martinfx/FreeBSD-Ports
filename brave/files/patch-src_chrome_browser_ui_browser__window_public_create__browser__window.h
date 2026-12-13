@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/browser_window/public/create_browser_window.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/browser_window/public/create_browser_window.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/browser_window/public/create_browser_window.h
 @@ -185,7 +185,7 @@ struct BrowserWindowCreateParams {
    std::optional<int64_t> display_id;

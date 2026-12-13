@@ -1,6 +1,6 @@
---- src/components/signin/public/base/signin_switches.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/signin/public/base/signin_switches.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/signin/public/base/signin_switches.cc
-@@ -39,7 +39,7 @@ const char kForceFreFeatureShowcaseSteps
+@@ -40,7 +40,7 @@ const char kForceFreFeatureShowcaseSteps
  #endif  // BUILDFLAG(ENABLE_DICE_SUPPORT)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -9,7 +9,7 @@
  // Feature param to pass probability for identity surveys.
  constexpr char kHatsSurveyProbabilityName[] = "probability";
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) ||
-@@ -74,7 +74,7 @@ BASE_FEATURE(kAiSubscriptionAvatarRingFo
+@@ -81,7 +81,7 @@ BASE_FEATURE(kAiSubscriptionAvatarRingFo
  BASE_FEATURE(kAvoidAutoTriggerListAccountsOnStale,
               base::FEATURE_DISABLED_BY_DEFAULT);
  
@@ -18,7 +18,7 @@
  BASE_FEATURE(kBeforeFirstRunDesktopRefreshSurvey,
               base::FEATURE_DISABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-@@ -145,7 +145,7 @@ BASE_FEATURE_PARAM(double,
+@@ -152,7 +152,7 @@ BASE_FEATURE_PARAM(double,
                     1.0);
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -27,7 +27,7 @@
  constexpr double kMediumSurveyProbability = 0.08;
  constexpr double kLowSurveyProbability = 0.008;
  BASE_FEATURE(kChromeIdentitySurveyAddressBubbleSignin,
-@@ -237,7 +237,7 @@ BASE_FEATURE_PARAM(
+@@ -244,7 +244,7 @@ BASE_FEATURE_PARAM(
      kMediumSurveyProbability);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
@@ -36,7 +36,7 @@
  BASE_FEATURE(kChromeIdentitySurveyLaunchWithDelay,
               base::FEATURE_ENABLED_BY_DEFAULT);
  BASE_FEATURE_PARAM(base::TimeDelta,
-@@ -262,7 +262,7 @@ const base::FeatureParam<std::string> kC
+@@ -269,7 +269,7 @@ const base::FeatureParam<std::string> kC
  BASE_FEATURE(kCrossDeviceSigninDismissModals, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_IOS)
  
@@ -45,8 +45,8 @@
  BASE_FEATURE(kCrossDeviceSigninFromDesktop, base::FEATURE_ENABLED_BY_DEFAULT);
  const base::FeatureParam<std::string> kCrossDeviceSigninFromDesktopUrl{
      &kCrossDeviceSigninFromDesktop, "url",
-@@ -284,7 +284,7 @@ BASE_FEATURE(kDiceHeaderVersion2, base::
- BASE_FEATURE(kDiceLinkedAccounts, base::FEATURE_DISABLED_BY_DEFAULT);
+@@ -298,7 +298,7 @@ BASE_FEATURE(kDiceInterceptSanitizeGaiaU
+ BASE_FEATURE(kDiceLinkedAccounts, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(ENABLE_DICE_SUPPORT)
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
@@ -54,7 +54,7 @@
  BASE_FEATURE(kDisableFirstRunAnimationsForTesting,
               base::FEATURE_DISABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-@@ -663,7 +663,7 @@ const base::FeatureParam<base::TimeDelta
+@@ -689,7 +689,7 @@ const base::FeatureParam<base::TimeDelta
          base::Hours(8)};
  #endif
  
@@ -63,7 +63,7 @@
  BASE_FEATURE(kEnterpriseSigninDialogsRefresh,
               base::FEATURE_DISABLED_BY_DEFAULT);
  bool IsEnterpriseSigninDialogsRefreshEnabled(
-@@ -686,7 +686,7 @@ BASE_FEATURE(kFetchAccountCapabilitiesOn
+@@ -712,7 +712,7 @@ BASE_FEATURE(kFetchAccountCapabilitiesOn
  #endif
  );
  
@@ -72,7 +72,7 @@
  #if BUILDFLAG(IS_WIN)
  BASE_FEATURE(kFirstRunDesktopChoiceScreenRefresh,
               base::FEATURE_ENABLED_BY_DEFAULT);
-@@ -696,7 +696,7 @@ BASE_FEATURE(kFirstRunDesktopChoiceScree
+@@ -722,7 +722,7 @@ BASE_FEATURE(kFirstRunDesktopChoiceScree
  #endif
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
@@ -81,7 +81,7 @@
  #if BUILDFLAG(IS_WIN)
  BASE_OVERRIDDEN_FEATURE(kFirstRunDesktopRefresh, base::FEATURE_DISABLED_BY_DEFAULT);
  #else
-@@ -711,11 +711,11 @@ bool IsFirstRunDesktopRefreshEnabled(boo
+@@ -737,11 +737,11 @@ bool IsFirstRunDesktopRefreshEnabled(boo
  }
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
@@ -95,7 +95,7 @@
  BASE_FEATURE(kFirstRunDesktopRevamp, base::FEATURE_DISABLED_BY_DEFAULT);
  bool IsFirstRunDesktopRevampEnabled(bool is_in_search_engine_choice_region) {
    return IsFirstRunDesktopRefreshEnabled(is_in_search_engine_choice_region) &&
-@@ -723,20 +723,20 @@ bool IsFirstRunDesktopRevampEnabled(bool
+@@ -749,16 +749,16 @@ bool IsFirstRunDesktopRevampEnabled(bool
  }
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
@@ -115,12 +115,7 @@
  BASE_FEATURE(kFirstRunDesktopRevampSurvey, base::FEATURE_DISABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
--#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-+#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
- BASE_FEATURE(kFirstRunFeatureShowcaseGeminiStep,
-              base::FEATURE_DISABLED_BY_DEFAULT);
- #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-@@ -826,7 +826,7 @@ BASE_FEATURE(kOpenSystemAccountSettingsD
+@@ -844,7 +844,7 @@ BASE_FEATURE(kOpenSystemAccountSettingsD
               base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -129,7 +124,7 @@
  BASE_FEATURE(kPreFirstRunDesktopRefresh, base::FEATURE_DISABLED_BY_DEFAULT);
  bool IsPreFirstRunDesktopRefreshEnabled() {
    return base::FeatureList::IsEnabled(kFirstRunDesktopRefresh) &&
-@@ -836,17 +836,17 @@ bool IsPreFirstRunDesktopRefreshEnabled(
+@@ -854,17 +854,17 @@ bool IsPreFirstRunDesktopRefreshEnabled(
  }
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
@@ -150,7 +145,7 @@
  BASE_FEATURE(kProfileCreationDeclineSigninCTAExperiment,
               base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-@@ -894,7 +894,7 @@ BASE_FEATURE(kSigninInterceptGraphicUpda
+@@ -919,7 +919,7 @@ BASE_FEATURE(kSigninInterceptGraphicUpda
  BASE_OVERRIDDEN_FEATURE(kSigninLevelUpButton, base::FEATURE_DISABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -159,7 +154,7 @@
  BASE_FEATURE(kSignInPromoMaterialNextUI, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
-@@ -961,7 +961,7 @@ BASE_FEATURE(kStableDeviceId, base::FEAT
+@@ -986,7 +986,7 @@ BASE_FEATURE(kStableDeviceId, base::FEAT
  BASE_FEATURE(kSupportAddSessionEmailPrefill, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif
  

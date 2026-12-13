@@ -1,4 +1,4 @@
---- src/ui/ozone/platform/headless/headless_surface_factory.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/ozone/platform/headless/headless_surface_factory.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/ozone/platform/headless/headless_surface_factory.cc
 @@ -35,7 +35,7 @@
  #include "ui/ozone/platform/headless/headless_window_manager.h"

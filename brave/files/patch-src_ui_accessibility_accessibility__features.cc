@@ -1,6 +1,6 @@
---- src/ui/accessibility/accessibility_features.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/accessibility/accessibility_features.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/accessibility/accessibility_features.cc
-@@ -467,7 +467,7 @@ bool IsMacAccessibilityTextOperationEnab
+@@ -462,7 +462,7 @@ bool IsMacAccessibilityTextOperationEnab
  }
  #endif  // BUILDFLAG(IS_MAC)
  

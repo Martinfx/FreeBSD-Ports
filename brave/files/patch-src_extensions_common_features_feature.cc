@@ -1,4 +1,4 @@
---- src/extensions/common/features/feature.cc.orig	2026-11-24 12:50:30 UTC
+--- src/extensions/common/features/feature.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/extensions/common/features/feature.cc
 @@ -29,6 +29,8 @@ Feature::Platform Feature::GetCurrentPla
    return WIN_PLATFORM;

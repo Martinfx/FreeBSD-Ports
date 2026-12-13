@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/webui/management/management_ui_constants.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/management/management_ui_constants.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/management/management_ui_constants.h
 @@ -9,7 +9,7 @@
  #include "build/build_config.h"

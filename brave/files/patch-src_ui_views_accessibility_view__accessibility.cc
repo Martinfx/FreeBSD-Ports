@@ -1,6 +1,6 @@
---- src/ui/views/accessibility/view_accessibility.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/views/accessibility/view_accessibility.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/views/accessibility/view_accessibility.cc
-@@ -38,7 +38,7 @@
+@@ -40,7 +40,7 @@
  #include "ui/views/accessibility/view_ax_platform_node_delegate_win.h"
  #elif BUILDFLAG(IS_MAC)
  #include "ui/views/accessibility/view_ax_platform_node_delegate_mac.h"
@@ -9,7 +9,7 @@
  #include "ui/views/accessibility/view_ax_platform_node_delegate_auralinux.h"
  #endif
  
-@@ -108,7 +108,7 @@ std::unique_ptr<ViewAccessibility> ViewA
+@@ -110,7 +110,7 @@ std::unique_ptr<ViewAccessibility> ViewA
    return ViewAXPlatformNodeDelegateWin::CreatePlatformSpecific(view);
  #elif BUILDFLAG(IS_MAC)
    return ViewAXPlatformNodeDelegateMac::CreatePlatformSpecific(view);

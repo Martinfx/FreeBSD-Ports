@@ -1,6 +1,6 @@
---- src/third_party/blink/renderer/modules/webgpu/gpu_canvas_context.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/blink/renderer/modules/webgpu/gpu_canvas_context.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/blink/renderer/modules/webgpu/gpu_canvas_context.cc
-@@ -299,7 +299,7 @@ GPUCanvasContext::PaintRenderingResultsT
+@@ -302,7 +302,7 @@ GPUCanvasContext::PaintRenderingResultsT
  
    scoped_refptr<WebGPUMailboxTexture> front_buffer_texture;
    if (source_buffer == kFrontBuffer) {

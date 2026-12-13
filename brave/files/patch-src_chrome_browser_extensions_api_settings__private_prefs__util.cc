@@ -1,4 +1,4 @@
---- src/chrome/browser/extensions/api/settings_private/prefs_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/extensions/api/settings_private/prefs_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/extensions/api/settings_private/prefs_util.cc
 @@ -247,7 +247,7 @@ const PrefsUtil::TypedPrefMap& PrefsUtil
    (*s_allowlist)[autofill::prefs::kAutofillPaymentCardBenefits] =

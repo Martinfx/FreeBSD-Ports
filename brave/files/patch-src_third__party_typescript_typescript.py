@@ -1,4 +1,4 @@
---- src/third_party/typescript/typescript.py.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/typescript/typescript.py.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/typescript/typescript.py
 @@ -19,6 +19,8 @@ def GetBinaryPath():
    return os_path.normpath(os_path.join(os_path.dirname(__file__), *{

@@ -1,4 +1,4 @@
---- src/brave/browser/misc_metrics/process_misc_metrics.cc.orig	2026-11-24 12:50:30 UTC
+--- src/brave/browser/misc_metrics/process_misc_metrics.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/browser/misc_metrics/process_misc_metrics.cc
 @@ -19,6 +19,7 @@
  #include "components/prefs/pref_change_registrar.h"

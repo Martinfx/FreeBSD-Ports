@@ -1,4 +1,4 @@
---- src/base/memory/reentrancy_guard.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/memory/reentrancy_guard.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/memory/reentrancy_guard.cc
 @@ -9,7 +9,7 @@
  

@@ -1,4 +1,4 @@
---- src/components/viz/test/fake_display_client.h.orig	2026-11-24 12:50:30 UTC
+--- src/components/viz/test/fake_display_client.h.orig	2026-12-13 22:48:31 UTC
 +++ src/components/viz/test/fake_display_client.h
 @@ -36,7 +36,7 @@ class FakeDisplayClient : public mojom::
    void AddChildWindowToBrowser(gpu::SurfaceHandle child_window) override;

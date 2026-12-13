@@ -1,4 +1,4 @@
---- src/components/autofill/core/browser/integrators/autofill_ai/management_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/autofill/core/browser/integrators/autofill_ai/management_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/autofill/core/browser/integrators/autofill_ai/management_util.cc
 @@ -49,7 +49,7 @@ EntityTypeResources GetResourcesForType(
            .section_title_id = IDS_AUTOFILL_AI_DRIVERS_LICENSES_TITLE,

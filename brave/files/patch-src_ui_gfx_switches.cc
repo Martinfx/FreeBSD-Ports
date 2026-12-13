@@ -1,4 +1,4 @@
---- src/ui/gfx/switches.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gfx/switches.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gfx/switches.cc
 @@ -36,7 +36,7 @@ const char kHeadless[] = "headless";
  // See //components/headless/screen_info/README.md for more details.

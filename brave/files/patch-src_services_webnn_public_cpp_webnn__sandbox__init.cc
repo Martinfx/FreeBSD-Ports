@@ -1,6 +1,6 @@
---- src/services/webnn/public/cpp/webnn_sandbox_init.cc.orig	2026-11-24 12:50:30 UTC
+--- src/services/webnn/public/cpp/webnn_sandbox_init.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/services/webnn/public/cpp/webnn_sandbox_init.cc
-@@ -13,7 +13,7 @@
+@@ -14,7 +14,7 @@
  #include "services/webnn/public/cpp/webnn_buildflags.h"
  #include "services/webnn/public/mojom/features.mojom-features.h"
  
@@ -9,7 +9,7 @@
  #include <dlfcn.h>
  #endif
  
-@@ -21,7 +21,7 @@ namespace webnn {
+@@ -22,7 +22,7 @@ namespace webnn {
  
  void PreSandboxWebNNInitialization(bool is_gpu_process) {
  #if BUILDFLAG(WEBNN_USE_WEBGPU_ACCELERATOR) && \
@@ -18,7 +18,7 @@
  #if BUILDFLAG(IS_WIN)
    if (!base::FeatureList::IsEnabled(
            webnn::mojom::features::kWebMachineLearningNeuralNetwork)) {
-@@ -40,7 +40,7 @@ void PreSandboxWebNNInitialization(bool
+@@ -41,7 +41,7 @@ void PreSandboxWebNNInitialization(bool
  
    constexpr base::FilePath::StringViewType kLibraryName =
        FILE_PATH_LITERAL("libLiteRtWebGpuAccelerator.dll");
@@ -27,7 +27,7 @@
    // On Linux, the library is preloaded once in the Zygote process during
    // PreSandboxInit(), allowing all forked renderers to share the library
    // pages via copy-on-write without repeating initialization. The Zygote
-@@ -59,7 +59,7 @@ void PreSandboxWebNNInitialization(bool
+@@ -60,7 +60,7 @@ void PreSandboxWebNNInitialization(bool
  
  #if BUILDFLAG(IS_WIN)
    base::LoadNativeLibrary(library_path, nullptr);

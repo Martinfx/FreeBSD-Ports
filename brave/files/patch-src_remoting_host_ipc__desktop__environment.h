@@ -1,4 +1,4 @@
---- src/remoting/host/ipc_desktop_environment.h.orig	2026-11-24 12:50:30 UTC
+--- src/remoting/host/ipc_desktop_environment.h.orig	2026-12-13 22:48:31 UTC
 +++ src/remoting/host/ipc_desktop_environment.h
 @@ -174,7 +174,7 @@ class IpcDesktopEnvironmentFactory : pub
                                          ErrorCode error_code,

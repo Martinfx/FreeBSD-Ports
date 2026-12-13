@@ -1,4 +1,4 @@
---- src/printing/backend/print_backend_cups_ipp.cc.orig	2026-11-24 12:50:30 UTC
+--- src/printing/backend/print_backend_cups_ipp.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/printing/backend/print_backend_cups_ipp.cc
 @@ -20,7 +20,7 @@
  #include "printing/mojom/print.mojom.h"

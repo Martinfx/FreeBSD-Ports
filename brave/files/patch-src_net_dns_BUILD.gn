@@ -1,4 +1,4 @@
---- src/net/dns/BUILD.gn.orig	2026-11-24 12:50:30 UTC
+--- src/net/dns/BUILD.gn.orig	2026-12-13 22:48:31 UTC
 +++ src/net/dns/BUILD.gn
 @@ -172,7 +172,7 @@ source_set("dns") {
        "dns_config_service_android.cc",
@@ -9,15 +9,15 @@
      sources += [
        "dns_config_service_linux.cc",
        "dns_config_service_linux.h",
-@@ -206,6 +206,7 @@ source_set("dns") {
-   }
+@@ -207,6 +207,7 @@ source_set("dns") {
  
    deps = [ "//net:net_deps" ]
+   deps += brave_net_dns_deps
 +  deps += [ "//services/screen_ai/buildflags" ]
  
    public_deps = [
      ":dns_client",
-@@ -284,6 +285,7 @@ source_set("host_resolver") {
+@@ -285,6 +286,7 @@ source_set("host_resolver") {
    deps = [
      "//net:net_deps",
      "//net/dns/public",
@@ -25,7 +25,7 @@
    ]
    public_deps = [ "//net:net_public_deps" ]
  
-@@ -487,9 +489,9 @@ source_set("tests") {
+@@ -489,9 +491,9 @@ source_set("tests") {
        "mock_dns_platform_android_attempt_delegate.cc",
        "mock_dns_platform_android_attempt_delegate.h",
      ]

@@ -1,4 +1,4 @@
---- src/chrome/browser/browser_features.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/browser_features.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/browser_features.cc
 @@ -59,7 +59,7 @@ BASE_FEATURE(kCertVerificationNetworkTim
  BASE_FEATURE(kClearUserDataUponProfileDestruction,
@@ -9,8 +9,8 @@
  // Enables usage of os_crypt_async::SecretPortalKeyProvider.  Once
  // `kSecretPortalKeyProviderUseForEncryption` is enabled, this flag cannot be
  // disabled without losing data.
-@@ -147,7 +147,7 @@ BASE_FEATURE(kSandboxExternalProtocolBlo
- BASE_FEATURE(kSandboxExternalProtocolBlockedWarning,
+@@ -123,7 +123,7 @@ BASE_FEATURE(kInstallPlatformExperienceH
+ BASE_FEATURE(kRestartNetworkServiceUnsandboxedForFailedLaunch,
               base::FEATURE_ENABLED_BY_DEFAULT);
  
 -#if BUILDFLAG(IS_LINUX)

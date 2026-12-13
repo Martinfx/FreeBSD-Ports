@@ -1,4 +1,4 @@
---- src/components/password_manager/core/browser/password_manual_fallback_flow.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/password_manager/core/browser/password_manual_fallback_flow.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/password_manager/core/browser/password_manual_fallback_flow.cc
 @@ -52,7 +52,7 @@ std::u16string GetUsernameFromLabel(cons
  }

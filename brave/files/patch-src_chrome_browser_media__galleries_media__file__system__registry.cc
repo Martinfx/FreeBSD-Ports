@@ -1,4 +1,4 @@
---- src/chrome/browser/media_galleries/media_file_system_registry.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/media_galleries/media_file_system_registry.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/media_galleries/media_file_system_registry.cc
 @@ -579,7 +579,12 @@ class MediaFileSystemRegistry::MediaFile
  // Constructor in 'private' section because depends on private class definition.

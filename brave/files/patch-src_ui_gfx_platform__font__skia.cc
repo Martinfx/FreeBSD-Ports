@@ -1,4 +1,4 @@
---- src/ui/gfx/platform_font_skia.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gfx/platform_font_skia.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gfx/platform_font_skia.cc
 @@ -29,7 +29,7 @@
  #include "ui/gfx/system_fonts_win.h"

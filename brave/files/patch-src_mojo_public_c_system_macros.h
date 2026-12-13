@@ -1,4 +1,4 @@
---- src/mojo/public/c/system/macros.h.orig	2026-11-24 12:50:30 UTC
+--- src/mojo/public/c/system/macros.h.orig	2026-12-13 22:48:31 UTC
 +++ src/mojo/public/c/system/macros.h
 @@ -10,7 +10,11 @@
  

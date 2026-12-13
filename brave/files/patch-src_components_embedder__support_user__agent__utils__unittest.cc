@@ -1,4 +1,4 @@
---- src/components/embedder_support/user_agent_utils_unittest.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/embedder_support/user_agent_utils_unittest.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/embedder_support/user_agent_utils_unittest.cc
 @@ -157,7 +157,7 @@ class UserAgentUtilsTest : public testin
          "X11; CrOS x86_64 14541.0.0";

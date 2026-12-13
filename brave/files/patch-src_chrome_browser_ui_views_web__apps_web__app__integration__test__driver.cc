@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/views/web_apps/web_app_integration_test_driver.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/web_apps/web_app_integration_test_driver.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/web_apps/web_app_integration_test_driver.cc
 @@ -571,7 +571,7 @@ std::string GetFileExtension(FileExtensi
  }

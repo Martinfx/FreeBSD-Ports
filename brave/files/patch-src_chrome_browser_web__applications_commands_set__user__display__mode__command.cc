@@ -1,4 +1,4 @@
---- src/chrome/browser/web_applications/commands/set_user_display_mode_command.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/web_applications/commands/set_user_display_mode_command.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/web_applications/commands/set_user_display_mode_command.cc
 @@ -60,7 +60,7 @@ void SetUserDisplayModeCommand::StartWit
      // OsIntegrationTestOverride can use the xdg install command to detect

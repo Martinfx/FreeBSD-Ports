@@ -1,4 +1,4 @@
---- src/base/profiler/sampling_profiler_thread_token.h.orig	2026-11-24 12:50:30 UTC
+--- src/base/profiler/sampling_profiler_thread_token.h.orig	2026-12-13 22:48:31 UTC
 +++ src/base/profiler/sampling_profiler_thread_token.h
 @@ -13,7 +13,7 @@
  

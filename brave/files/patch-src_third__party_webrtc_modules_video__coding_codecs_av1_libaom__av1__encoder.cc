@@ -1,4 +1,4 @@
---- src/third_party/webrtc/modules/video_coding/codecs/av1/libaom_av1_encoder.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/webrtc/modules/video_coding/codecs/av1/libaom_av1_encoder.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/webrtc/modules/video_coding/codecs/av1/libaom_av1_encoder.cc
 @@ -68,6 +68,10 @@
  #define AOM_EFLAG_CALCULATE_PSNR (1 << 3)

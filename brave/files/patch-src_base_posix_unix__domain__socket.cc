@@ -1,4 +1,4 @@
---- src/base/posix/unix_domain_socket.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/posix/unix_domain_socket.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/posix/unix_domain_socket.cc
 @@ -16,6 +16,7 @@
  #include "base/files/scoped_file.h"

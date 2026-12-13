@@ -1,4 +1,4 @@
---- src/remoting/host/base/switches.h.orig	2026-11-24 12:50:30 UTC
+--- src/remoting/host/base/switches.h.orig	2026-12-13 22:48:31 UTC
 +++ src/remoting/host/base/switches.h
 @@ -37,13 +37,13 @@ extern const char kProcessTypeRdpDesktop
  extern const char kProcessTypeEvaluateCapability[];

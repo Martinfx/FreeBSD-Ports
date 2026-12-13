@@ -1,6 +1,6 @@
---- src/media/media_options.gni.orig	2026-11-24 12:50:30 UTC
+--- src/media/media_options.gni.orig	2026-12-13 22:48:31 UTC
 +++ src/media/media_options.gni
-@@ -217,12 +217,15 @@ declare_args() {
+@@ -223,12 +223,15 @@ declare_args() {
    # Enables runtime selection of ALSA library for audio.
    use_alsa = false
  

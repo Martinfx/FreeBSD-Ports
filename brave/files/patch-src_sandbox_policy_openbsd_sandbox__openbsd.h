@@ -1,4 +1,4 @@
---- src/sandbox/policy/openbsd/sandbox_openbsd.h.orig	2024-11-14 07:57:23 UTC
+--- src/sandbox/policy/openbsd/sandbox_openbsd.h.orig	2026-12-13 22:48:31 UTC
 +++ src/sandbox/policy/openbsd/sandbox_openbsd.h
 @@ -0,0 +1,280 @@
 +// Copyright (c) 2012 The Chromium Authors. All rights reserved.

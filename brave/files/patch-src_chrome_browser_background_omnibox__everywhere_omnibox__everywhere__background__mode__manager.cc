@@ -1,6 +1,6 @@
---- src/chrome/browser/background/omnibox_everywhere/omnibox_everywhere_background_mode_manager.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/background/omnibox_everywhere/omnibox_everywhere_background_mode_manager.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/background/omnibox_everywhere/omnibox_everywhere_background_mode_manager.cc
-@@ -252,7 +252,7 @@ void OmniboxEverywhereBackgroundModeMana
+@@ -295,7 +295,7 @@ void OmniboxEverywhereBackgroundModeMana
  
  void OmniboxEverywhereBackgroundModeManager::
      UpdateVisibilityOfExitInContextMenu() {
@@ -9,7 +9,7 @@
    if (context_menu_) {
      const bool is_visible = GlobalBrowserCollection::GetInstance()->IsEmpty();
      const std::optional<size_t> index = context_menu_->GetIndexOfCommandId(
-@@ -306,7 +306,7 @@ void OmniboxEverywhereBackgroundModeMana
+@@ -349,7 +349,7 @@ void OmniboxEverywhereBackgroundModeMana
                  l10n_util::GetStringUTF16(
                      IDS_OMNIBOX_EVERYWHERE_STATUS_ICON_MENU_SETTINGS));
  

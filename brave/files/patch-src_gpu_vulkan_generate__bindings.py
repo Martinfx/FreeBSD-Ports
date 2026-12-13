@@ -1,4 +1,4 @@
---- src/gpu/vulkan/generate_bindings.py.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/vulkan/generate_bindings.py.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/vulkan/generate_bindings.py
 @@ -275,7 +275,7 @@ VULKAN_DEVICE_FUNCTIONS = [
      ],

@@ -1,6 +1,6 @@
---- src/chrome/common/webui_url_constants.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/common/webui_url_constants.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/common/webui_url_constants.cc
-@@ -190,7 +190,7 @@ base::span<const base::cstring_view> Chr
+@@ -153,7 +153,7 @@ base::span<const base::cstring_view> Chr
        kChromeUITermsHost,
  #endif
        kChromeUITranslateInternalsHost,
@@ -9,7 +9,7 @@
        kChromeUIUpdaterHost,
  #endif
        kChromeUIUsbInternalsHost,
-@@ -257,17 +257,17 @@ base::span<const base::cstring_view> Chr
+@@ -220,17 +220,17 @@ base::span<const base::cstring_view> Chr
        ash::kChromeUIInternetDetailDialogHost,
  #endif
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \

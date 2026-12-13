@@ -1,4 +1,4 @@
---- src/chrome/browser/page_load_metrics/page_load_metrics_initialize.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/page_load_metrics/page_load_metrics_initialize.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/page_load_metrics/page_load_metrics_initialize.cc
 @@ -83,7 +83,7 @@
  #include "url/gurl.h"

@@ -1,4 +1,4 @@
---- src/components/feed/core/v2/proto_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/feed/core/v2/proto_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/feed/core/v2/proto_util.cc
 @@ -91,8 +91,8 @@ feedwire::Version GetPlatformVersionMess
  

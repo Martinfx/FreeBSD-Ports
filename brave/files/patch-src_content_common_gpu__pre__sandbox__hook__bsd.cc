@@ -1,4 +1,4 @@
---- src/content/common/gpu_pre_sandbox_hook_bsd.cc.orig	2025-09-06 10:01:20 UTC
+--- src/content/common/gpu_pre_sandbox_hook_bsd.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/content/common/gpu_pre_sandbox_hook_bsd.cc
 @@ -0,0 +1,68 @@
 +// Copyright 2023 The Chromium Authors

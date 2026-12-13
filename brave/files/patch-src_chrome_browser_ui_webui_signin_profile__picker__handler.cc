@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/webui/signin/profile_picker_handler.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/signin/profile_picker_handler.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/signin/profile_picker_handler.cc
-@@ -221,7 +221,7 @@ base::DictValue CreateProfileState(const
+@@ -220,7 +220,7 @@ base::DictValue CreateProfileState(const
        IDS_PROFILE_PICKER_PROFILE_CARD_LABEL, local_profile_name);
    if (entry->GetIsManaged() == signin::Tribool::kTrue) {
      profile_entry.Set("avatarBadge", "cr:domain");

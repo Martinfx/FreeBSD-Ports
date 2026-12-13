@@ -1,4 +1,4 @@
---- src/chrome/browser/web_applications/os_integration/web_app_shortcut.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/web_applications/os_integration/web_app_shortcut.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/web_applications/os_integration/web_app_shortcut.cc
 @@ -228,7 +228,7 @@ std::unique_ptr<ShortcutInfo> BuildShort
  

@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/views/compose/compose_dialog_view.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/compose/compose_dialog_view.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/compose/compose_dialog_view.cc
-@@ -160,7 +160,7 @@ void ComposeDialogView::OnBeforeBubbleWi
+@@ -161,7 +161,7 @@ void ComposeDialogView::OnBeforeBubbleWi
      views::Widget::InitParams* params,
      views::Widget* widget) const {
    WebUIBubbleDialogView::OnBeforeBubbleWidgetInit(params, widget);

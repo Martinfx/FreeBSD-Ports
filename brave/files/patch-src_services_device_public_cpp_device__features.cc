@@ -1,6 +1,6 @@
---- src/services/device/public/cpp/device_features.cc.orig	2026-11-24 12:50:30 UTC
+--- src/services/device/public/cpp/device_features.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/services/device/public/cpp/device_features.cc
-@@ -226,11 +226,11 @@ device::mojom::LocationProviderManagerMo
+@@ -226,17 +226,17 @@ device::mojom::LocationProviderManagerMo
  // a USB interface is busy.
  #if BUILDFLAG(IS_ANDROID)
  BASE_FEATURE(kAutomaticUsbDetach, base::FEATURE_ENABLED_BY_DEFAULT);
@@ -14,3 +14,10 @@
  // Controls whether we report the product name (like macOS and Win)
  // over the HID_NAME in the WebHID API.
  BASE_FEATURE(kProductNameOverHidName, base::FEATURE_ENABLED_BY_DEFAULT);
+ #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+ // When running in a Flatpak or Snap sandbox, acquire wake locks through the
+ // org.freedesktop.portal.Inhibit portal before falling back to the session bus
+ // APIs. Can be disabled as a kill switch if needed.

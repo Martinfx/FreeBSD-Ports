@@ -1,4 +1,4 @@
---- src/chrome/common/chrome_paths.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/common/chrome_paths.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/common/chrome_paths.h
 @@ -56,7 +56,7 @@ enum {
                       // to set policies for chrome. This directory

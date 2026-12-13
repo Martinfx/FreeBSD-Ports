@@ -1,4 +1,4 @@
---- src/v8/src/sandbox/sandbox.cc.orig	2026-11-24 12:50:30 UTC
+--- src/v8/src/sandbox/sandbox.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/v8/src/sandbox/sandbox.cc
 @@ -279,7 +279,7 @@ static Address DetermineAddressSpaceLimi
    }

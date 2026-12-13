@@ -1,7 +1,7 @@
---- src/chrome/common/webui_url_constants.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/common/webui_url_constants.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/common/webui_url_constants.h
-@@ -456,12 +456,12 @@ bool IsSystemWebUIHost(std::string_view
- #endif  // BUILDFLAG(IS_CHROMEOS)
+@@ -445,12 +445,12 @@ inline constexpr char kChromeUIWebUIJsEr
+ #endif  // BUILDFLAG(IS_ANDROID)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
 -    BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_DESKTOP_ANDROID)
@@ -15,7 +15,7 @@
  inline constexpr char kChromeUIDefaultBrowserModalURL[] =
      "chrome://default-browser-modal/";
  inline constexpr char kChromeUIDefaultBrowserModalHost[] =
-@@ -484,11 +484,11 @@ inline constexpr char kChromeUILinuxProx
+@@ -473,11 +473,11 @@ inline constexpr char kChromeUILinuxProx
  #endif
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || \

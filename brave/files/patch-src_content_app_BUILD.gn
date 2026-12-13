@@ -1,4 +1,4 @@
---- src/content/app/BUILD.gn.orig	2026-11-24 12:50:30 UTC
+--- src/content/app/BUILD.gn.orig	2026-12-13 22:48:31 UTC
 +++ src/content/app/BUILD.gn
 @@ -81,7 +81,10 @@ source_set("content_main_runner_app") {
             "//third_party/tflite:buildflags",

@@ -1,6 +1,6 @@
---- src/base/files/file_util_unittest.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/files/file_util_unittest.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/files/file_util_unittest.cc
-@@ -4402,7 +4402,7 @@ TEST_F(FileUtilTest, ReadFileToStringWit
+@@ -4417,7 +4417,7 @@ TEST_F(FileUtilTest, ReadFileToStringWit
  }
  #endif  // BUILDFLAG(IS_WIN)
  
@@ -9,7 +9,7 @@
  TEST_F(FileUtilTest, ReadFileToStringWithProcFileSystem) {
    FilePath file_path("/proc/cpuinfo");
    std::string data = "temp";
-@@ -4985,6 +4985,19 @@ TEST_F(FileUtilTest, CreateDirectoryOnly
+@@ -5000,6 +5000,19 @@ TEST_F(FileUtilTest, CreateDirectoryOnly
  
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -29,7 +29,7 @@
  #if BUILDFLAG(IS_WIN) && BUILDFLAG(GOOGLE_CHROME_BRANDING) && \
      defined(ARCH_CPU_32_BITS)
  // TODO(crbug.com/327582285): Re-enable these tests. They may be failing due to
-@@ -5151,7 +5164,7 @@ TEST(FileUtilMultiThreadedTest, MultiThr
+@@ -5166,7 +5179,7 @@ TEST(FileUtilMultiThreadedTest, MultiThr
                  NULL);
  #else
      size_t bytes_written =

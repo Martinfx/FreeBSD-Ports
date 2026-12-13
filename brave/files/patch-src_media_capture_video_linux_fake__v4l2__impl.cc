@@ -1,6 +1,6 @@
---- src/media/capture/video/linux/fake_v4l2_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/media/capture/video/linux/fake_v4l2_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/media/capture/video/linux/fake_v4l2_impl.cc
-@@ -569,7 +569,7 @@ int FakeV4L2Impl::close(int fd) {
+@@ -619,7 +619,7 @@ int FakeV4L2Impl::close(int fd) {
    return kSuccessReturnValue;
  }
  

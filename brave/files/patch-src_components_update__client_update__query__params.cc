@@ -1,4 +1,4 @@
---- src/components/update_client/update_query_params.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/update_client/update_query_params.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/update_client/update_query_params.cc
 @@ -33,7 +33,12 @@ constexpr std::string_view kOs =
      "android";

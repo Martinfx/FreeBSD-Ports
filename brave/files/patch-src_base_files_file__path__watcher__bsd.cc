@@ -1,4 +1,4 @@
---- src/base/files/file_path_watcher_bsd.cc.orig	2022-10-24 13:33:33 UTC
+--- src/base/files/file_path_watcher_bsd.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/files/file_path_watcher_bsd.cc
 @@ -0,0 +1,54 @@
 +// Copyright 2021 The Chromium Authors. All rights reserved.

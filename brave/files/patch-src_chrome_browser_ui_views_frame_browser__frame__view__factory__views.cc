@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/views/frame/browser_frame_view_factory_views.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/frame/browser_frame_view_factory_views.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/frame/browser_frame_view_factory_views.cc
 @@ -16,7 +16,7 @@
  #include "chrome/browser/ui/views/frame/picture_in_picture_browser_frame_view.h"
@@ -15,6 +15,6 @@
  
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
- std::unique_ptr<OpaqueBrowserFrameView> CreateOpaqueBrowserFrameViewLinux(
+ std::unique_ptr<BraveOpaqueBrowserFrameView> CreateOpaqueBrowserFrameViewLinux(
      BrowserWidget* widget,
      BrowserView* browser_view) {

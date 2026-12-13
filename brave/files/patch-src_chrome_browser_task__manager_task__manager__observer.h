@@ -1,4 +1,4 @@
---- src/chrome/browser/task_manager/task_manager_observer.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/task_manager/task_manager_observer.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/task_manager/task_manager_observer.h
 @@ -45,7 +45,7 @@ enum RefreshType {
    // or backgrounded.

@@ -1,4 +1,4 @@
---- src/brave/build/commands/lib/util.ts.orig	2026-11-24 12:50:30 UTC
+--- src/brave/build/commands/lib/util.ts.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/build/commands/lib/util.ts
 @@ -191,7 +191,7 @@ function getAdditionalGenLocation() {
        return 'android_clang_x86'
@@ -9,7 +9,7 @@
      && config.targetArch === 'arm64'
    ) {
      return 'clang_x64_v8_arm64'
-@@ -766,7 +766,10 @@ const util = {
+@@ -747,7 +747,10 @@ const util = {
          }, 10 * 1000)
        }
  
