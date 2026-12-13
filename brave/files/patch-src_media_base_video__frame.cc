@@ -1,4 +1,4 @@
---- src/media/base/video_frame.cc.orig	2026-11-24 12:50:30 UTC
+--- src/media/base/video_frame.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/media/base/video_frame.cc
 @@ -90,7 +90,7 @@ std::string VideoFrame::StorageTypeToStr
        return "OWNED_MEMORY";
@@ -9,7 +9,7 @@
      case VideoFrame::STORAGE_DMABUFS:
        return "DMABUFS";
  #endif
-@@ -515,7 +515,7 @@ scoped_refptr<VideoFrame> VideoFrame::Wr
+@@ -517,7 +517,7 @@ scoped_refptr<VideoFrame> VideoFrame::Wr
          plane_size.width() * VideoFrame::BytesPerElement(*format, plane);
    }
    uint64_t modifier = gfx::NativePixmapHandle::kNoModifier;
@@ -18,7 +18,7 @@
    if (shared_image->GetGpuMemoryBufferType() ==
        gfx::GpuMemoryBufferType::NATIVE_PIXMAP) {
      const auto gmb_handle = shared_image->CloneGpuMemoryBufferHandle();
-@@ -780,7 +780,7 @@ scoped_refptr<VideoFrame> VideoFrame::Wr
+@@ -782,7 +782,7 @@ scoped_refptr<VideoFrame> VideoFrame::Wr
    return frame;
  }
  
@@ -27,7 +27,7 @@
  // static
  scoped_refptr<VideoFrame> VideoFrame::WrapExternalDmabufs(
      const VideoFrameLayout& layout,
-@@ -1515,7 +1515,7 @@ scoped_refptr<gpu::ClientSharedImage> Vi
+@@ -1518,7 +1518,7 @@ scoped_refptr<gpu::ClientSharedImage> Vi
    return wrapped_frame_ ? wrapped_frame_->shared_image() : shared_image_;
  }
  

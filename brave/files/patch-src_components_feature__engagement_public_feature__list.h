@@ -1,6 +1,6 @@
---- src/components/feature_engagement/public/feature_list.h.orig	2026-11-24 12:50:30 UTC
+--- src/components/feature_engagement/public/feature_list.h.orig	2026-12-13 22:48:31 UTC
 +++ src/components/feature_engagement/public/feature_list.h
-@@ -418,7 +418,7 @@ DEFINE_VARIATION_PARAM(kIPHiOSPinMostVis
+@@ -412,7 +412,7 @@ DEFINE_VARIATION_PARAM(kIPHiOSPinMostVis
  #endif  // BUILDFLAG(IS_IOS)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_APPLE) || BUILDFLAG(IS_LINUX) || \
@@ -9,7 +9,7 @@
  #if BUILDFLAG(GOOGLE_CHROME_BRANDING)
  DEFINE_VARIATION_PARAM(kEsbDownloadRowPromoFeature, "EsbDownloadRowPromo");
  #endif
-@@ -588,7 +588,7 @@ DEFINE_VARIATION_PARAM(kIPHTabGroupsShar
+@@ -589,7 +589,7 @@ DEFINE_VARIATION_PARAM(kIPHTabGroupsShar
          // BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_FUCHSIA)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_APPLE) || BUILDFLAG(IS_LINUX) || \
@@ -18,7 +18,7 @@
  DEFINE_VARIATION_PARAM(kIPH_AutofillAmbientAutofillSpiiDisclaimer,
                         "IPH_AutofillAmbientAutofillSpiiDisclaimer");
  DEFINE_VARIATION_PARAM(kIPHAutofillAccountNameEmailSuggestionFeature,
-@@ -634,7 +634,7 @@ DEFINE_VARIATION_PARAM(kIPHGoogleOneOffe
+@@ -635,7 +635,7 @@ DEFINE_VARIATION_PARAM(kIPHGoogleOneOffe
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -27,16 +27,16 @@
  DEFINE_VARIATION_PARAM(kIPHDesktopPWAsLinkCapturingLaunch,
                         "IPH_DesktopPWAsLinkCapturingLaunch");
  DEFINE_VARIATION_PARAM(kIPHDesktopPWAsLinkCapturingLaunchAppInTab,
-@@ -642,7 +642,7 @@ DEFINE_VARIATION_PARAM(kIPHDesktopPWAsLi
+@@ -643,7 +643,7 @@ DEFINE_VARIATION_PARAM(kIPHDesktopPWAsLi
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
          // BUILDFLAG(IS_CHROMEOS)
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
- DEFINE_VARIATION_PARAM(kIPHSignInBenefitsFeature, "IPH_SignInBenefits");
  DEFINE_VARIATION_PARAM(kIPHSupervisedUserProfileSigninFeature,
                         "IPH_SupervisedUserProfileSignin");
-@@ -898,7 +898,7 @@ inline constexpr flags_ui::FeatureEntry:
+ #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
+@@ -892,7 +892,7 @@ inline constexpr flags_ui::FeatureEntry:
          VARIATION_ENTRY(kIPHWhatsNewUpdatedFeature),
  // keep-sorted end
  #elif BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -45,7 +45,7 @@
  #if BUILDFLAG(ENABLE_EXTENSIONS_CORE)
          VARIATION_ENTRY(kIPHExtensionsMenuFeature),
          VARIATION_ENTRY(kIPHExtensionsRequestAccessButtonFeature),
-@@ -986,7 +986,7 @@ inline constexpr flags_ui::FeatureEntry:
+@@ -981,7 +981,7 @@ inline constexpr flags_ui::FeatureEntry:
          // BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_FUCHSIA)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_APPLE) || BUILDFLAG(IS_LINUX) || \
@@ -54,7 +54,7 @@
  // keep-sorted start case=no
          VARIATION_ENTRY(kIPH_AutofillAmbientAutofillSpiiDisclaimer),
          VARIATION_ENTRY(kIPHAutofillAccountNameEmailSuggestionFeature),
-@@ -1013,13 +1013,13 @@ inline constexpr flags_ui::FeatureEntry:
+@@ -1008,13 +1008,13 @@ inline constexpr flags_ui::FeatureEntry:
          VARIATION_ENTRY(kIPHGrowthFramework),
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
@@ -67,6 +67,6 @@
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
-         VARIATION_ENTRY(kIPHSignInBenefitsFeature),
          VARIATION_ENTRY(kIPHSupervisedUserProfileSigninFeature),
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
+ 

@@ -1,6 +1,6 @@
---- src/base/allocator/partition_alloc_features.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/allocator/partition_alloc_features.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/allocator/partition_alloc_features.cc
-@@ -132,7 +132,7 @@ constinit const FeatureParam<std::string
+@@ -138,7 +138,7 @@ constinit const FeatureParam<std::string
      kPartitionAllocSchedulerLoopQuarantineConfig{
          &kPartitionAllocSchedulerLoopQuarantine,
          "PartitionAllocSchedulerLoopQuarantineConfig",

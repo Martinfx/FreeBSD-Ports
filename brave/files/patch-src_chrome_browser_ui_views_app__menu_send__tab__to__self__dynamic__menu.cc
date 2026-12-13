@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/views/app_menu/send_tab_to_self_dynamic_menu.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/app_menu/send_tab_to_self_dynamic_menu.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/app_menu/send_tab_to_self_dynamic_menu.cc
 @@ -103,7 +103,7 @@ bool SendTabToSelfDynamicMenu::ShouldSho
        return base::FeatureList::IsEnabled(

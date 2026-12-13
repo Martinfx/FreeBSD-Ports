@@ -1,6 +1,6 @@
---- src/chrome/browser/sync/chrome_sync_controller_builder.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/sync/chrome_sync_controller_builder.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/sync/chrome_sync_controller_builder.cc
-@@ -337,7 +337,7 @@ ChromeSyncControllerBuilder::Build(synce
+@@ -326,7 +326,7 @@ ChromeSyncControllerBuilder::Build(synce
  #if BUILDFLAG(ENABLE_SPELLCHECK)
      // Chrome prefers OS provided spell checkers where they exist. So only sync
      // the custom dictionary on platforms that typically don't provide one.

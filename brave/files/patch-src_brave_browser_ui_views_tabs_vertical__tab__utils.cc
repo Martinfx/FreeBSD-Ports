@@ -1,4 +1,4 @@
---- src/brave/browser/ui/views/tabs/vertical_tab_utils.cc.orig	2026-11-24 12:50:30 UTC
+--- src/brave/browser/ui/views/tabs/vertical_tab_utils.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/browser/ui/views/tabs/vertical_tab_utils.cc
 @@ -25,7 +25,8 @@ std::pair<int, int> GetLeadingTrailingCa
    // On Mac, frame_view->GetBrowserLayoutParams() gives more wider width than

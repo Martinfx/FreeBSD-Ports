@@ -1,4 +1,4 @@
---- src/gpu/command_buffer/service/shared_image/shared_image_manager.cc.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/command_buffer/service/shared_image/shared_image_manager.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/command_buffer/service/shared_image/shared_image_manager.cc
 @@ -634,7 +634,7 @@ bool SharedImageManager::SupportsScanout
    return true;

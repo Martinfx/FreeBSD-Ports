@@ -1,4 +1,4 @@
---- src/net/cert/ev_root_ca_metadata.h.orig	2026-11-24 12:50:30 UTC
+--- src/net/cert/ev_root_ca_metadata.h.orig	2026-12-13 22:48:31 UTC
 +++ src/net/cert/ev_root_ca_metadata.h
 @@ -17,7 +17,7 @@
  #include "net/cert/x509_certificate.h"

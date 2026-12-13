@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/views/scheduled_restart/scheduled_restart_bubble_controller.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/scheduled_restart/scheduled_restart_bubble_controller.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/scheduled_restart/scheduled_restart_bubble_controller.cc
 @@ -193,7 +193,7 @@ ScheduledRestartBubbleController::GetSch
    if (scheduled_restart_manager_for_testing_) {

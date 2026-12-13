@@ -1,4 +1,4 @@
---- src/ui/gfx/x/generated_protos/shm.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gfx/x/generated_protos/shm.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gfx/x/generated_protos/shm.cc
 @@ -27,6 +27,8 @@
  #include <xcb/xcb.h>

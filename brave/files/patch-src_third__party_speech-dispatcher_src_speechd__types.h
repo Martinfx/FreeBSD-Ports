@@ -1,4 +1,4 @@
---- src/third_party/speech-dispatcher/src/speechd_types.h.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/speech-dispatcher/src/speechd_types.h.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/speech-dispatcher/src/speechd_types.h
 @@ -119,4 +119,139 @@ typedef struct {
  	SPDVoice voice;

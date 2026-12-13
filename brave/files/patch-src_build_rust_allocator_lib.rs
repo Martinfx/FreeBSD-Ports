@@ -1,4 +1,4 @@
---- src/build/rust/allocator/lib.rs.orig	2026-11-24 12:50:30 UTC
+--- src/build/rust/allocator/lib.rs.orig	2026-12-13 22:48:31 UTC
 +++ src/build/rust/allocator/lib.rs
 @@ -115,6 +115,12 @@ mod both_allocators {
          0

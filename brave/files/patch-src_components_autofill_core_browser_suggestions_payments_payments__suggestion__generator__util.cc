@@ -1,6 +1,6 @@
---- src/components/autofill/core/browser/suggestions/payments/payments_suggestion_generator_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/autofill/core/browser/suggestions/payments/payments_suggestion_generator_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/autofill/core/browser/suggestions/payments/payments_suggestion_generator_util.cc
-@@ -1350,7 +1350,7 @@ Suggestion CreateCreditCardSuggestion(
+@@ -1351,7 +1351,7 @@ Suggestion CreateCreditCardSuggestion(
    }
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \

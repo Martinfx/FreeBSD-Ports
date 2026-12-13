@@ -1,4 +1,4 @@
---- src/third_party/speech-dispatcher/libspeechd_version.h.orig	2024-04-19 13:02:56 UTC
+--- src/third_party/speech-dispatcher/libspeechd_version.h.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/speech-dispatcher/libspeechd_version.h
 @@ -0,0 +1,29 @@
 +/*

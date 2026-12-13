@@ -1,4 +1,4 @@
---- src/headless/lib/browser/headless_browser_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/headless/lib/browser/headless_browser_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/headless/lib/browser/headless_browser_impl.cc
 @@ -37,7 +37,7 @@
  #include "components/os_crypt/async/browser/keychain_key_provider.h"

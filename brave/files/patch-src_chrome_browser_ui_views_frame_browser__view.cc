@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/views/frame/browser_view.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/frame/browser_view.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/frame/browser_view.cc
-@@ -2515,7 +2515,7 @@ void BrowserView::ToolbarSizeChanged(boo
+@@ -2556,7 +2556,7 @@ void BrowserView::ToolbarSizeChanged(boo
  }
  
  void BrowserView::TabDraggingStatusChanged(bool is_dragging) {

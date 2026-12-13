@@ -1,4 +1,4 @@
---- src/chrome/browser/supervised_user/classify_url_navigation_throttle.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/supervised_user/classify_url_navigation_throttle.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/supervised_user/classify_url_navigation_throttle.cc
 @@ -45,7 +45,7 @@ namespace supervised_user {
  namespace {

@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/hats/survey_config.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/hats/survey_config.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/hats/survey_config.cc
-@@ -365,7 +365,7 @@ std::vector<hats::SurveyConfig> GetAllSu
+@@ -355,7 +355,7 @@ std::vector<hats::SurveyConfig> GetAllSu
        &features::kHappinessTrackingSurveysForWallpaperSearch,
        kHatsSurveyTriggerWallpaperSearch);
  

@@ -1,4 +1,4 @@
---- src/brave/script/lib/config.py.orig	2026-11-24 12:50:30 UTC
+--- src/brave/script/lib/config.py.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/script/lib/config.py
 @@ -3,13 +3,18 @@ import json
  import os

@@ -1,4 +1,4 @@
---- src/ui/base/cursor/cursor_factory.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/base/cursor/cursor_factory.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/base/cursor/cursor_factory.cc
 @@ -97,7 +97,7 @@ void CursorFactory::ObserveThemeChanges(
    NOTIMPLEMENTED();

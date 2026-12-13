@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/webui/management/management_ui.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/management/management_ui.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/management/management_ui.cc
 @@ -199,7 +199,7 @@ void ManagementUI::GetLocalizedStrings(
         IDS_MANAGEMENT_FILE_TRANSFER_VISIBLE_DATA},

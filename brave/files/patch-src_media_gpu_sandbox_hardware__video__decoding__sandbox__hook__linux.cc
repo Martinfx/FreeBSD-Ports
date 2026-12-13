@@ -1,4 +1,4 @@
---- src/media/gpu/sandbox/hardware_video_decoding_sandbox_hook_linux.cc.orig	2026-11-24 12:50:30 UTC
+--- src/media/gpu/sandbox/hardware_video_decoding_sandbox_hook_linux.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/media/gpu/sandbox/hardware_video_decoding_sandbox_hook_linux.cc
 @@ -18,7 +18,9 @@
  #include "media/gpu/vaapi/vaapi_wrapper.h"

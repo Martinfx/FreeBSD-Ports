@@ -1,4 +1,4 @@
---- src/remoting/host/chromoting_host_services_client.cc.orig	2026-11-24 12:50:30 UTC
+--- src/remoting/host/chromoting_host_services_client.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/remoting/host/chromoting_host_services_client.cc
 @@ -148,7 +148,7 @@ ChromotingHostServicesClient::ParseAgent
  

@@ -1,4 +1,4 @@
---- src/ui/gfx/native_pixmap_handle.h.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gfx/native_pixmap_handle.h.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gfx/native_pixmap_handle.h
 @@ -14,7 +14,7 @@
  #include "build/build_config.h"

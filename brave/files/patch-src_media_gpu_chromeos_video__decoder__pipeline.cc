@@ -1,6 +1,6 @@
---- src/media/gpu/chromeos/video_decoder_pipeline.cc.orig	2026-11-24 12:50:30 UTC
+--- src/media/gpu/chromeos/video_decoder_pipeline.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/media/gpu/chromeos/video_decoder_pipeline.cc
-@@ -720,7 +720,7 @@ void VideoDecoderPipeline::InitializeTas
+@@ -732,7 +732,7 @@ void VideoDecoderPipeline::InitializeTas
        NOTREACHED();
  #endif  // BUILDFLAG(ENABLE_OOP_VIDEO_DECODER)
      } else {
@@ -9,7 +9,7 @@
        if (!main_frame_pool_) {
          get_original_frame_cb = base::NullCallback();
        } else
-@@ -1179,7 +1179,7 @@ VideoDecoderPipeline::PickDecoderOutputF
+@@ -1191,7 +1191,7 @@ VideoDecoderPipeline::PickDecoderOutputF
    }
  #endif
  
@@ -18,7 +18,7 @@
    // Linux: behavior depends on which backend the decoder represents, signaled
    // by whether it supplied a custom allocator.
    if (allocator.has_value()) {
-@@ -1374,7 +1374,7 @@ VideoDecoderPipeline::PickDecoderOutputF
+@@ -1386,7 +1386,7 @@ VideoDecoderPipeline::PickDecoderOutputF
               << " VideoFrames";
      auxiliary_frame_pool_->set_parent_task_runner(decoder_task_runner_);
  

@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/webui/chrome_web_ui_controller_factory.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/chrome_web_ui_controller_factory.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/chrome_web_ui_controller_factory.cc
 @@ -118,17 +118,17 @@
  #endif
@@ -30,7 +30,7 @@
    if (page_url.SchemeIs(webapps::kIsolatedAppScheme)) {
      ReadIsolatedWebAppFaviconsFromDisk(profile, page_url, std::move(callback));
      return;
-@@ -449,7 +449,7 @@ ChromeWebUIControllerFactory::GetFavicon
+@@ -447,7 +447,7 @@ ChromeWebUIControllerFactory::GetFavicon
      return NewTabPageUI::GetFaviconResourceBytes(scale_factor);
    }
  
@@ -39,7 +39,7 @@
    if (page_url.host() == chrome::kChromeUIWhatsNewHost) {
      return WhatsNewUI::GetFaviconResourceBytes(scale_factor);
    }
-@@ -469,7 +469,7 @@ ChromeWebUIControllerFactory::GetFavicon
+@@ -467,7 +467,7 @@ ChromeWebUIControllerFactory::GetFavicon
    }
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \

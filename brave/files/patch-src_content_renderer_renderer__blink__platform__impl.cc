@@ -1,4 +1,4 @@
---- src/content/renderer/renderer_blink_platform_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/content/renderer/renderer_blink_platform_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/content/renderer/renderer_blink_platform_impl.cc
 @@ -124,13 +124,13 @@
  #include "third_party/blink/public/web/win/web_font_rendering.h"

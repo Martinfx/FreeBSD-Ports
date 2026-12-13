@@ -1,4 +1,4 @@
---- src/chrome/common/extensions/extension_constants.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/common/extensions/extension_constants.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/common/extensions/extension_constants.h
 @@ -175,7 +175,7 @@ inline constexpr base::FilePath::CharTyp
  inline constexpr base::FilePath::CharType kNewTabPageExtensionDirName[] =

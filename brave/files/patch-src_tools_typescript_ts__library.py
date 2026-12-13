@@ -1,6 +1,6 @@
---- src/tools/typescript/ts_library.py.orig	2026-11-24 12:50:30 UTC
+--- src/tools/typescript/ts_library.py.orig	2026-12-13 22:48:31 UTC
 +++ src/tools/typescript/ts_library.py
-@@ -341,8 +341,8 @@ def main(argv):
+@@ -347,8 +347,8 @@ def main(argv):
    list_valid, error_msg = validateDefinitionDeps(
      definitions_files, target_path, args.gen_dir, args.root_gen_dir, definitions
    )

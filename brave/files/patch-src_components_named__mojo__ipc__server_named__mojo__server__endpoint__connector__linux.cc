@@ -1,4 +1,4 @@
---- src/components/named_mojo_ipc_server/named_mojo_server_endpoint_connector_linux.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/named_mojo_ipc_server/named_mojo_server_endpoint_connector_linux.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/named_mojo_ipc_server/named_mojo_server_endpoint_connector_linux.cc
 @@ -8,6 +8,10 @@
  #include <sys/stat.h>

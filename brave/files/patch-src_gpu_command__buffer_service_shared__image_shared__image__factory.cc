@@ -1,6 +1,6 @@
---- src/gpu/command_buffer/service/shared_image/shared_image_factory.cc.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/command_buffer/service/shared_image/shared_image_factory.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/command_buffer/service/shared_image/shared_image_factory.cc
-@@ -56,7 +56,7 @@
+@@ -54,7 +54,7 @@
  #include "gpu/command_buffer/service/vulkan_context_provider.h"
  #include "gpu/vulkan/vulkan_device_queue.h"
  
@@ -9,7 +9,7 @@
  #include "gpu/command_buffer/service/shared_image/external_vk_image_backing_factory.h"
  #endif
  
-@@ -206,7 +206,7 @@ const char* SharedImageFactory::GmbTypeT
+@@ -204,7 +204,7 @@ const char* SharedImageFactory::GmbTypeT
      case gfx::IO_SURFACE_BUFFER:
        return "platform";
  #endif
@@ -18,7 +18,7 @@
      case gfx::NATIVE_PIXMAP:
        return "platform";
  #endif
-@@ -379,7 +379,7 @@ SharedImageFactory::SharedImageFactory(
+@@ -373,7 +373,7 @@ SharedImageFactory::SharedImageFactory(
      factories_.push_back(std::move(ozone_factory));
    }
  
@@ -27,7 +27,7 @@
    if (gr_context_type_ == GrContextType::kVulkan
  #if BUILDFLAG(USE_WEBGPU_ON_VULKAN_VIA_GL_INTEROP)
        /* We support GL context for WebGPU gl-vulkan interop (on linux).*/
-@@ -912,7 +912,7 @@ void SharedImageFactory::LogGetFactoryFa
+@@ -906,7 +906,7 @@ void SharedImageFactory::LogGetFactoryFa
    }
  #endif  // BUILDFLAG(IS_ANDROID)
  

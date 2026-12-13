@@ -1,4 +1,4 @@
---- src/net/dns/dns_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/net/dns/dns_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/net/dns/dns_util.cc
 @@ -27,6 +27,8 @@
  #include "net/third_party/uri_template/uri_template.h"

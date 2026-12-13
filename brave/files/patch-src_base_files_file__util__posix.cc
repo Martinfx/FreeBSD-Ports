@@ -1,4 +1,4 @@
---- src/base/files/file_util_posix.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/files/file_util_posix.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/files/file_util_posix.cc
 @@ -1234,6 +1234,7 @@ bool CreateNewTempDirectory(FilePath::St
  bool CreateDirectoryAndGetError(const FilePath& full_path, File::Error* error) {

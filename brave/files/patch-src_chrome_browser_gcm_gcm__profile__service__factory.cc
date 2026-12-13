@@ -1,4 +1,4 @@
---- src/chrome/browser/gcm/gcm_profile_service_factory.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/gcm/gcm_profile_service_factory.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/gcm/gcm_profile_service_factory.cc
 @@ -108,7 +108,7 @@ GCMProfileServiceFactory::ScopedTestingF
  // static

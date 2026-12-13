@@ -1,4 +1,4 @@
---- src/gpu/command_buffer/service/shared_context_state.cc.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/command_buffer/service/shared_context_state.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/command_buffer/service/shared_context_state.cc
 @@ -68,7 +68,7 @@
  #include "gpu/vulkan/vulkan_implementation.h"

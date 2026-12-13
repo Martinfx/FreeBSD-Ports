@@ -1,4 +1,4 @@
---- src/content/public/common/content_switches.h.orig	2026-11-24 12:50:30 UTC
+--- src/content/public/common/content_switches.h.orig	2026-12-13 22:48:31 UTC
 +++ src/content/public/common/content_switches.h
 @@ -108,6 +108,7 @@ CONTENT_EXPORT extern const char kEnable
  CONTENT_EXPORT extern const char kEnableIsolatedWebAppsInRenderer[];

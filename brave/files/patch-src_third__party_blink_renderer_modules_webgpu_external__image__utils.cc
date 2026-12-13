@@ -1,4 +1,4 @@
---- src/third_party/blink/renderer/modules/webgpu/external_image_utils.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/blink/renderer/modules/webgpu/external_image_utils.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/blink/renderer/modules/webgpu/external_image_utils.cc
 @@ -424,7 +424,7 @@ bool CopyStaticImageBitmapToWGPUTexture(
  // on linux platform.

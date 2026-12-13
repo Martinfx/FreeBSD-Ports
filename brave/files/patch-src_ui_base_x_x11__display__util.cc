@@ -1,6 +1,6 @@
---- src/ui/base/x/x11_display_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/base/x/x11_display_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/base/x/x11_display_util.cc
-@@ -248,7 +248,13 @@ float GetDisplayScale(const gfx::Rect& b
+@@ -247,7 +247,13 @@ float GetDisplayScale(const gfx::Rect& b
          RectDistance(geometry.bounds_px, bounds), geometry.scale);
      min_dist_scale = std::min(min_dist_scale, dist_scale);
    }
@@ -15,13 +15,13 @@
  }
  
  gfx::PointF DisplayOriginPxToDip(const display::Display& parent,
-@@ -322,7 +328,8 @@ std::vector<display::Display> BuildDispl
+@@ -323,7 +329,8 @@ std::vector<display::Display> BuildDispl
      size_t* primary_display_index_out) {
-   DCHECK(primary_display_index_out);
+   CHECK(primary_display_index_out, base::NotFatalUntil::M163);
    auto* command_line = base::CommandLine::ForCurrentProcess();
 -  const float primary_scale = display_config.primary_scale;
 +  // Never below 1, see GetDisplayScale().
 +  const float primary_scale = std::max(1.0f, display_config.primary_scale);
  
    auto* connection = x11::Connection::Get();
-   DCHECK(connection->randr_version() >= kMinVersionXrandr);
+   CHECK(connection->randr_version() >= kMinVersionXrandr,

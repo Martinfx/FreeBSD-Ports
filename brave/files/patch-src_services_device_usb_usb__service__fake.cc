@@ -1,4 +1,4 @@
---- src/services/device/usb/usb_service_fake.cc.orig	2026-03-15 17:43:38 UTC
+--- src/services/device/usb/usb_service_fake.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/services/device/usb/usb_service_fake.cc
 @@ -0,0 +1,49 @@
 +// Copyright 2014 The Chromium Authors

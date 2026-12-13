@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/webui/password_manager/notification_cards/relaunch_chrome_banner.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/password_manager/notification_cards/relaunch_chrome_banner.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/password_manager/notification_cards/relaunch_chrome_banner.cc
 @@ -44,7 +44,7 @@ std::u16string RelaunchChromeBanner::Get
    return l10n_util::GetStringUTF16(

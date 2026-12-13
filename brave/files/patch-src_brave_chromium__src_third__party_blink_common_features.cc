@@ -1,4 +1,4 @@
---- src/brave/chromium_src/third_party/blink/common/features.cc.orig	2026-11-24 12:50:30 UTC
+--- src/brave/chromium_src/third_party/blink/common/features.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/chromium_src/third_party/blink/common/features.cc
 @@ -21,7 +21,7 @@ BASE_FEATURE(kRestrictWebSocketsPool, ba
  
@@ -9,17 +9,9 @@
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
               base::FEATURE_DISABLED_BY_DEFAULT
-@@ -48,16 +48,16 @@ BASE_FEATURE(kRestrictEventSourcePool,
+@@ -48,10 +48,10 @@ BASE_FEATURE(kRestrictEventSourcePool,
  #endif
  );
- 
--#if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-+#if BUILDFLAG(IS_MAC) || (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD))
- BASE_FEATURE(kMiddleButtonClickAutoscroll,
-              "MiddelButtonClickAutoscroll",
-              base::FEATURE_DISABLED_BY_DEFAULT);
--#endif  // BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-+#endif  // BUILDFLAG(IS_MAC) || (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD))
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC)
 +#if BUILDFLAG(IS_WIN) || (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)) || BUILDFLAG(IS_MAC)

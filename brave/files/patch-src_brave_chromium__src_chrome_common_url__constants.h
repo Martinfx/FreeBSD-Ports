@@ -1,6 +1,6 @@
---- src/brave/chromium_src/chrome/common/url_constants.h.orig	2026-11-24 12:50:30 UTC
+--- src/brave/chromium_src/chrome/common/url_constants.h.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/chromium_src/chrome/common/url_constants.h
-@@ -688,7 +688,7 @@ inline constexpr char kOutdatedPluginLea
+@@ -678,7 +678,7 @@ inline constexpr char kOutdatedPluginLea
      "360018163151-How-do-I-manage-Flash-audio-video-";
  #endif
  

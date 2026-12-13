@@ -1,4 +1,4 @@
---- src/third_party/dawn/src/utils/platform.h.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/dawn/src/utils/platform.h.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/dawn/src/utils/platform.h
 @@ -60,6 +60,11 @@
  #error "Unsupported Windows platform."

@@ -1,4 +1,4 @@
---- src/media/audio/sndio/sndio_output.h.orig	2022-02-07 13:39:41 UTC
+--- src/media/audio/sndio/sndio_output.h.orig	2026-12-13 22:48:31 UTC
 +++ src/media/audio/sndio/sndio_output.h
 @@ -0,0 +1,88 @@
 +// Copyright (c) 2012 The Chromium Authors. All rights reserved.

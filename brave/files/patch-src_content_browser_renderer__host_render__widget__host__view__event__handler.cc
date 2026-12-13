@@ -1,4 +1,4 @@
---- src/content/browser/renderer_host/render_widget_host_view_event_handler.cc.orig	2026-11-24 12:50:30 UTC
+--- src/content/browser/renderer_host/render_widget_host_view_event_handler.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/content/browser/renderer_host/render_widget_host_view_event_handler.cc
 @@ -704,7 +704,7 @@ bool RenderWidgetHostViewEventHandler::C
    if (event->type() == ui::EventType::kMouseExited) {

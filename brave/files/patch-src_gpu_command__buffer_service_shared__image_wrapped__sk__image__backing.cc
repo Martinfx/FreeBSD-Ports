@@ -1,6 +1,6 @@
---- src/gpu/command_buffer/service/shared_image/wrapped_sk_image_backing.cc.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/command_buffer/service/shared_image/wrapped_sk_image_backing.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/command_buffer/service/shared_image/wrapped_sk_image_backing.cc
-@@ -246,7 +246,7 @@ bool WrappedSkImageBacking::Initialize(c
+@@ -271,7 +271,7 @@ bool WrappedSkImageBacking::Initialize(c
  
      constexpr GrRenderable is_renderable = GrRenderable::kYes;
      constexpr GrProtected is_protected = GrProtected::kNo;

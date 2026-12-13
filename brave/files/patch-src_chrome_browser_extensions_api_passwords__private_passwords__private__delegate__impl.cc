@@ -1,6 +1,6 @@
---- src/chrome/browser/extensions/api/passwords_private/passwords_private_delegate_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/extensions/api/passwords_private/passwords_private_delegate_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/extensions/api/passwords_private/passwords_private_delegate_impl.cc
-@@ -606,7 +606,7 @@ void PasswordsPrivateDelegateImpl::OnFet
+@@ -618,7 +618,7 @@ void PasswordsPrivateDelegateImpl::OnFet
  }
  
  void PasswordsPrivateDelegateImpl::OsReauthTimeoutCall() {

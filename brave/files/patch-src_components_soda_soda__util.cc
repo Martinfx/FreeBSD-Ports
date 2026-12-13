@@ -1,4 +1,4 @@
---- src/components/soda/soda_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/soda/soda_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/soda/soda_util.cc
 @@ -23,7 +23,7 @@
  #include "base/win/windows_version.h"
@@ -14,7 +14,7 @@
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
 -#if BUILDFLAG(IS_LINUX)
-+#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD) 
  bool IsSupportedLinux() {
  #if defined(ARCH_CPU_X86_FAMILY)
    // Check if the CPU has the required instruction set to run the Speech
@@ -23,7 +23,7 @@
  #if BUILDFLAG(IS_CHROMEOS)
    return IsSupportedChromeOS();
 -#elif BUILDFLAG(IS_LINUX)
-+#elif BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
++#elif BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD) 
    return IsSupportedLinux();
  #elif BUILDFLAG(IS_MAC)
    return IsSupportedMac();

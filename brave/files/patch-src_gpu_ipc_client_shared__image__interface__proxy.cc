@@ -1,4 +1,4 @@
---- src/gpu/ipc/client/shared_image_interface_proxy.cc.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/ipc/client/shared_image_interface_proxy.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/ipc/client/shared_image_interface_proxy.cc
 @@ -261,7 +261,7 @@ Mailbox SharedImageInterfaceProxy::Creat
    // TODO(kylechar): Verify buffer_handle works for size+format.

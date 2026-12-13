@@ -1,4 +1,4 @@
---- src/chrome/browser/enterprise/connectors/reporting/realtime_reporting_client.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/enterprise/connectors/reporting/realtime_reporting_client.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/enterprise/connectors/reporting/realtime_reporting_client.cc
 @@ -53,7 +53,7 @@
  #include "base/strings/utf_string_conversions.h"

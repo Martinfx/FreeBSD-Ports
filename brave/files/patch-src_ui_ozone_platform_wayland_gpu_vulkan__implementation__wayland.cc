@@ -1,4 +1,4 @@
---- src/ui/ozone/platform/wayland/gpu/vulkan_implementation_wayland.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/ozone/platform/wayland/gpu/vulkan_implementation_wayland.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/ozone/platform/wayland/gpu/vulkan_implementation_wayland.cc
 @@ -39,7 +39,11 @@ bool VulkanImplementationWayland::Initia
  

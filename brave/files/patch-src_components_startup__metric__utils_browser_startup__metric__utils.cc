@@ -1,6 +1,6 @@
---- src/components/startup_metric_utils/browser/startup_metric_utils.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/startup_metric_utils/browser/startup_metric_utils.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/startup_metric_utils/browser/startup_metric_utils.cc
-@@ -36,11 +36,11 @@
+@@ -35,11 +35,11 @@
  #elif BUILDFLAG(IS_MAC)
  #include <mach/mach.h>
  #include <mach/task.h>
@@ -14,7 +14,7 @@
  namespace {
  
  // These values are taken from the
-@@ -302,7 +302,7 @@ BrowserStartupMetricRecorder::GetHardFau
+@@ -301,7 +301,7 @@ BrowserStartupMetricRecorder::GetHardFau
    }
    return base::saturated_cast<uint32_t>(events_info.pageins);
  }
@@ -23,16 +23,16 @@
  std::optional<uint32_t>
  BrowserStartupMetricRecorder::GetHardFaultCountForCurrentProcess() {
    struct rusage usage;
-@@ -616,7 +616,7 @@ void BrowserStartupMetricRecorder::Recor
+@@ -600,7 +600,7 @@ void BrowserStartupMetricRecorder::Recor
+     return;
    }
    is_first_call = false;
-   RecordBrowserWindowFirstPaintTicks(ticks);
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    // Mirror Startup.BrowserMessageLoopStartHardFault{Count,Bytes} at the first
    // paint checkpoint (using a higher 1M cap for Count to avoid saturation).
    // We record this unconditionally (even if ShouldLogStartupHistogram() is
-@@ -654,7 +654,7 @@ void BrowserStartupMetricRecorder::Recor
+@@ -638,7 +638,7 @@ void BrowserStartupMetricRecorder::Recor
  }
  
  void BrowserStartupMetricRecorder::RecordHardFaultHistogram() {

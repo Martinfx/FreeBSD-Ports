@@ -1,4 +1,4 @@
---- src/chrome/browser/webauthn/password_credential_ui_controller.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/webauthn/password_credential_ui_controller.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/webauthn/password_credential_ui_controller.cc
 @@ -26,7 +26,7 @@ using content::WebContents;
  namespace {

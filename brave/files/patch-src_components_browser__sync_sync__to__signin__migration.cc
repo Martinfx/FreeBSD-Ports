@@ -1,6 +1,6 @@
---- src/components/browser_sync/sync_to_signin_migration.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/browser_sync/sync_to_signin_migration.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/browser_sync/sync_to_signin_migration.cc
-@@ -106,7 +106,7 @@ enum class SyncSetupIncompleteMigrationD
+@@ -111,7 +111,7 @@ enum class SyncSetupIncompleteMigrationD
  // LINT.ThenChange(/tools/metrics/histograms/metadata/sync/enums.xml:SyncSetupIncompleteMigrationDecision)
  #endif  // !BUILDFLAG(IS_CHROMEOS)
  
@@ -9,16 +9,16 @@
  // The state of the Reading List pref migration for a signed-in, non-syncing
  // user, as determined on startup by MaybeFixUpPreviouslyMigratedUser.
  // These values are persisted to logs. Entries should not be renumbered and
-@@ -321,7 +321,7 @@ void UndoSyncToSigninMigration(PrefServi
-       syncer::prefs::internal::kMigrateExtensionsFromLocalToAccount);
+@@ -367,7 +367,7 @@ void DisableOsTypesIfSyncDisabledViaDash
  }
+ #endif  // BUILDFLAG(IS_CHROMEOS)
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
  void RecordReadingListPrefMigrationState(ReadingListPrefMigrationState state) {
    base::UmaHistogramEnumeration(
        "Sync.SyncToSigninMigration.ReadingListPrefMigrationState", state);
-@@ -521,7 +521,7 @@ void MaybeMigrateSyncingUserToSignedInIn
+@@ -568,7 +568,7 @@ void MaybeMigrateSyncingUserToSignedInIn
        UndoSyncToSigninMigration(pref_service);
        return;
      case SyncToSigninMigrationDecision::kDontMigrateNotSyncing:

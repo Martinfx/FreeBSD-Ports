@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/views/frame/layout/browser_view_tabbed_layout_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/frame/layout/browser_view_tabbed_layout_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/frame/layout/browser_view_tabbed_layout_impl.cc
-@@ -386,7 +386,7 @@ int BrowserViewTabbedLayoutImpl::GetHori
+@@ -390,7 +390,7 @@ int BrowserViewTabbedLayoutImpl::GetHori
  }
  
  int BrowserViewTabbedLayoutImpl::GetVerticalTabStripContentOverlap() const {

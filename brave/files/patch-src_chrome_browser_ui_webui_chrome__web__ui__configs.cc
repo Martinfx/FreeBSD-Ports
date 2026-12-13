@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/webui/chrome_web_ui_configs.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/chrome_web_ui_configs.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/chrome_web_ui_configs.cc
 @@ -183,7 +183,7 @@
  #include "chrome/browser/ui/webui/default_browser/visual_guided_setter_ui.h"

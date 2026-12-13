@@ -1,4 +1,4 @@
---- src/services/device/hid/BUILD.gn.orig	2026-11-24 12:50:30 UTC
+--- src/services/device/hid/BUILD.gn.orig	2026-12-13 22:48:31 UTC
 +++ src/services/device/hid/BUILD.gn
 @@ -45,7 +45,26 @@ source_set("hid") {
      "//third_party/protobuf:protobuf_lite",

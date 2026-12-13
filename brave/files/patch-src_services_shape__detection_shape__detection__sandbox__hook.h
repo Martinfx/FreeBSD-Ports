@@ -1,4 +1,4 @@
---- src/services/shape_detection/shape_detection_sandbox_hook.h.orig	2026-11-24 12:50:30 UTC
+--- src/services/shape_detection/shape_detection_sandbox_hook.h.orig	2026-12-13 22:48:31 UTC
 +++ src/services/shape_detection/shape_detection_sandbox_hook.h
 @@ -5,7 +5,13 @@
  #ifndef SERVICES_SHAPE_DETECTION_SHAPE_DETECTION_SANDBOX_HOOK_H_

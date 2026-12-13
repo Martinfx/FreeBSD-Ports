@@ -1,4 +1,4 @@
---- src/gpu/command_buffer/service/shared_context_state.h.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/command_buffer/service/shared_context_state.h.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/command_buffer/service/shared_context_state.h
 @@ -274,7 +274,7 @@ class GPU_GLES2_EXPORT SharedContextStat
    gpu::MemoryTypeTracker* memory_type_tracker() {

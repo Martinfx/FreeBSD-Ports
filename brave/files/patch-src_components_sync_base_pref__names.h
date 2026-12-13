@@ -1,4 +1,4 @@
---- src/components/sync/base/pref_names.h.orig	2026-11-24 12:50:30 UTC
+--- src/components/sync/base/pref_names.h.orig	2026-12-13 22:48:31 UTC
 +++ src/components/sync/base/pref_names.h
 @@ -141,7 +141,7 @@ inline constexpr char kMigrateExtensions
  inline constexpr char kMigrateThemeFromLocalToAccount[] =

@@ -1,4 +1,4 @@
---- src/chrome/browser/diagnostics/diagnostics_writer.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/diagnostics/diagnostics_writer.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/diagnostics/diagnostics_writer.h
 @@ -16,6 +16,8 @@ namespace diagnostics {
  // Console base class used internally.

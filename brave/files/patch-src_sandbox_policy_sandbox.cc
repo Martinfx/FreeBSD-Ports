@@ -1,4 +1,4 @@
---- src/sandbox/policy/sandbox.cc.orig	2026-11-24 12:50:30 UTC
+--- src/sandbox/policy/sandbox.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/sandbox/policy/sandbox.cc
 @@ -22,6 +22,10 @@
  #include "sandbox/policy/linux/sandbox_linux.h"

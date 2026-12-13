@@ -1,4 +1,4 @@
---- src/chrome/updater/configurator.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/updater/configurator.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/updater/configurator.cc
 @@ -95,7 +95,7 @@ Configurator::Configurator(scoped_refptr
          return std::nullopt;

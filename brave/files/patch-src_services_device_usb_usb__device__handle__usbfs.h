@@ -1,4 +1,4 @@
---- src/services/device/usb/usb_device_handle_usbfs.h.orig	2026-11-24 12:50:30 UTC
+--- src/services/device/usb/usb_device_handle_usbfs.h.orig	2026-12-13 22:48:31 UTC
 +++ src/services/device/usb/usb_device_handle_usbfs.h
 @@ -20,7 +20,7 @@
  #include "base/threading/sequence_bound.h"
@@ -17,8 +17,8 @@
 +#if BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    // Detach the interface from a kernel driver before ClaimInterface
    virtual bool DetachInterface(int interface_number,
-                                const CombinedInterfaceInfo& interfaceInfo);
-@@ -251,7 +251,7 @@ class UsbDeviceHandleUsbfs::BlockingTask
+                                const CombinedInterfaceInfo& interfaceInfo,
+@@ -252,7 +252,7 @@ class UsbDeviceHandleUsbfs::BlockingTask
    // Called when |fd_| is writable without blocking.
    void OnFileCanWriteWithoutBlocking();
  
@@ -27,7 +27,7 @@
    // Called from |DetachInterface|.
    std::string GetKernelDriver(int interface_number) const;
  #endif  // BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_LINUX)
-@@ -263,7 +263,7 @@ class UsbDeviceHandleUsbfs::BlockingTask
+@@ -264,7 +264,7 @@ class UsbDeviceHandleUsbfs::BlockingTask
    std::unique_ptr<base::FileDescriptorWatcher::Controller> watch_controller_;
    SEQUENCE_CHECKER(sequence_checker_);
  

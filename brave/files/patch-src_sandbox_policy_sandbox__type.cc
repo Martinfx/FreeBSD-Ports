@@ -1,4 +1,4 @@
---- src/sandbox/policy/sandbox_type.cc.orig	2026-11-24 12:50:30 UTC
+--- src/sandbox/policy/sandbox_type.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/sandbox/policy/sandbox_type.cc
 @@ -13,7 +13,7 @@
  #include "sandbox/policy/mojom/sandbox.mojom.h"

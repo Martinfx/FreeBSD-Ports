@@ -1,4 +1,4 @@
---- src/third_party/blink/renderer/modules/peerconnection/webrtc_audio_renderer_test.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/blink/renderer/modules/peerconnection/webrtc_audio_renderer_test.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/blink/renderer/modules/peerconnection/webrtc_audio_renderer_test.cc
 @@ -414,7 +414,7 @@ TEST_F(WebRtcAudioRendererTest, DISABLED
    SetupRenderer(kDefaultOutputDeviceId);

@@ -1,4 +1,4 @@
---- src/media/gfx/mappable_shared_image_video_frame_pool.cc.orig	2026-11-24 12:50:30 UTC
+--- src/media/gfx/mappable_shared_image_video_frame_pool.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/media/gfx/mappable_shared_image_video_frame_pool.cc
 @@ -674,7 +674,7 @@ void MappableSharedImageVideoFramePool::
    }

@@ -1,4 +1,4 @@
---- src/sandbox/linux/services/libc_interceptor.cc.orig	2026-11-24 12:50:30 UTC
+--- src/sandbox/linux/services/libc_interceptor.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/sandbox/linux/services/libc_interceptor.cc
 @@ -12,7 +12,9 @@
  #include <stddef.h>

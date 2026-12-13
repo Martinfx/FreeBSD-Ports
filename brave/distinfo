@@ -1,6 +1,6 @@
-TIMESTAMP = 1795524883
-SHA256 (chromium-158.0.8127.92-lite.tar.xz) = 2bc790e39f3f242a134b464ffdd2986e17cfe1b5822c38002b5c0e9156d5a7d8
-SIZE (chromium-158.0.8127.92-lite.tar.xz) = 991112624
+TIMESTAMP = 1797202214
+SHA256 (chromium-159.0.8154.59-lite.tar.xz) = 48bfdad6a159fbd4b5525dc3392f91413645cc4f18b5d118491394b6a1dd5aa2
+SIZE (chromium-159.0.8154.59-lite.tar.xz) = 981481792
 SHA256 (microsoft-TypeScript-v7.0.2_GH0.tar.gz) = 8472f284b1465f5c4826a64c88853eccba667446f31a435ed1d0b28d373dbc0b
 SIZE (microsoft-TypeScript-v7.0.2_GH0.tar.gz) = 49788068
 SHA256 (TypeScript-7.0.2-vendor.tar.gz) = 2128fab8682400f0f3c61f567344569b587102ce43accc9e97378fa4d14b6575

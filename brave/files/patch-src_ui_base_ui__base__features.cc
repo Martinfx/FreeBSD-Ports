@@ -1,4 +1,4 @@
---- src/ui/base/ui_base_features.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/base/ui_base_features.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/base/ui_base_features.cc
 @@ -147,7 +147,7 @@ BASE_FEATURE(kWaylandExternalBeginFrameS
               base::FEATURE_DISABLED_BY_DEFAULT);
@@ -36,7 +36,7 @@
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
               base::FEATURE_DISABLED_BY_DEFAULT
-@@ -509,7 +509,7 @@ BASE_FEATURE(kChromeDarkNeutrals26, base
+@@ -521,7 +521,7 @@ BASE_FEATURE(kChromeDarkNeutrals26, base
  
  BASE_FEATURE(kDarkModeSurfaceTokens, base::FEATURE_DISABLED_BY_DEFAULT);
  

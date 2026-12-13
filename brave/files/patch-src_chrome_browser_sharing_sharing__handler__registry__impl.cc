@@ -1,6 +1,6 @@
---- src/chrome/browser/sharing/sharing_handler_registry_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/sharing/sharing_handler_registry_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/sharing/sharing_handler_registry_impl.cc
-@@ -27,7 +27,7 @@
+@@ -29,7 +29,7 @@
  #endif  // BUILDFLAG(IS_ANDROID)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -9,7 +9,7 @@
  #include "chrome/browser/sharing/shared_clipboard/remote_copy_message_handler.h"
  #endif
  
-@@ -80,7 +80,7 @@ SharingHandlerRegistryImpl::SharingHandl
+@@ -82,7 +82,7 @@ SharingHandlerRegistryImpl::SharingHandl
    }
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \

@@ -1,4 +1,4 @@
---- src/device/vr/openxr/openxr_extension_helper.cc.orig	2026-11-24 12:50:30 UTC
+--- src/device/vr/openxr/openxr_extension_helper.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/device/vr/openxr/openxr_extension_helper.cc
 @@ -227,7 +227,7 @@ bool OpenXrExtensionHelper::IsFeatureSup
        return IsExtensionSupported(

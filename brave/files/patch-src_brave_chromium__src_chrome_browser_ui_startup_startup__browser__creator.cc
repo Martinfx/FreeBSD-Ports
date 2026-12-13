@@ -1,6 +1,6 @@
---- src/brave/chromium_src/chrome/browser/ui/startup/startup_browser_creator.cc.orig	2026-11-24 12:50:30 UTC
+--- src/brave/chromium_src/chrome/browser/ui/startup/startup_browser_creator.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/chromium_src/chrome/browser/ui/startup/startup_browser_creator.cc
-@@ -23,7 +23,7 @@
+@@ -25,7 +25,7 @@
  #include "chrome/browser/platform_util.h"
  #include "chrome/browser/profiles/profile_manager.h"
  #include "components/prefs/pref_service.h"
@@ -9,7 +9,7 @@
  #include "chrome/browser/shell_integration_linux.h"
  #endif
  #if BUILDFLAG(IS_MAC)
-@@ -136,7 +136,7 @@ class StartupDialogDelegate : public Bra
+@@ -138,7 +138,7 @@ class StartupDialogDelegate : public Bra
          std::move(callback));
    }
  

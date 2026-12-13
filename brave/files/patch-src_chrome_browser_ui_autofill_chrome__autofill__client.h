@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/autofill/chrome_autofill_client.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/autofill/chrome_autofill_client.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/autofill/chrome_autofill_client.h
-@@ -134,7 +134,7 @@ class ChromeAutofillClient : public Cont
+@@ -141,7 +141,7 @@ class ChromeAutofillClient : public Cont
    ~ChromeAutofillClient() override;
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \

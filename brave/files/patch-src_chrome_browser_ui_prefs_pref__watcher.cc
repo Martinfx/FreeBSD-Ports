@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/prefs/pref_watcher.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/prefs/pref_watcher.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/prefs/pref_watcher.cc
 @@ -40,7 +40,7 @@
  #include "components/browser_ui/accessibility/android/font_size_prefs_android.h"

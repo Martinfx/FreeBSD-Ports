@@ -1,4 +1,4 @@
---- src/third_party/perfetto/src/base/unix_socket.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/perfetto/src/base/unix_socket.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/perfetto/src/base/unix_socket.cc
 @@ -1072,9 +1072,15 @@ void UnixSocket::ReadPeerCredentialsPosi
    ignore_result(peer_gid);

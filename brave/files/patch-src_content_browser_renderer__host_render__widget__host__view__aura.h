@@ -1,4 +1,4 @@
---- src/content/browser/renderer_host/render_widget_host_view_aura.h.orig	2026-11-24 12:50:30 UTC
+--- src/content/browser/renderer_host/render_widget_host_view_aura.h.orig	2026-12-13 22:48:31 UTC
 +++ src/content/browser/renderer_host/render_widget_host_view_aura.h
 @@ -310,7 +310,7 @@ class CONTENT_EXPORT RenderWidgetHostVie
    ukm::SourceId GetClientSourceForMetrics() const override;

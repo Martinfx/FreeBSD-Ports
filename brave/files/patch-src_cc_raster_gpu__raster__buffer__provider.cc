@@ -1,4 +1,4 @@
---- src/cc/raster/gpu_raster_buffer_provider.cc.orig	2026-11-24 12:50:30 UTC
+--- src/cc/raster/gpu_raster_buffer_provider.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/cc/raster/gpu_raster_buffer_provider.cc
 @@ -106,7 +106,7 @@ GpuRasterBufferProvider::GpuRasterBuffer
        pending_raster_queries_(pending_raster_queries),

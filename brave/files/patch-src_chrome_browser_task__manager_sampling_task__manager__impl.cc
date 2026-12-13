@@ -1,6 +1,6 @@
---- src/chrome/browser/task_manager/sampling/task_manager_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/task_manager/sampling/task_manager_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/task_manager/sampling/task_manager_impl.cc
-@@ -233,7 +233,7 @@ void TaskManagerImpl::GetUSERHandles(Tas
+@@ -234,7 +234,7 @@ void TaskManagerImpl::GetUSERHandles(Tas
  }
  
  int TaskManagerImpl::GetOpenFdCount(TaskId task_id) const {

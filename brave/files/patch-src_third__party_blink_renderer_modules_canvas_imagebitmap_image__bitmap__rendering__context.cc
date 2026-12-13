@@ -1,6 +1,6 @@
---- src/third_party/blink/renderer/modules/canvas/imagebitmap/image_bitmap_rendering_context.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/blink/renderer/modules/canvas/imagebitmap/image_bitmap_rendering_context.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/blink/renderer/modules/canvas/imagebitmap/image_bitmap_rendering_context.cc
-@@ -62,7 +62,7 @@ scoped_refptr<StaticBitmapImage> ImageBi
+@@ -61,7 +61,7 @@ scoped_refptr<StaticBitmapImage> ImageBi
      return source;
    }
  
