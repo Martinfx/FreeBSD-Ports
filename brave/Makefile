@@ -216,16 +216,20 @@ GN_BOOTSTRAP_FLAGS=	--no-clean --no-rebuild --skip-generate-buildfiles
 # run through files/redirect_cc.c as a cc_wrapper, which does the same.
 REDIRECT_CC=	${WRKDIR}/redirect_cc
 
-_LEO=		${WRKSRC}/src/brave/node_modules/@brave/leo
+# Brave's design system, which the browser is compiled against: the Skia
+# colour ids and icons come from its tokens/skia and icons-skia.  Up to 1.100
+# it was @brave/leo, taken straight from git and built by pnpm on install;
+# since 1.101 it is @brave/nala from the npm registry, with all of that
+# generated already.
+_NALA=		${WRKSRC}/src/brave/node_modules/@brave/nala
 
-# brave-core takes @brave/leo straight from git, and pnpm prepares such a
-# package by running a "pnpm install" of its own in it and then its "prepare"
-# script, "pnpm run build", which runs further pnpm commands.  pnpm starts all
-# of those through the shell, by name, but corepack only offers pnpm as
-# "corepack pnpm": without a pnpm in PATH the install fails with
-# ERR_PNPM_PREPARE_PACKAGE.  So put one first in PATH, in BINARY_LINKDIR,
-# that is just that.  Like corepack, it follows the packageManager field of
-# the directory it runs in, leo's included.
+# pnpm prepares git dependencies by running a "pnpm install" of its own in
+# them and then their "prepare" script, which runs further pnpm commands.
+# pnpm starts all of those through the shell, by name, but corepack only
+# offers pnpm as "corepack pnpm": without a pnpm in PATH the install fails
+# with ERR_PNPM_PREPARE_PACKAGE.  So put one first in PATH, in
+# BINARY_LINKDIR, that is just that.  Like corepack, it follows the
+# packageManager field of the directory it runs in.
 #
 # brave-core itself names no packageManager, only a range in devEngines
 # (">=11.28.11" in 1.101), and for that corepack takes the newest pnpm there
@@ -233,9 +237,9 @@ _LEO=		${WRKSRC}/src/brave/node_modules/@brave/leo
 # pnpm-workspace.yaml.  files/patch-src_brave_package.json pins it to a
 # release of the pnpm 12 brave-core is used with.
 #
-# The install runs until leo is built rather than only while node_modules is
-# missing, so that a run that failed half way is picked up again instead of
-# leaving a partial node_modules behind for good.
+# The install runs until nala's headers are there rather than only while
+# node_modules is missing, so that a run that failed half way is picked up
+# again instead of leaving a partial node_modules behind for good.
 _PNPM_INSTALL=	${MKDIR} ${BINARY_LINKDIR} && \
 		${PRINTF} '\043!/bin/sh\nexec ${LOCALBASE}/bin/corepack pnpm "$$@"\n' \
 		    > ${BINARY_LINKDIR}/pnpm && \
@@ -689,14 +693,14 @@ pre-configure:
 	cd ${WRKSRC}/src/brave && ${SETENV} ${CONFIGURE_ENV} ${PYTHON_CMD} \
 		build/util/version.py gen ../chrome/VERSION
 
-	@if [ ! -f ${_LEO}/tokens/skia/nala_color_id.h ]; then \
+	@if [ ! -f ${_NALA}/tokens/skia/nala_color_id.h ]; then \
 		${_PNPM_INSTALL}; \
 	fi
 
-	@if [ ! -f ${_LEO}/tokens/skia/nala_color_id.h ]; then \
-		${ECHO_MSG} "===>  @brave/leo has not been built: no ${_LEO}/tokens/skia/nala_color_id.h"; \
-		${ECHO_MSG} "      Run 'corepack pnpm rebuild @brave/leo' in ${WRKSRC}/src/brave,"; \
-		${ECHO_MSG} "      or delete that node_modules and ${WRKDIR}/pnpm and install again."; \
+	@if [ ! -f ${_NALA}/tokens/skia/nala_color_id.h ]; then \
+		${ECHO_MSG} "===>  No ${_NALA}/tokens/skia/nala_color_id.h:"; \
+		${ECHO_MSG} "      the Node modules are incomplete.  Delete ${WRKSRC}/src/brave/node_modules"; \
+		${ECHO_MSG} "      and ${WRKDIR}/pnpm and install again."; \
 		${FALSE}; \
 	fi
 
@@ -769,17 +773,17 @@ do-configure:
 		--args='${GN_ARGS}' out/${BUILDTYPE}
 
 # Builds the NODEMODS distfile.  It has to be made from a finished install and
-# not from the lockfile alone: @brave/leo runs its own npm install and then
-# generates the Skia colour ids and the icon headers the browser is compiled
-# against, so only a complete node_modules is usable offline.  Run this with
+# not from the lockfile alone: pnpm prepares the git dependencies and builds
+# the native addons on install, so only a complete node_modules is usable
+# offline.  Run this with
 # NODEMODS off (the modules are installed by pre-configure), then upload the
 # tarball to NODE_MODULES_SITE and run "make makesum" with NODEMODS on.
 gen-node-modules: patch
-	@if [ ! -f ${_LEO}/tokens/skia/nala_color_id.h ]; then \
+	@if [ ! -f ${_NALA}/tokens/skia/nala_color_id.h ]; then \
 		${_PNPM_INSTALL}; \
 	fi
-	@if [ ! -f ${_LEO}/tokens/skia/nala_color_id.h ]; then \
-		${ECHO_MSG} "===>  @brave/leo has not been built, refusing to pack"; \
+	@if [ ! -f ${_NALA}/tokens/skia/nala_color_id.h ]; then \
+		${ECHO_MSG} "===>  No ${_NALA}/tokens/skia/nala_color_id.h, refusing to pack"; \
 		${ECHO_MSG} "      an incomplete ${NODE_MODULES_DIST}."; \
 		${FALSE}; \
 	fi
