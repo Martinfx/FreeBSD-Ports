@@ -47,7 +47,7 @@ jobs:
           prepare: |
             set -e
             # the latest packages, for a corepack whose default pnpm satisfies
-            # brave-core (pnpm >= 11.11); the repository is "FreeBSD-ports"
+            # brave-core; the repository is "FreeBSD-ports"
             # on 15.x
             R=FreeBSD
             grep -q '^FreeBSD-ports:' /etc/pkg/FreeBSD.conf && R=FreeBSD-ports

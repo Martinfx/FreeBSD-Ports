@@ -227,6 +227,12 @@ _LEO=		${WRKSRC}/src/brave/node_modules/@brave/leo
 # that is just that.  Like corepack, it follows the packageManager field of
 # the directory it runs in, leo's included.
 #
+# brave-core itself names no packageManager, only a range in devEngines
+# (">=11.28.11" in 1.101), and for that corepack takes the newest pnpm there
+# is, pre-releases included: 13.0.0-alpha.0 rejects brave-core's
+# pnpm-workspace.yaml.  files/patch-src_brave_package.json pins it to a
+# release of the pnpm 12 brave-core is used with.
+#
 # The install runs until leo is built rather than only while node_modules is
 # missing, so that a run that failed half way is picked up again instead of
 # leaving a partial node_modules behind for good.
