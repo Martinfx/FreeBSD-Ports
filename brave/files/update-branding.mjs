@@ -18,7 +18,15 @@ if (!commandsDir) {
   process.exit(1)
 }
 
-const config = (await import(`${commandsDir}/lib/config.ts`)).default
+const configModule = await import(`${commandsDir}/lib/config.ts`)
+// Since 1.101 the default export only stands for a config that has to be
+// installed first, which the driver does in a preAction hook of its command
+// line (installConfig() in lib/program.ts).  Install the checkout's config
+// the same way.
+if (configModule.setConfigInstance) {
+  configModule.setConfigInstance(configModule.Config.load())
+}
+const config = configModule.default
 const branding = (await import(`${commandsDir}/lib/branding.js`)).default
 
 // The driver sets these from its command line.  Without a channel the config
