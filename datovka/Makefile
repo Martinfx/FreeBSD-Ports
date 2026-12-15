@@ -1,5 +1,5 @@
 PORTNAME=	datovka
-DISTVERSION=	4.29.1
+DISTVERSION=	4.30.2
 CATEGORIES=	mail
 MASTER_SITES=	https://secure.nic.cz/files/datove_schranky/${DISTVERSION}/
 
