@@ -1,4 +1,4 @@
---- src/ui/accessibility/ax_node.h.orig	2026-11-24 12:50:30 UTC
+--- src/ui/accessibility/ax_node.h.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/accessibility/ax_node.h
 @@ -599,7 +599,7 @@ class AX_EXPORT AXNode final {
    const std::vector<raw_ptr<AXNode, VectorExperimental>>* GetExtraMacNodes()

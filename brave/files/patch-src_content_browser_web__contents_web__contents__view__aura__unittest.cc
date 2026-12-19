@@ -1,6 +1,6 @@
---- src/content/browser/web_contents/web_contents_view_aura_unittest.cc.orig	2026-11-24 12:50:30 UTC
+--- src/content/browser/web_contents/web_contents_view_aura_unittest.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/content/browser/web_contents/web_contents_view_aura_unittest.cc
-@@ -62,7 +62,7 @@
+@@ -66,7 +66,7 @@
  #include "ui/base/dragdrop/os_exchange_data_provider_non_backed.h"
  #endif
  
@@ -8,8 +8,8 @@
 +#if (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)) && BUILDFLAG(SUPPORTS_OZONE_X11)
  #include "ui/base/x/selection_utils.h"
  #include "ui/base/x/x11_os_exchange_data_provider.h"
- #include "ui/gfx/x/atom_cache.h"
-@@ -149,7 +149,7 @@ class TestDragDropClient : public aura::
+ #include "ui/gfx/x/connection.h"
+@@ -152,7 +152,7 @@ class TestDragDropClient : public aura::
      last_source_ = source;
      return DragOperation::kCopy;
    }
@@ -18,7 +18,7 @@
    void UpdateDragImage(const gfx::ImageSkia& image,
                         const gfx::Vector2d& offset) override {}
  #endif
-@@ -338,7 +338,7 @@ TEST_F(WebContentsViewAuraTest, WebConte
+@@ -384,7 +384,7 @@ TEST_F(WebContentsViewAuraTest, WebConte
                               ui::EF_LEFT_MOUSE_BUTTON, 0);
    ui::EventHandler* event_handler = GetView();
    event_handler->OnMouseEvent(&mouse_event);
@@ -27,7 +27,7 @@
    // The web-content is not activated during mouse-press on Linux.
    // See comment in WebContentsViewAura::OnMouseEvent() for more details.
    EXPECT_NE(web_contents(), nullptr);
-@@ -408,7 +408,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
+@@ -454,7 +454,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
    view->OnDragEntered(event);
    ASSERT_NE(nullptr, view->current_drag_data_);
  
@@ -36,7 +36,7 @@
    // By design, Linux implementations return an empty string if file data
    // is also present.
    EXPECT_TRUE(!view->current_drag_data_->text ||
-@@ -448,7 +448,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
+@@ -494,7 +494,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
  
    CheckDropData(view);
  
@@ -45,7 +45,7 @@
    // By design, Linux implementations returns an empty string if file data
    // is also present.
    EXPECT_TRUE(!drop_complete_data_->drop_data.text ||
-@@ -506,7 +506,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
+@@ -552,7 +552,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
    view->OnDragEntered(event);
    ASSERT_NE(nullptr, view->current_drag_data_);
  
@@ -54,7 +54,7 @@
    // By design, Linux implementations return an empty string if file data
    // is also present.
    EXPECT_TRUE(!view->current_drag_data_->text ||
-@@ -538,7 +538,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
+@@ -584,7 +584,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
  
    CheckDropData(view);
  
@@ -63,7 +63,7 @@
    // By design, Linux implementations returns an empty string if file data is
    // also present.
    EXPECT_TRUE(!drop_complete_data_->drop_data.text ||
-@@ -570,7 +570,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
+@@ -616,7 +616,7 @@ TEST_F(WebContentsViewAuraTest, MAYBE_Dr
  
    auto data = std::make_unique<ui::OSExchangeData>();
  

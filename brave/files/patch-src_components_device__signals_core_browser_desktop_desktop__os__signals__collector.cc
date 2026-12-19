@@ -1,4 +1,4 @@
---- src/components/device_signals/core/browser/desktop/desktop_os_signals_collector.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/device_signals/core/browser/desktop/desktop_os_signals_collector.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/device_signals/core/browser/desktop/desktop_os_signals_collector.cc
 @@ -46,7 +46,7 @@ std::unique_ptr<OsSignalsResponse> AddAs
      os_signals_response->disk_encryption = device_signals::GetDiskEncrypted();

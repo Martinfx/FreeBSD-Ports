@@ -1,4 +1,4 @@
---- src/components/viz/service/frame_sinks/root_compositor_frame_sink_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/viz/service/frame_sinks/root_compositor_frame_sink_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/viz/service/frame_sinks/root_compositor_frame_sink_impl.cc
 @@ -144,7 +144,7 @@ RootCompositorFrameSinkImpl::Create(
    output_surface->SetNeedsSwapSizeNotifications(

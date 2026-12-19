@@ -1,6 +1,6 @@
---- src/third_party/vulkan-loader/src/loader/vk_loader_platform.c.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/vulkan-loader/src/loader/vk_loader_platform.c.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/vulkan-loader/src/loader/vk_loader_platform.c
-@@ -133,7 +133,29 @@ char *loader_platform_executable_path(co
+@@ -133,7 +133,29 @@ char* loader_platform_executable_path(co
  
      return buffer;
  }
@@ -28,6 +28,6 @@
 +    return buffer;
 +}
 +#elif defined(__Fuchsia__)
- char *loader_platform_executable_path(const struct loader_instance *inst, bool *oom) {
+ char* loader_platform_executable_path(const struct loader_instance* inst, bool* oom) {
      (void)inst;
      (void)oom;

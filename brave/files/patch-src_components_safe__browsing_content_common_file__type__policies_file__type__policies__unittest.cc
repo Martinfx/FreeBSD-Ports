@@ -1,5 +1,5 @@
---- src/components/safe_browsing/content/common/file_type_policies_unittest.cc.orig	2026-11-24 12:50:30 UTC
-+++ src/components/safe_browsing/content/common/file_type_policies_unittest.cc
+--- src/components/safe_browsing/content/common/file_type_policies/file_type_policies_unittest.cc.orig	2026-12-13 22:48:31 UTC
++++ src/components/safe_browsing/content/common/file_type_policies/file_type_policies_unittest.cc
 @@ -146,7 +146,7 @@ TEST_F(FileTypePoliciesTest, UnpackResou
    EXPECT_EQ(142, file_type.uma_value());
    EXPECT_FALSE(file_type.is_archive());

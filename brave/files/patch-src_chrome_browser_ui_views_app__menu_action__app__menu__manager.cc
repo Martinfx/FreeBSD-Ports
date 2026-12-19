@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/views/app_menu/action_app_menu_manager.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/app_menu/action_app_menu_manager.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/app_menu/action_app_menu_manager.cc
 @@ -40,7 +40,7 @@
  #include "chrome/browser/ui/tabs/tab_strip_model.h"
@@ -9,7 +9,7 @@
  #include "chrome/browser/global_features.h"
  #include "chrome/browser/lifetime/scheduled_restart_manager.h"
  #endif
-@@ -552,7 +552,7 @@ void ActionAppMenuManager::AddNotificati
+@@ -571,7 +571,7 @@ void ActionAppMenuManager::AddNotificati
                  kActionUpgradeDialog,
                  {.minor_text =
                       AppMenuModel::GetUpgradeDialogSubstringText()})) {

@@ -1,14 +1,14 @@
---- src/ui/ozone/platform/wayland/host/wayland_clipboard.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/ozone/platform/wayland/host/wayland_clipboard.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/ozone/platform/wayland/host/wayland_clipboard.cc
-@@ -35,7 +35,7 @@
+@@ -36,7 +36,7 @@
  #include "ui/ozone/platform/wayland/host/zwp_primary_selection_device_manager.h"
  #include "ui/ozone/public/platform_clipboard.h"
  
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
- #include "base/strings/string_util.h"
  #include "ui/base/clipboard/clipboard_util_linux.h"
  #include "ui/ozone/platform/wayland/host/wayland_exchange_data_provider.h"
+ #endif
 @@ -107,7 +107,7 @@ class ClipboardImpl final : public Clipb
  
    void ReadFileTransfer(
@@ -27,7 +27,7 @@
      if (offered_data_.contains(ui::kMimeTypeUriList)) {
        if (!offered_data_.contains(ui::kMimeTypePortalFileTransfer)) {
          mime_types.push_back(ui::kMimeTypePortalFileTransfer);
-@@ -221,7 +221,7 @@ class ClipboardImpl final : public Clipb
+@@ -229,7 +229,7 @@ class ClipboardImpl final : public Clipb
      NotifyClipboardChanged();
    }
  
@@ -36,7 +36,7 @@
    void OnPortalKeyRead(ui::PlatformClipboard::RequestDataClosure callback,
                         const ui::PlatformClipboard::Data& data) {
      if (!data) {
-@@ -283,7 +283,7 @@ class ClipboardImpl final : public Clipb
+@@ -291,7 +291,7 @@ class ClipboardImpl final : public Clipb
        DataSource* source,
        const std::string& mime_type,
        typename DataSource::Delegate::ContentCallback callback) override {

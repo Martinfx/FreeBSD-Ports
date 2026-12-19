@@ -1,4 +1,4 @@
---- src/chrome/browser/web_applications/os_integration/os_integration_manager.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/web_applications/os_integration/os_integration_manager.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/web_applications/os_integration/os_integration_manager.cc
 @@ -688,7 +688,7 @@ std::unique_ptr<ShortcutInfo> OsIntegrat
      }

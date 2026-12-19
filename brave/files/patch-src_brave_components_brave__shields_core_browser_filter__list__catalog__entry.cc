@@ -1,4 +1,4 @@
---- src/brave/components/brave_shields/core/browser/filter_list_catalog_entry.cc.orig	2026-11-24 12:50:30 UTC
+--- src/brave/components/brave_shields/core/browser/filter_list_catalog_entry.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/components/brave_shields/core/browser/filter_list_catalog_entry.cc
 @@ -80,7 +80,12 @@ bool GetUint8(const base::Value* value,
    }

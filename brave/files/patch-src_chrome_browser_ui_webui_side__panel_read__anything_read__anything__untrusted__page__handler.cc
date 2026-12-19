@@ -1,15 +1,15 @@
---- src/chrome/browser/ui/webui/side_panel/read_anything/read_anything_untrusted_page_handler.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/side_panel/read_anything/read_anything_untrusted_page_handler.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/side_panel/read_anything/read_anything_untrusted_page_handler.cc
-@@ -192,7 +192,7 @@ constexpr int PDF_LOAD_DELAY_MS = 1000;
- // Prefix definition for logging.
- constexpr char kReadAnythingPrefix[] = "Read Anything";
+@@ -204,7 +204,7 @@ constexpr char kReadAnythingPrefix[] = "
+ // Category tag for feedback reports submitted from Reading Mode.
+ constexpr char kFeedbackCategoryTag[] = "reading_mode";
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
  // chrome://whats-new renders its content in a single https://www.google.com
  // child frame (see the frame-src CSP in WhatsNewUI). Reading mode distills that
  // frame directly.
-@@ -331,7 +331,7 @@ bool IsSameOriginSubframe(content::Rende
+@@ -372,7 +372,7 @@ bool IsSameOriginSubframe(content::Rende
  // chrome://whats-new only exists on Windows, Mac and Linux.
  bool IsWhatsNewEmbeddedContentFrame(content::RenderFrameHost* rfh,
                                      content::RenderFrameHost* main_frame) {

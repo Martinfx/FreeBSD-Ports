@@ -1,4 +1,4 @@
---- src/ui/gfx/canvas_skia.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gfx/canvas_skia.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gfx/canvas_skia.cc
 @@ -219,7 +219,7 @@ void Canvas::DrawStringRectWithFlags(std
      Range range = StripAcceleratorChars(flags, &adjusted_text);

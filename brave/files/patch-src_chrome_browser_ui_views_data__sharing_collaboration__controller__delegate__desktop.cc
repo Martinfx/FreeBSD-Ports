@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/views/data_sharing/collaboration_controller_delegate_desktop.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/data_sharing/collaboration_controller_delegate_desktop.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/data_sharing/collaboration_controller_delegate_desktop.cc
 @@ -99,7 +99,7 @@ DialogText GetPromptDialogTextFromStatus
        break;

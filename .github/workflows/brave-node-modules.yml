@@ -47,7 +47,7 @@ jobs:
           prepare: |
             set -e
             # the latest packages, for a corepack whose default pnpm satisfies
-            # brave-core (pnpm >= 11.11); the repository is "FreeBSD-ports"
+            # brave-core; the repository is "FreeBSD-ports"
             # on 15.x
             R=FreeBSD
             grep -q '^FreeBSD-ports:' /etc/pkg/FreeBSD.conf && R=FreeBSD-ports
@@ -57,7 +57,7 @@ jobs:
             env ASSUME_ALWAYS_YES=yes pkg update -f
             env ASSUME_ALWAYS_YES=yes pkg upgrade
             # node-gyp builds the native addons with gmake and python3; npm
-            # prepares figma-api-exporter, a git dependency of @brave/leo
+            # prepares the git dependencies
             pkg install -y node26 npm-node26 corepack gmake python3 pkgconf
           run: |
             set -e
@@ -104,7 +104,7 @@ jobs:
             done
 
             # what the port's _PNPM_INSTALL does: a pnpm in PATH for the
-            # prepare script of @brave/leo, then the install itself
+            # prepare scripts of git dependencies, then the install itself
             mkdir -p /tmp/bin
             printf '#!/bin/sh\nexec /usr/local/bin/corepack pnpm "$@"\n' > /tmp/bin/pnpm
             chmod 755 /tmp/bin/pnpm
@@ -115,7 +115,7 @@ jobs:
             pnpm install --frozen-lockfile > $W/out/pnpm-install.log 2>&1 || \
               { grep -v '^Progress:' $W/out/pnpm-install.log | tail -n 200; exit 1; }
             grep -v '^Progress:' $W/out/pnpm-install.log | tail -n 40
-            test -f node_modules/@brave/leo/tokens/skia/nala_color_id.h
+            test -f node_modules/@brave/nala/tokens/skia/nala_color_id.h
 
             # the same archive gen-node-modules packs
             tar -c -J --options xz:threads=4 -f $W/out/$N node_modules

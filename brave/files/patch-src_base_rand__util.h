@@ -1,4 +1,4 @@
---- src/base/rand_util.h.orig	2026-11-24 12:50:30 UTC
+--- src/base/rand_util.h.orig	2026-12-13 22:48:31 UTC
 +++ src/base/rand_util.h
 @@ -217,7 +217,7 @@ decltype(auto) RandomChoice(Range&& r) {
    return r[base::RandGenerator(r.size())];

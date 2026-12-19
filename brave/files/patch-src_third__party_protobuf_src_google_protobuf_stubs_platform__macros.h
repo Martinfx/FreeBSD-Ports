@@ -1,4 +1,4 @@
---- src/third_party/protobuf/src/google/protobuf/stubs/platform_macros.h.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/protobuf/src/google/protobuf/stubs/platform_macros.h.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/protobuf/src/google/protobuf/stubs/platform_macros.h
 @@ -99,7 +99,7 @@ GOOGLE_PROTOBUF_PLATFORM_ERROR
  

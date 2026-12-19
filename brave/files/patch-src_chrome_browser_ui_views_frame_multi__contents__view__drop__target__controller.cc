@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/views/frame/multi_contents_view_drop_target_controller.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/frame/multi_contents_view_drop_target_controller.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/frame/multi_contents_view_drop_target_controller.cc
-@@ -57,7 +57,7 @@ int MultiContentsViewDropTargetControlle
+@@ -56,7 +56,7 @@ int MultiContentsViewDropTargetControlle
    return
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN)
        32;

@@ -1,4 +1,4 @@
---- src/build/config/linux/pkg-config.py.orig	2026-11-24 12:50:30 UTC
+--- src/build/config/linux/pkg-config.py.orig	2026-12-13 22:48:31 UTC
 +++ src/build/config/linux/pkg-config.py
 @@ -143,7 +143,7 @@ def main():
      )

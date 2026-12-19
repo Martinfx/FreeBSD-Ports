@@ -1,4 +1,4 @@
---- src/brave/browser/misc_metrics/BUILD.gn.orig	2026-11-24 12:50:30 UTC
+--- src/brave/browser/misc_metrics/BUILD.gn.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/browser/misc_metrics/BUILD.gn
 @@ -93,6 +93,7 @@ static_library("misc_metrics_impl") {
      "//mojo/public/cpp/bindings",

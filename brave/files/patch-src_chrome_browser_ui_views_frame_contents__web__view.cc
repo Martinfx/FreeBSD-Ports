@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/views/frame/contents_web_view.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/frame/contents_web_view.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/frame/contents_web_view.cc
 @@ -29,7 +29,7 @@
  #include "ui/wm/core/window_util.h"

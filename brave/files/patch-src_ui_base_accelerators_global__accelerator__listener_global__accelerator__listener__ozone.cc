@@ -1,6 +1,6 @@
---- src/ui/base/accelerators/global_accelerator_listener/global_accelerator_listener_ozone.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/base/accelerators/global_accelerator_listener/global_accelerator_listener_ozone.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/base/accelerators/global_accelerator_listener/global_accelerator_listener_ozone.cc
-@@ -13,7 +13,7 @@
+@@ -12,7 +12,7 @@
  
  #if BUILDFLAG(IS_CHROMEOS)
  #include "ui/base/accelerators/global_accelerator_listener/global_accelerator_listener_chromeos.h"
@@ -8,8 +8,8 @@
 +#elif (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)) && BUILDFLAG(USE_DBUS)
  #include "base/environment.h"
  #include "base/feature_list.h"
- #include "base/nix/xdg_util.h"
-@@ -23,7 +23,7 @@
+ #include "base/version_info/nix/version_extra_utils.h"
+@@ -21,7 +21,7 @@
  #endif
  
  namespace {
@@ -18,12 +18,12 @@
  BASE_FEATURE(kGlobalShortcutsPortal, base::FEATURE_ENABLED_BY_DEFAULT);
  
  constexpr char kSessionSuffix[] = "_global_shortcuts";
-@@ -51,7 +51,7 @@ GlobalAcceleratorListener* GlobalAcceler
+@@ -49,7 +49,7 @@ GlobalAcceleratorListener* GlobalAcceler
    static const base::NoDestructor<std::unique_ptr<GlobalAcceleratorListener>>
        chromeos_instance(GlobalAcceleratorListenerChromeOS::Create());
    return chromeos_instance->get();
 -#elif BUILDFLAG(IS_LINUX) && BUILDFLAG(USE_DBUS)
 +#elif (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)) && BUILDFLAG(USE_DBUS)
-   // ListShortcuts on GNOME will return an empty list when the session is
-   // created, making this class incorrectly believe it must rebind all
-   // shortcuts, leading to a dialog shown on every browser start.
+   if (base::FeatureList::IsEnabled(kGlobalShortcutsPortal)) {
+     static GlobalAcceleratorListenerLinux* const linux_instance =
+         new GlobalAcceleratorListenerLinux(nullptr, GetSessionName());

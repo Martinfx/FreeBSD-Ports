@@ -1,4 +1,4 @@
---- src/ui/gfx/render_text_api_fuzzer.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gfx/render_text_api_fuzzer.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gfx/render_text_api_fuzzer.cc
 @@ -24,7 +24,7 @@
  #include "base/test/test_support_android.h"

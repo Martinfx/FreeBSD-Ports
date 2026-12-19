@@ -1,6 +1,6 @@
---- src/base/process/internal_linux.h.orig	2026-11-24 12:50:30 UTC
+--- src/base/process/internal_linux.h.orig	2026-12-13 22:48:31 UTC
 +++ src/base/process/internal_linux.h
-@@ -142,6 +142,9 @@ TimeDelta ClockTicksToTimeDelta(int64_t
+@@ -151,6 +151,9 @@ TimeDelta ClockTicksToTimeDelta(int64_t
  // arguments to the lambda.
  template <typename Lambda>
  void ForEachProcessTask(base::ProcessHandle process, Lambda&& lambda) {
@@ -10,7 +10,7 @@
    // Iterate through the different threads tracked in /proc/<pid>/task.
    FilePath fd_path = GetProcPidDir(process).Append("task");
  
-@@ -166,6 +169,7 @@ void ForEachProcessTask(base::ProcessHan
+@@ -175,6 +178,7 @@ void ForEachProcessTask(base::ProcessHan
      FilePath task_path = fd_path.Append(tid_str);
      lambda(tid, task_path);
    }

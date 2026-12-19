@@ -1,4 +1,4 @@
---- src/media/mojo/mojom/video_frame_mojom_traits.h.orig	2026-11-24 12:50:30 UTC
+--- src/media/mojo/mojom/video_frame_mojom_traits.h.orig	2026-12-13 22:48:31 UTC
 +++ src/media/mojo/mojom/video_frame_mojom_traits.h
 @@ -18,7 +18,7 @@
  

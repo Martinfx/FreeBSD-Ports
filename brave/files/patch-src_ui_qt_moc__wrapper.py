@@ -1,4 +1,4 @@
---- src/ui/qt/moc_wrapper.py.orig	2026-11-24 12:50:30 UTC
+--- src/ui/qt/moc_wrapper.py.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/qt/moc_wrapper.py
 @@ -20,4 +20,4 @@ args = parser.parse_args()
  if args.path is None:

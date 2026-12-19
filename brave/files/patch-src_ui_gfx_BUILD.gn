@@ -1,4 +1,4 @@
---- src/ui/gfx/BUILD.gn.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gfx/BUILD.gn.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gfx/BUILD.gn
 @@ -635,7 +635,7 @@ source_set("memory_buffer_sources") {
      deps += [ "//build/config/linux/libdrm" ]

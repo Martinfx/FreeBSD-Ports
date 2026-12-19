@@ -1,4 +1,4 @@
---- src/services/device/hid/hid_service_fido.cc.orig	2023-03-09 06:31:50 UTC
+--- src/services/device/hid/hid_service_fido.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/services/device/hid/hid_service_fido.cc
 @@ -0,0 +1,396 @@
 +// Copyright 2014 The Chromium Authors

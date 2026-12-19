@@ -1,4 +1,4 @@
---- src/ui/base/ime/dummy_text_input_client.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/base/ime/dummy_text_input_client.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/base/ime/dummy_text_input_client.cc
 @@ -175,7 +175,7 @@ bool DummyTextInputClient::ShouldDoLearn
    return false;

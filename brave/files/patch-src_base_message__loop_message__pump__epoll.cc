@@ -1,4 +1,4 @@
---- src/base/message_loop/message_pump_epoll.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/message_loop/message_pump_epoll.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/message_loop/message_pump_epoll.cc
 @@ -41,7 +41,7 @@ std::atomic_bool g_use_batched_version =
  std::atomic_bool g_use_poll = false;

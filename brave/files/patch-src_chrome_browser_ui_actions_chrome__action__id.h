@@ -1,9 +1,9 @@
---- src/chrome/browser/ui/actions/chrome_action_id.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/actions/chrome_action_id.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/actions/chrome_action_id.h
-@@ -299,7 +299,7 @@
-   E(kActionVisitDesktopOfLruUser3, IDC_VISIT_DESKTOP_OF_LRU_USER_3) \
+@@ -303,7 +303,7 @@
    E(kActionVisitDesktopOfLruUser4, IDC_VISIT_DESKTOP_OF_LRU_USER_4) \
-   E(kActionVisitDesktopOfLruUser5, IDC_VISIT_DESKTOP_OF_LRU_USER_5)
+   E(kActionVisitDesktopOfLruUser5, IDC_VISIT_DESKTOP_OF_LRU_USER_5) \
+   E(kActionMoveToDesksSubmenu)
 -#elif BUILDFLAG(IS_LINUX)
 +#elif BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
  #define CHROME_PLATFORM_SPECIFIC_ACTION_IDS \

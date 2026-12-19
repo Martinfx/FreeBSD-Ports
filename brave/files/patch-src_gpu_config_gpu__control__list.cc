@@ -1,6 +1,6 @@
---- src/gpu/config/gpu_control_list.cc.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/config/gpu_control_list.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/config/gpu_control_list.cc
-@@ -822,7 +822,7 @@ GpuControlList::OsType GpuControlList::G
+@@ -838,7 +838,7 @@ GpuControlList::OsType GpuControlList::G
    return kOsAndroid;
  #elif BUILDFLAG(IS_FUCHSIA)
    return kOsFuchsia;

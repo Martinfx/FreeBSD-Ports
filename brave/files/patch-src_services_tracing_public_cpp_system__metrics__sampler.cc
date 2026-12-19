@@ -1,4 +1,4 @@
---- src/services/tracing/public/cpp/system_metrics_sampler.cc.orig	2026-11-24 12:50:30 UTC
+--- src/services/tracing/public/cpp/system_metrics_sampler.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/services/tracing/public/cpp/system_metrics_sampler.cc
 @@ -177,8 +177,8 @@ void SystemMetricsSampler::ProcessSample
      TRACE_COUNTER(TRACE_DISABLED_BY_DEFAULT("system_metrics"),

@@ -1,4 +1,4 @@
---- src/components/send_tab_to_self/features.h.orig	2026-11-24 12:50:30 UTC
+--- src/components/send_tab_to_self/features.h.orig	2026-12-13 22:48:31 UTC
 +++ src/components/send_tab_to_self/features.h
 @@ -25,7 +25,7 @@ BASE_DECLARE_FEATURE(kSendTabToSelfPropa
  BASE_DECLARE_FEATURE(kSendTabToSelfSupportAutoOpenInTabGrid);

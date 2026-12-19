@@ -1,4 +1,4 @@
---- src/third_party/ffmpeg/libavutil/random_seed.c.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/ffmpeg/libavutil/random_seed.c.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/ffmpeg/libavutil/random_seed.c
 @@ -35,6 +35,11 @@
  #elif CONFIG_OPENSSL

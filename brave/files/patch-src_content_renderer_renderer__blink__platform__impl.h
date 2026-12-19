@@ -1,4 +1,4 @@
---- src/content/renderer/renderer_blink_platform_impl.h.orig	2026-11-24 12:50:30 UTC
+--- src/content/renderer/renderer_blink_platform_impl.h.orig	2026-12-13 22:48:31 UTC
 +++ src/content/renderer/renderer_blink_platform_impl.h
 @@ -290,7 +290,7 @@ class CONTENT_EXPORT RendererBlinkPlatfo
                                 const gpu::GPUInfo& gpu_info) const;

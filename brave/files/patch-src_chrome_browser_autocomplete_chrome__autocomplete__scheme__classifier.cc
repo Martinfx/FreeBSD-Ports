@@ -1,6 +1,6 @@
---- src/chrome/browser/autocomplete/chrome_autocomplete_scheme_classifier.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/autocomplete/chrome_autocomplete_scheme_classifier.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/autocomplete/chrome_autocomplete_scheme_classifier.cc
-@@ -103,7 +103,7 @@ ChromeAutocompleteSchemeClassifier::GetI
+@@ -98,7 +98,7 @@ ChromeAutocompleteSchemeClassifier::GetI
        return metrics::OmniboxInputType::QUERY;
  
      case ExternalProtocolHandler::UNKNOWN: {

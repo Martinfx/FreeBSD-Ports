@@ -1,4 +1,4 @@
---- src/chrome/test/chromedriver/chrome/chrome_finder.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/test/chromedriver/chrome/chrome_finder.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/test/chromedriver/chrome/chrome_finder.cc
 @@ -58,7 +58,7 @@ void GetApplicationDirs(std::vector<base
          installation_locations[i].Append(L"Chromium\\Application"));

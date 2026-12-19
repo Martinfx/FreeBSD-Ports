@@ -1,4 +1,4 @@
---- src/v8/src/base/atomicops.h.orig	2026-11-24 12:50:30 UTC
+--- src/v8/src/base/atomicops.h.orig	2026-12-13 22:48:31 UTC
 +++ src/v8/src/base/atomicops.h
 @@ -32,10 +32,10 @@ using Atomic64 = SbAtomic64;
  using Atomic8 = char;

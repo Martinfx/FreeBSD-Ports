@@ -1,4 +1,4 @@
---- src/components/media_router/common/providers/cast/channel/cast_message_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/media_router/common/providers/cast/channel/cast_message_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/media_router/common/providers/cast/channel/cast_message_util.cc
 @@ -167,7 +167,7 @@ int GetVirtualConnectPlatformValue() {
    return 4;

@@ -1,4 +1,4 @@
---- src/v8/src/snapshot/embedded/platform-embedded-file-writer-generic.cc.orig	2026-11-24 12:50:30 UTC
+--- src/v8/src/snapshot/embedded/platform-embedded-file-writer-generic.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/v8/src/snapshot/embedded/platform-embedded-file-writer-generic.cc
 @@ -9,6 +9,10 @@
  

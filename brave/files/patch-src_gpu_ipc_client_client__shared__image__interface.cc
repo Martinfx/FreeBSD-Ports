@@ -1,4 +1,4 @@
---- src/gpu/ipc/client/client_shared_image_interface.cc.orig	2026-11-24 12:50:30 UTC
+--- src/gpu/ipc/client/client_shared_image_interface.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/gpu/ipc/client/client_shared_image_interface.cc
 @@ -168,7 +168,7 @@ scoped_refptr<ClientSharedImage> ClientS
    CHECK(!si_info.format.PrefersExternalSampler()) << si_info.format.ToString();

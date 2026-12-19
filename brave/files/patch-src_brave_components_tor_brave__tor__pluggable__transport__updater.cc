@@ -1,4 +1,4 @@
---- src/brave/components/tor/brave_tor_pluggable_transport_updater.cc.orig	2026-11-24 12:50:30 UTC
+--- src/brave/components/tor/brave_tor_pluggable_transport_updater.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/brave/components/tor/brave_tor_pluggable_transport_updater.cc
 @@ -23,7 +23,10 @@ namespace tor {
  constexpr const char kComponentName[] = "Brave Pluggable Transports (Windows)";

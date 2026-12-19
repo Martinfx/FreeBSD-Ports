@@ -1,4 +1,4 @@
---- src/ui/views/BUILD.gn.orig	2026-11-24 12:50:30 UTC
+--- src/ui/views/BUILD.gn.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/views/BUILD.gn
 @@ -908,7 +908,6 @@ component("views") {
        "widget/window_reorderer.cc",

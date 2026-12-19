@@ -1,4 +1,4 @@
---- src/chrome/browser/metrics/chrome_browser_main_extra_parts_metrics.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/metrics/chrome_browser_main_extra_parts_metrics.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/metrics/chrome_browser_main_extra_parts_metrics.cc
 @@ -85,7 +85,7 @@
  #include "chrome/browser/metrics/power/process_monitor.h"
@@ -9,7 +9,7 @@
  #if defined(__GLIBC__)
  #include <gnu/libc-version.h>
  #endif  // defined(__GLIBC__)
-@@ -120,7 +120,7 @@
+@@ -122,7 +122,7 @@
  #include "components/user_manager/user_manager.h"
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
@@ -18,7 +18,7 @@
  #include "components/power_metrics/system_power_monitor.h"
  #endif
  
-@@ -946,7 +946,7 @@ void RecordStartupMetrics() {
+@@ -957,7 +957,7 @@ void RecordStartupMetrics() {
  
    // Record whether Chrome is the default browser or not.
    // Disabled on Linux due to hanging browser tests, see crbug.com/40770414.
@@ -27,7 +27,7 @@
  #if BUILDFLAG(IS_WIN)
    // Read before GetDefaultBrowser(), which updates the beacons.
    const default_browser::DefaultBrowserBeacons beacons =
-@@ -1255,11 +1255,11 @@ void ChromeBrowserMainExtraPartsMetrics:
+@@ -1266,11 +1266,11 @@ void ChromeBrowserMainExtraPartsMetrics:
        std::make_unique<web_app::SamplingMetricsProvider>();
  #endif  // !BUILDFLAG(IS_ANDROID)
  

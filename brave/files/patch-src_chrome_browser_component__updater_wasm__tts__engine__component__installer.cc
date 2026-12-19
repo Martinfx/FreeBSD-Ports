@@ -1,4 +1,4 @@
---- src/chrome/browser/component_updater/wasm_tts_engine_component_installer.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/component_updater/wasm_tts_engine_component_installer.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/component_updater/wasm_tts_engine_component_installer.cc
 @@ -24,7 +24,7 @@
  #include "content/public/browser/browser_thread.h"

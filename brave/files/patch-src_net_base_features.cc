@@ -1,6 +1,6 @@
---- src/net/base/features.cc.orig	2026-11-24 12:50:30 UTC
+--- src/net/base/features.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/net/base/features.cc
-@@ -39,7 +39,7 @@ BASE_FEATURE(kDeriveConnectionTypeFromCa
+@@ -40,7 +40,7 @@ BASE_FEATURE(kDeriveConnectionTypeFromCa
  
  BASE_FEATURE(kAsyncDns,
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_ANDROID) || \
@@ -9,7 +9,7 @@
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
               base::FEATURE_DISABLED_BY_DEFAULT
-@@ -552,7 +552,7 @@ BASE_FEATURE(kReportingApiEnableEnterpri
+@@ -574,7 +574,7 @@ BASE_FEATURE(kReportingApiEnableEnterpri
               base::FEATURE_DISABLED_BY_DEFAULT);
  
  BASE_FEATURE(kSimdutfBase64Support,
@@ -18,7 +18,7 @@
               base::FEATURE_ENABLED_BY_DEFAULT
  #else
               base::FEATURE_DISABLED_BY_DEFAULT
-@@ -909,7 +909,7 @@ BASE_FEATURE_PARAM(size_t,
+@@ -934,7 +934,7 @@ BASE_FEATURE_PARAM(size_t,
  
  BASE_FEATURE(kQuicUseReadMultiple,
  #if (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || \

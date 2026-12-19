@@ -1,4 +1,4 @@
---- src/headless/lib/browser/headless_content_browser_client.h.orig	2026-11-24 12:50:30 UTC
+--- src/headless/lib/browser/headless_content_browser_client.h.orig	2026-12-13 22:48:31 UTC
 +++ src/headless/lib/browser/headless_content_browser_client.h
 @@ -49,7 +49,7 @@ class HeadlessContentBrowserClient : pub
    CreateDevToolsManagerDelegate() override;

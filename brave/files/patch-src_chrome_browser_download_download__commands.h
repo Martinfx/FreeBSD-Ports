@@ -1,4 +1,4 @@
---- src/chrome/browser/download/download_commands.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/download/download_commands.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/download/download_commands.h
 @@ -72,7 +72,7 @@ class DownloadCommands {
    void ExecuteCommand(Command command);

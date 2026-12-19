@@ -1,4 +1,4 @@
---- src/third_party/spirv-tools/src/utils/ggt.py.orig	2026-11-24 22:41:31 UTC
+--- src/third_party/spirv-tools/src/utils/ggt.py.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/spirv-tools/src/utils/ggt.py
 @@ -24,7 +24,12 @@ from typing import Dict, List, Tuple, An
  # Find modules relative to the root directory of the repository.

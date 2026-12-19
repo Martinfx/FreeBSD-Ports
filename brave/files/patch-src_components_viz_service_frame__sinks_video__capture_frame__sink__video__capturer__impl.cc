@@ -1,6 +1,6 @@
---- src/components/viz/service/frame_sinks/video_capture/frame_sink_video_capturer_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/viz/service/frame_sinks/video_capture/frame_sink_video_capturer_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/viz/service/frame_sinks/video_capture/frame_sink_video_capturer_impl.cc
-@@ -1161,7 +1161,7 @@ void FrameSinkVideoCapturerImpl::MaybeCa
+@@ -1173,7 +1173,7 @@ void FrameSinkVideoCapturerImpl::MaybeCa
    const bool prefer_mappable_shared_image =
        buffer_format_preference_ ==
        mojom::BufferFormatPreference::kPreferMappableSharedImage;
@@ -9,7 +9,7 @@
    const bool prefer_shared_image =
        prefer_mappable_shared_image ||
        buffer_format_preference_ ==
-@@ -1403,7 +1403,7 @@ void FrameSinkVideoCapturerImpl::DidCopy
+@@ -1415,7 +1415,7 @@ void FrameSinkVideoCapturerImpl::DidCopy
          frame_capture.CaptureFailed(CaptureResult::kARGBReadbackFailed);
        }
      } else {

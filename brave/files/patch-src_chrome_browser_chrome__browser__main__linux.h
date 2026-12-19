@@ -1,4 +1,4 @@
---- src/chrome/browser/chrome_browser_main_linux.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/chrome_browser_main_linux.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/chrome_browser_main_linux.h
 @@ -40,7 +40,7 @@ class ChromeBrowserMainPartsLinux : publ
    void PreCreateMainMessageLoop() override;

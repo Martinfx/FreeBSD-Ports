@@ -1,5 +1,5 @@
---- src/chrome/browser/safe_browsing/safe_browsing_pref_change_handler.cc.orig	2026-11-24 12:50:30 UTC
-+++ src/chrome/browser/safe_browsing/safe_browsing_pref_change_handler.cc
+--- src/chrome/browser/safe_browsing/settings/safe_browsing_pref_change_handler.cc.orig	2026-12-13 22:48:31 UTC
++++ src/chrome/browser/safe_browsing/settings/safe_browsing_pref_change_handler.cc
 @@ -19,7 +19,7 @@
  #include "content/public/browser/web_contents.h"
  
@@ -18,7 +18,7 @@
    if (!profile_ ||
        !base::FeatureList::IsEnabled(safe_browsing::kEsbAsASyncedSetting)) {
      return;
-@@ -260,7 +260,7 @@ void SafeBrowsingPrefChangeHandler::
+@@ -256,7 +256,7 @@ void SafeBrowsingPrefChangeHandler::
  }
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN) || \

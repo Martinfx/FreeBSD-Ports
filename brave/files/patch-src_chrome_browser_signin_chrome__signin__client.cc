@@ -1,4 +1,4 @@
---- src/chrome/browser/signin/chrome_signin_client.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/signin/chrome_signin_client.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/signin/chrome_signin_client.cc
 @@ -168,7 +168,7 @@ signin_metrics::ProfileSignout kAlwaysAl
  std::string HatsSurveyTriggerForAccessPoint(

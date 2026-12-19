@@ -1,4 +1,4 @@
---- src/chrome/browser/intranet_redirect_detector.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/intranet_redirect_detector.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/intranet_redirect_detector.h
 @@ -26,7 +26,7 @@ class SimpleURLLoader;
  class PrefRegistrySimple;

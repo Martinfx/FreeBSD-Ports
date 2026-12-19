@@ -1,4 +1,4 @@
---- src/pdf/pdfium/pdfium_engine.cc.orig	2026-11-24 12:50:30 UTC
+--- src/pdf/pdfium/pdfium_engine.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/pdf/pdfium/pdfium_engine.cc
 @@ -133,7 +133,7 @@
  #include "ui/accessibility/ax_features.mojom-features.h"

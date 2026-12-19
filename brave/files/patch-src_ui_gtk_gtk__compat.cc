@@ -1,4 +1,4 @@
---- src/ui/gtk/gtk_compat.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gtk/gtk_compat.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gtk/gtk_compat.cc
 @@ -74,27 +74,47 @@ auto DlSym(void* library, const char* na
  }

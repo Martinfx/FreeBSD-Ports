@@ -1,4 +1,4 @@
---- src/remoting/host/remote_open_url/remote_open_url_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/remoting/host/remote_open_url/remote_open_url_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/remoting/host/remote_open_url/remote_open_url_util.cc
 @@ -29,7 +29,7 @@ const wchar_t kRegisteredApplicationsKey
  #endif  // BUILDFLAG(IS_WIN)

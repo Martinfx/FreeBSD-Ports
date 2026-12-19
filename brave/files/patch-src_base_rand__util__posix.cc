@@ -1,4 +1,4 @@
---- src/base/rand_util_posix.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/rand_util_posix.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/rand_util_posix.cc
 @@ -30,7 +30,7 @@
  #include "base/system/sys_info.h"

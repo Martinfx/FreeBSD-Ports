@@ -1,6 +1,6 @@
---- src/chrome/browser/glic/glic_settings_util_desktop.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/glic/glic_settings_util_desktop.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/glic/glic_settings_util_desktop.cc
-@@ -130,7 +130,7 @@ std::string_view GetPlatformHelpSuffix()
+@@ -124,7 +124,7 @@ std::string_view GetPlatformHelpSuffix()
    return "_mac";
  #elif BUILDFLAG(IS_CHROMEOS)
    return "_chromeos";

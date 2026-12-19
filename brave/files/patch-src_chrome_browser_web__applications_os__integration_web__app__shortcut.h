@@ -1,4 +1,4 @@
---- src/chrome/browser/web_applications/os_integration/web_app_shortcut.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/web_applications/os_integration/web_app_shortcut.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/web_applications/os_integration/web_app_shortcut.h
 @@ -22,7 +22,7 @@
  #include "ui/gfx/image/image_family.h"
@@ -16,5 +16,5 @@
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    std::set<DesktopActionInfo> actions;
+   std::string portal_token;
  #endif  // BUILDFLAG(IS_LINUX)
- 

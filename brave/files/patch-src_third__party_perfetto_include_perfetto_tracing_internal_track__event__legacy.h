@@ -1,4 +1,4 @@
---- src/third_party/perfetto/include/perfetto/tracing/internal/track_event_legacy.h.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/perfetto/include/perfetto/tracing/internal/track_event_legacy.h.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/perfetto/include/perfetto/tracing/internal/track_event_legacy.h
 @@ -253,7 +253,7 @@ class PERFETTO_EXPORT_COMPONENT LegacyTr
  // are different. E.g. on Mac size_t is considered a different type from

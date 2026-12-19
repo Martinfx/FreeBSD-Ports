@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/views/tabs/tab.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/views/tabs/tab.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/views/tabs/tab.cc
-@@ -1524,7 +1524,7 @@ void Tab::MaybeUpdateHoverStatus(const u
+@@ -1516,7 +1516,7 @@ void Tab::MaybeUpdateHoverStatus(const u
      return;
    }
  

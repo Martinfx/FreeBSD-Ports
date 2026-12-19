@@ -1,4 +1,4 @@
---- src/components/device_signals/test/signals_contract.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/device_signals/test/signals_contract.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/device_signals/test/signals_contract.cc
 @@ -216,7 +216,7 @@ GetSignalsContract() {
        base::BindRepeating(VerifyUnset, names::kCrowdStrike);

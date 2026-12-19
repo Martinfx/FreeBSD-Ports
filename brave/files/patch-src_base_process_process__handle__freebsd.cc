@@ -1,4 +1,4 @@
---- src/base/process/process_handle_freebsd.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/process/process_handle_freebsd.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/process/process_handle_freebsd.cc
 @@ -3,6 +3,7 @@
  // found in the LICENSE file.

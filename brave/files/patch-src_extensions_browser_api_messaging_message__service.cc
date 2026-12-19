@@ -1,4 +1,4 @@
---- src/extensions/browser/api/messaging/message_service.cc.orig	2026-11-24 12:50:30 UTC
+--- src/extensions/browser/api/messaging/message_service.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/extensions/browser/api/messaging/message_service.cc
 @@ -92,7 +92,7 @@ const char kReceivingEndIncompatibleMess
      "Could not establish connection. Receiving end uses different message "

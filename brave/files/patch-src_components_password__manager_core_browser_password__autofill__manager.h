@@ -1,6 +1,6 @@
---- src/components/password_manager/core/browser/password_autofill_manager.h.orig	2026-11-24 12:50:30 UTC
+--- src/components/password_manager/core/browser/password_autofill_manager.h.orig	2026-12-13 22:48:31 UTC
 +++ src/components/password_manager/core/browser/password_autofill_manager.h
-@@ -323,7 +323,7 @@ class PasswordAutofillManager : public a
+@@ -325,7 +325,7 @@ class PasswordAutofillManager : public a
  
    // Stores the controller of warning popup UI on cross domain filling.
  #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_CHROMEOS) || \

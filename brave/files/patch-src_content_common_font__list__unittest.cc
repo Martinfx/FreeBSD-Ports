@@ -1,4 +1,4 @@
---- src/content/common/font_list_unittest.cc.orig	2026-11-24 12:50:30 UTC
+--- src/content/common/font_list_unittest.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/content/common/font_list_unittest.cc
 @@ -50,7 +50,7 @@ TEST(FontList, GetFontList) {
          EXPECT_TRUE(HasFontWithName(fonts, "MS Gothic", "MS Gothic"));

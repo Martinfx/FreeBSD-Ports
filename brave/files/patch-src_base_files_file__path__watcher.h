@@ -1,4 +1,4 @@
---- src/base/files/file_path_watcher.h.orig	2026-11-24 12:50:30 UTC
+--- src/base/files/file_path_watcher.h.orig	2026-12-13 22:48:31 UTC
 +++ src/base/files/file_path_watcher.h
 @@ -106,7 +106,7 @@ class BASE_EXPORT FilePathWatcher {
      Type type = Type::kNonRecursive;
