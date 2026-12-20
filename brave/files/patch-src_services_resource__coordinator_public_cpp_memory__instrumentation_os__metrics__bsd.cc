@@ -1,4 +1,4 @@
---- src/services/resource_coordinator/public/cpp/memory_instrumentation/os_metrics_bsd.cc.orig	2025-08-07 06:57:29 UTC
+--- src/services/resource_coordinator/public/cpp/memory_instrumentation/os_metrics_bsd.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/services/resource_coordinator/public/cpp/memory_instrumentation/os_metrics_bsd.cc
 @@ -0,0 +1,61 @@
 +// Copyright 2022 The Chromium Authors. All rights reserved.

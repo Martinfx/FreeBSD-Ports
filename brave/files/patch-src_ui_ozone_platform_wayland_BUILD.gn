@@ -1,4 +1,4 @@
---- src/ui/ozone/platform/wayland/BUILD.gn.orig	2026-11-24 12:50:30 UTC
+--- src/ui/ozone/platform/wayland/BUILD.gn.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/ozone/platform/wayland/BUILD.gn
 @@ -250,7 +250,6 @@ source_set("wayland") {
      "//mojo/public/cpp/system",

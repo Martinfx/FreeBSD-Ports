@@ -1,6 +1,6 @@
---- src/media/gpu/test/raw_video.cc.orig	2026-11-24 12:50:30 UTC
+--- src/media/gpu/test/raw_video.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/media/gpu/test/raw_video.cc
-@@ -60,7 +60,7 @@ std::unique_ptr<base::MemoryMappedFile>
+@@ -65,7 +65,7 @@ std::unique_ptr<base::MemoryMappedFile>
                               base::File::FLAG_READ | base::File::FLAG_WRITE
  // On Windows FLAG_CREATE_ALWAYS will require FLAG_WRITE, and FLAG_APPEND
  // must not be specified.

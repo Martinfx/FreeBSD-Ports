@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/browser_commands.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/browser_commands.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/browser_commands.cc
-@@ -280,7 +280,7 @@
+@@ -283,7 +283,7 @@
  #include "chrome/browser/ui/views/contextual_tasks/contextual_tasks_close_button_controller.h"
  #endif
  
@@ -9,16 +9,16 @@
  #include "chrome/browser/ui/views/scheduled_restart/scheduled_restart_bubble_controller.h"
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
-@@ -1429,7 +1429,7 @@ void NewTabToRight(BrowserWindowInterfac
+@@ -1426,7 +1426,7 @@ void NewTabToRight(BrowserWindowInterfac
  }
  
  void NewTabFromClipboardURL(BrowserWindowInterface* browser) {
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
-   if (ui::Clipboard::IsSupportedClipboardBuffer(
+   if (ui::Clipboard::IsMiddleClickPasteEnabled() &&
+       ui::Clipboard::IsSupportedClipboardBuffer(
            ui::ClipboardBuffer::kSelection)) {
-     ui::Clipboard* clipboard = ui::Clipboard::GetForCurrentThread();
-@@ -2868,7 +2868,7 @@ void MaybeUpdateChrome(BrowserWindowInte
+@@ -2871,7 +2871,7 @@ void MaybeUpdateChrome(BrowserWindowInte
      ShowOutdatedUpgradeBubble(browser, browser,
                                /*auto_update_enabled=*/false);
    } else {
@@ -27,7 +27,7 @@
      chrome::AttemptRelaunch();
  #else
      base::RecordAction(UserMetricsAction("UpdateChrome"));
-@@ -2877,7 +2877,7 @@ void MaybeUpdateChrome(BrowserWindowInte
+@@ -2880,7 +2880,7 @@ void MaybeUpdateChrome(BrowserWindowInte
    }
  }
  

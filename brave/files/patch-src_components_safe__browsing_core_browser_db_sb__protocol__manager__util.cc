@@ -1,4 +1,4 @@
---- src/components/safe_browsing/core/browser/db/sb_protocol_manager_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/safe_browsing/core/browser/db/sb_protocol_manager_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/safe_browsing/core/browser/db/sb_protocol_manager_util.cc
 @@ -228,7 +228,7 @@ std::ostream& operator<<(std::ostream& o
  PlatformType GetCurrentPlatformType() {

@@ -1,4 +1,4 @@
---- src/chrome/browser/web_applications/commands/launch_web_app_command.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/web_applications/commands/launch_web_app_command.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/web_applications/commands/launch_web_app_command.cc
 @@ -107,7 +107,7 @@ void LaunchWebAppCommand::StartWithLock(
      // OsIntegrationTestOverride can use the xdg install command to detect

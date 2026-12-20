@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/browser_commands.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/browser_commands.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/browser_commands.h
-@@ -352,7 +352,7 @@ void ToggleShowSearchTools(BrowserWindow
+@@ -356,7 +356,7 @@ void ToggleShowSearchTools(BrowserWindow
  void ShowAppMenu(BrowserWindowInterface* browser);
  void ShowAvatarMenu(BrowserWindowInterface* browser);
  void MaybeUpdateChrome(BrowserWindowInterface* browser);

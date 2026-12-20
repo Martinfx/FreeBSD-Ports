@@ -1,4 +1,4 @@
---- src/chrome/browser/task_manager/sampling/task_group.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/task_manager/sampling/task_group.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/task_manager/sampling/task_group.cc
 @@ -34,7 +34,7 @@ const int kBackgroundRefreshTypesMask =
  #if BUILDFLAG(IS_WIN)

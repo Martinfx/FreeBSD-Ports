@@ -1,4 +1,4 @@
---- src/components/visited_url_ranking/public/url_visit_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/visited_url_ranking/public/url_visit_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/visited_url_ranking/public/url_visit_util.cc
 @@ -68,7 +68,7 @@ PlatformType GetPlatformInput() {
    return PlatformType::kWindows;

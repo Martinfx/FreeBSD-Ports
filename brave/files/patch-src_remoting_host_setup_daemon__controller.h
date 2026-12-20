@@ -1,4 +1,4 @@
---- src/remoting/host/setup/daemon_controller.h.orig	2026-11-24 12:50:30 UTC
+--- src/remoting/host/setup/daemon_controller.h.orig	2026-12-13 22:48:31 UTC
 +++ src/remoting/host/setup/daemon_controller.h
 @@ -156,13 +156,13 @@ class DaemonController : public base::Re
      // unprivileged.

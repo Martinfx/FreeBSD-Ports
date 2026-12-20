@@ -1,8 +1,8 @@
---- src/media/capture/video/linux/fake_v4l2_impl.h.orig	2026-11-24 12:50:30 UTC
+--- src/media/capture/video/linux/fake_v4l2_impl.h.orig	2026-12-13 22:48:31 UTC
 +++ src/media/capture/video/linux/fake_v4l2_impl.h
-@@ -8,7 +8,13 @@
- #include <map>
- #include <string>
+@@ -5,7 +5,13 @@
+ #ifndef MEDIA_CAPTURE_VIDEO_LINUX_FAKE_V4L2_IMPL_H_
+ #define MEDIA_CAPTURE_VIDEO_LINUX_FAKE_V4L2_IMPL_H_
  
 +#include "build/build_config.h"
 +#if BUILDFLAG(IS_OPENBSD)
@@ -12,9 +12,9 @@
  #include <linux/videodev2.h>
 +#endif
  
- #include "base/synchronization/lock.h"
- #include "media/capture/capture_export.h"
-@@ -38,7 +44,7 @@ class CAPTURE_EXPORT FakeV4L2Impl : publ
+ #include <map>
+ #include <optional>
+@@ -53,7 +59,7 @@ class CAPTURE_EXPORT FakeV4L2Impl : publ
    // Implementation of V4L2CaptureDevice interface:
    int open(const char* device_name, int flags) override;
    int close(int fd) override;

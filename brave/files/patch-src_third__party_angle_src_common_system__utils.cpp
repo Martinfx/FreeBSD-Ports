@@ -1,4 +1,4 @@
---- src/third_party/angle/src/common/system_utils.cpp.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/angle/src/common/system_utils.cpp.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/angle/src/common/system_utils.cpp
 @@ -22,7 +22,7 @@ namespace angle
  {

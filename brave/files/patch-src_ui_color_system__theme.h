@@ -1,4 +1,4 @@
---- src/ui/color/system_theme.h.orig	2026-11-24 12:50:30 UTC
+--- src/ui/color/system_theme.h.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/color/system_theme.h
 @@ -15,7 +15,7 @@ namespace ui {
  enum class SystemTheme {

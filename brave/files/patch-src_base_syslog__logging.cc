@@ -1,4 +1,4 @@
---- src/base/syslog_logging.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/syslog_logging.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/syslog_logging.cc
 @@ -17,7 +17,7 @@
  #include "base/strings/string_util.h"

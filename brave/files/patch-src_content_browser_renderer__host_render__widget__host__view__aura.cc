@@ -1,4 +1,4 @@
---- src/content/browser/renderer_host/render_widget_host_view_aura.cc.orig	2026-11-24 12:50:30 UTC
+--- src/content/browser/renderer_host/render_widget_host_view_aura.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/content/browser/renderer_host/render_widget_host_view_aura.cc
 @@ -137,7 +137,7 @@
  #include "ui/gfx/win/gdi_util.h"
@@ -9,7 +9,7 @@
  #include "ui/accessibility/platform/browser_accessibility_auralinux.h"
  #include "ui/base/ime/linux/text_edit_command_auralinux.h"
  #include "ui/base/ime/text_input_flags.h"
-@@ -599,7 +599,7 @@ gfx::NativeViewAccessible RenderWidgetHo
+@@ -621,7 +621,7 @@ gfx::NativeViewAccessible RenderWidgetHo
      return ToBrowserAccessibilityWin(manager->GetBrowserAccessibilityRoot())
          ->GetCOM();
  
@@ -18,7 +18,7 @@
    ui::BrowserAccessibilityManager* manager =
        host()->GetOrCreateRootBrowserAccessibilityManager();
    if (manager && manager->GetBrowserAccessibilityRoot())
-@@ -2168,7 +2168,7 @@ bool RenderWidgetHostViewAura::ShouldDoL
+@@ -2190,7 +2190,7 @@ bool RenderWidgetHostViewAura::ShouldDoL
    return host() && host()->delegate() && host()->delegate()->ShouldDoLearning();
  }
  
@@ -27,7 +27,7 @@
  bool RenderWidgetHostViewAura::SetCompositionFromExistingText(
      const gfx::Range& range,
      const std::vector<ui::ImeTextSpan>& ui_ime_text_spans) {
-@@ -3405,7 +3405,7 @@ bool RenderWidgetHostViewAura::NeedsInpu
+@@ -3428,7 +3428,7 @@ bool RenderWidgetHostViewAura::NeedsInpu
  }
  
  bool RenderWidgetHostViewAura::NeedsMouseCapture() {
@@ -36,7 +36,7 @@
    return NeedsInputGrab();
  #else
    return false;
-@@ -3651,7 +3651,7 @@ void RenderWidgetHostViewAura::ForwardKe
+@@ -3676,7 +3676,7 @@ void RenderWidgetHostViewAura::ForwardKe
    if (!target_host)
      return;
  

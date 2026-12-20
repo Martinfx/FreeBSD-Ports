@@ -1,4 +1,4 @@
---- src/ui/views/widget/desktop_aura/desktop_drag_drop_client_ozone.h.orig	2026-11-24 12:50:30 UTC
+--- src/ui/views/widget/desktop_aura/desktop_drag_drop_client_ozone.h.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/views/widget/desktop_aura/desktop_drag_drop_client_ozone.h
 @@ -79,7 +79,7 @@ class VIEWS_EXPORT DesktopDragDropClient
      // The offset of |drag_widget_| relative to the mouse position.

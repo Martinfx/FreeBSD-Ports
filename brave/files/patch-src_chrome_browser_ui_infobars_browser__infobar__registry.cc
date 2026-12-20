@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/infobars/browser_infobar_registry.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/infobars/browser_infobar_registry.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/infobars/browser_infobar_registry.cc
 @@ -56,7 +56,7 @@
  #include "chrome/browser/ui/startup/default_browser_prompt/pin_infobar/pin_infobar_controller.h"
@@ -9,7 +9,7 @@
  #include "chrome/browser/ui/views/session_restore_infobar/session_restore_infobar_manager.h"
  #endif
  
-@@ -380,7 +380,7 @@ void RegisterInfoBars() {
+@@ -381,7 +381,7 @@ void RegisterInfoBars() {
    }
  #endif
  

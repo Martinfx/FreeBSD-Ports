@@ -1,4 +1,4 @@
---- src/ui/ozone/platform/x11/x11_screen_ozone.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/ozone/platform/x11/x11_screen_ozone.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/ozone/platform/x11/x11_screen_ozone.cc
 @@ -22,7 +22,7 @@
  #include "ui/ozone/platform/x11/x11_window.h"
@@ -12,7 +12,7 @@
 @@ -77,7 +77,7 @@ X11ScreenOzone::X11ScreenOzone()
        window_manager_(X11WindowManager::GetInstance()),
        x11_display_manager_(std::make_unique<XDisplayManager>(this)) {
-   DCHECK(window_manager_);
+   CHECK(window_manager_, base::NotFatalUntil::M163);
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
    if (auto* linux_ui = ui::LinuxUi::instance()) {

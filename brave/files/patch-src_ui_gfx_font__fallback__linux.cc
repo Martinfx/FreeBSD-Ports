@@ -1,6 +1,6 @@
---- src/ui/gfx/font_fallback_linux.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/gfx/font_fallback_linux.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/gfx/font_fallback_linux.cc
-@@ -28,6 +28,8 @@
+@@ -29,6 +29,8 @@
  #include "ui/gfx/linux/fontconfig_util.h"
  #include "ui/gfx/platform_font.h"
  

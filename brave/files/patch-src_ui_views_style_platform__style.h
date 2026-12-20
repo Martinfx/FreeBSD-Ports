@@ -1,4 +1,4 @@
---- src/ui/views/style/platform_style.h.orig	2026-11-24 12:50:30 UTC
+--- src/ui/views/style/platform_style.h.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/views/style/platform_style.h
 @@ -84,7 +84,7 @@ class VIEWS_EXPORT PlatformStyle {
    // Default setting at bubble creation time for whether arrow will be adjusted

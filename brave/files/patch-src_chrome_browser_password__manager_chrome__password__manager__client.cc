@@ -1,6 +1,6 @@
---- src/chrome/browser/password_manager/chrome_password_manager_client.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/password_manager/chrome_password_manager_client.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/password_manager/chrome_password_manager_client.cc
-@@ -1010,7 +1010,7 @@ void ChromePasswordManagerClient::Notify
+@@ -1018,7 +1018,7 @@ void ChromePasswordManagerClient::Notify
  }
  
  void ChromePasswordManagerClient::NotifyKeychainError() {
@@ -9,7 +9,7 @@
    PasswordsClientUIDelegate* manage_passwords_ui_controller =
        PasswordsClientUIDelegateFromWebContents(web_contents());
    if (manage_passwords_ui_controller) {
-@@ -2013,7 +2013,7 @@ template <typename T>
+@@ -2035,7 +2035,7 @@ template <typename T>
  bool ChromePasswordManagerClient::IsReauthBeforeFillingRequiredImpl(
      T* availability_provider) {
  #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || \
@@ -18,7 +18,7 @@
    if (!GetLocalStatePrefs() || !GetPrefs() || !availability_provider) {
      return false;
    }
-@@ -2187,7 +2187,7 @@ void ChromePasswordManagerClient::HideFi
+@@ -2209,7 +2209,7 @@ void ChromePasswordManagerClient::HideFi
  bool ChromePasswordManagerClient::IsPasswordManagementEnabledForCurrentPage(
      const GURL& url) const {
  #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || \
@@ -27,7 +27,7 @@
    if (IsPasswordManagerForUrlDisallowedByPolicy(url)) {
      return false;
    }
-@@ -2226,7 +2226,7 @@ bool ChromePasswordManagerClient::IsPass
+@@ -2248,7 +2248,7 @@ bool ChromePasswordManagerClient::IsPass
  }
  
  #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || \

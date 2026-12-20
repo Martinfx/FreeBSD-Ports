@@ -1,4 +1,4 @@
---- src/ui/base/ui_base_features.h.orig	2026-11-24 12:50:30 UTC
+--- src/ui/base/ui_base_features.h.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/base/ui_base_features.h
 @@ -159,7 +159,7 @@ COMPONENT_EXPORT(UI_BASE_FEATURES)
  BASE_DECLARE_FEATURE(kWaylandExternalBeginFrameSource);

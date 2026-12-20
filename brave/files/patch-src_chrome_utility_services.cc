@@ -1,6 +1,6 @@
---- src/chrome/utility/services.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/utility/services.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/utility/services.cc
-@@ -60,7 +60,7 @@
+@@ -63,7 +63,7 @@
  #include "services/proxy_resolver_mac/mac_system_proxy_resolver_impl.h"
  #endif  // BUILDFLAG(IS_MAC)
  
@@ -9,7 +9,7 @@
  #include "chrome/services/system_signals/linux/linux_system_signals_service.h"
  #endif  // BUILDFLAG(IS_LINUX)
  
-@@ -228,7 +228,7 @@ auto RunMacSystemProxyResolver(
+@@ -237,7 +237,7 @@ auto RunMacSystemProxyResolver(
  }
  #endif  // BUILDFLAG(IS_MAC)
  
@@ -18,8 +18,8 @@
  auto RunSystemSignalsService(
      mojo::PendingReceiver<device_signals::mojom::SystemSignalsService>
          receiver) {
-@@ -538,7 +538,7 @@ void RegisterMainThreadServices(mojo::Se
-   services.Add(RunWindowsIconReader);
+@@ -548,7 +548,7 @@ void RegisterMainThreadServices(mojo::Se
+   services.Add(RunUiaElementProbe);
  #endif  // BUILDFLAG(IS_WIN)
  
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)

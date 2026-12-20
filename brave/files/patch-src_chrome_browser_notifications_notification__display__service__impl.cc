@@ -1,4 +1,4 @@
---- src/chrome/browser/notifications/notification_display_service_impl.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/notifications/notification_display_service_impl.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/notifications/notification_display_service_impl.cc
 @@ -34,7 +34,7 @@
  #endif
@@ -9,7 +9,7 @@
  #include "chrome/browser/sharing/sharing_notification_handler.h"
  #endif
  
-@@ -67,7 +67,7 @@ NotificationDisplayServiceImpl* Notifica
+@@ -62,7 +62,7 @@ NotificationDisplayServiceImpl* Notifica
  // static
  void NotificationDisplayServiceImpl::RegisterProfilePrefs(
      user_prefs::PrefRegistrySyncable* registry) {
@@ -18,7 +18,7 @@
    registry->RegisterBooleanPref(prefs::kAllowSystemNotifications, true);
  #endif
  }
-@@ -83,7 +83,7 @@ NotificationDisplayServiceImpl::Notifica
+@@ -79,7 +79,7 @@ NotificationDisplayServiceImpl::Notifica
                             std::make_unique<PersistentNotificationHandler>());
  
  #if (BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_MAC) || \

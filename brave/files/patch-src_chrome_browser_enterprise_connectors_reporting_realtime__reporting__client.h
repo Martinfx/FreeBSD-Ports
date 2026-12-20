@@ -1,4 +1,4 @@
---- src/chrome/browser/enterprise/connectors/reporting/realtime_reporting_client.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/enterprise/connectors/reporting/realtime_reporting_client.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/enterprise/connectors/reporting/realtime_reporting_client.h
 @@ -19,7 +19,7 @@
  #include "components/keyed_service/core/keyed_service.h"

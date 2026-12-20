@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/startup/url_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/startup/url_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/startup/url_util.cc
 @@ -13,7 +13,7 @@
  #include "url/gurl.h"
@@ -9,7 +9,7 @@
  #include "chrome/browser/headless/headless_mode_util.h"
  #endif
  
-@@ -62,7 +62,7 @@ bool ValidateLaunchUrlWebUnsafe(const GU
+@@ -70,7 +70,7 @@ bool ValidateLaunchUrlWebUnsafe(const GU
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
    bool url_scheme_is_chrome = false;

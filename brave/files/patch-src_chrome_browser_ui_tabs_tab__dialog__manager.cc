@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/tabs/tab_dialog_manager.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/tabs/tab_dialog_manager.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/tabs/tab_dialog_manager.cc
-@@ -89,7 +89,7 @@ bool SupportsGlobalScreenCoordinates() {
+@@ -91,7 +91,7 @@ bool SupportsGlobalScreenCoordinates() {
  }
  
  bool PlatformClipsChildrenToViewport() {

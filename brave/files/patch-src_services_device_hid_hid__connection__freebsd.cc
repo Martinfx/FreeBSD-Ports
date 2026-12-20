@@ -1,4 +1,4 @@
---- src/services/device/hid/hid_connection_freebsd.cc.orig	2025-01-19 19:00:05 UTC
+--- src/services/device/hid/hid_connection_freebsd.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/services/device/hid/hid_connection_freebsd.cc
 @@ -0,0 +1,240 @@
 +// Copyright (c) 2014 The Chromium Authors. All rights reserved.

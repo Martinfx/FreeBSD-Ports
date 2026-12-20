@@ -1,4 +1,4 @@
---- src/base/message_loop/message_pump_epoll.h.orig	2026-11-24 12:50:30 UTC
+--- src/base/message_loop/message_pump_epoll.h.orig	2026-12-13 22:48:31 UTC
 +++ src/base/message_loop/message_pump_epoll.h
 @@ -41,7 +41,11 @@ namespace base {
  // Caveat: Since both we and the kernel need to walk the list of all fds at

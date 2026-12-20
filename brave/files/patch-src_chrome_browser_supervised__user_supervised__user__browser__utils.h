@@ -1,4 +1,4 @@
---- src/chrome/browser/supervised_user/supervised_user_browser_utils.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/supervised_user/supervised_user_browser_utils.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/supervised_user/supervised_user_browser_utils.h
 @@ -47,14 +47,14 @@ ProfileSelections BuildProfileSelections
  std::string GetAccountGivenName(Profile& profile);

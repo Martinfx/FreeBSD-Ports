@@ -1,6 +1,6 @@
---- src/chrome/common/chrome_paths_internal.h.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/common/chrome_paths_internal.h.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/common/chrome_paths_internal.h
-@@ -53,7 +53,7 @@ void GetUserCacheDirectory(const base::F
+@@ -65,7 +65,7 @@ void GetUserCacheDirectory(const base::F
  // Get the path to the user's documents directory.
  bool GetUserDocumentsDirectory(base::FilePath* result);
  

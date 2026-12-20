@@ -1,6 +1,6 @@
---- src/third_party/blink/renderer/platform/runtime_enabled_features.json5.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/blink/renderer/platform/runtime_enabled_features.json5.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/blink/renderer/platform/runtime_enabled_features.json5
-@@ -507,7 +507,7 @@
+@@ -531,7 +531,7 @@
          "default": "",
        },
        origin_trial_feature_name: "AIPromptAPIParams",
@@ -9,34 +9,34 @@
        origin_trial_allows_third_party: true,
      },
      {
-@@ -539,7 +539,7 @@
+@@ -563,7 +563,7 @@
          "default": "",
        },
        origin_trial_feature_name: "AIProofreaderAPI",
 -      origin_trial_os: ["win", "mac", "linux", "chromeos"],
 +      origin_trial_os: ["win", "mac", "linux", "chromeos", "openbsd", "freebsd"],
        origin_trial_allows_third_party: true,
-       base_feature_status: "disabled",  // feature state is enforced via plaster rewrite.
-       copied_from_base_feature_if: "overridden",
-@@ -554,7 +554,7 @@
+       brave_base_feature_overridden: true,
+       base_feature_status: "disabled",
+@@ -579,7 +579,7 @@
          "default": "",
        },
        origin_trial_feature_name: "AIRewriterAPI",
 -      origin_trial_os: ["win", "mac", "linux", "chromeos"],
 +      origin_trial_os: ["win", "mac", "linux", "chromeos", "openbsd", "freebsd"],
        origin_trial_allows_third_party: true,
-       base_feature_status: "disabled",  // feature state is enforced via plaster rewrite.
-       copied_from_base_feature_if: "overridden",
-@@ -598,7 +598,7 @@
+       brave_base_feature_overridden: true,
+       base_feature_status: "disabled",
+@@ -625,7 +625,7 @@
          "default": "",
        },
        origin_trial_feature_name: "AIWriterAPI",
 -      origin_trial_os: ["win", "mac", "linux", "chromeos"],
 +      origin_trial_os: ["win", "mac", "linux", "chromeos", "openbsd", "freebsd"],
        origin_trial_allows_third_party: true,
-       base_feature_status: "disabled",  // feature state is enforced via plaster rewrite.
-       copied_from_base_feature_if: "overridden",
-@@ -747,7 +747,7 @@
+       brave_base_feature_overridden: true,
+       base_feature_status: "disabled",
+@@ -783,7 +783,7 @@
        name: "AppTitle",
        status: "experimental",
        origin_trial_feature_name: "AppTitle",
@@ -45,7 +45,7 @@
        base_feature: "WebAppEnableAppTitle",
      },
      {
-@@ -1581,7 +1581,7 @@
+@@ -1634,7 +1634,7 @@
        name: "CSPHashesV1",
        base_feature: "none",
        origin_trial_feature_name: "CSPExtendedScriptSrcHashes",
@@ -54,7 +54,7 @@
        status: "experimental",
        public: true,
      },
-@@ -2624,7 +2624,7 @@
+@@ -2704,7 +2704,7 @@
        name: "DocumentIsolationPolicy",
        status: "experimental",
        origin_trial_feature_name: "DocumentIsolationPolicy",
@@ -63,7 +63,7 @@
        base_feature: "none",
      },
      {
-@@ -2855,7 +2855,7 @@
+@@ -2929,7 +2929,7 @@
        public: true,
        origin_trial_feature_name: "EmailVerificationProtocol",
        origin_trial_allows_third_party: true,
@@ -72,7 +72,7 @@
        status: "experimental",
        base_feature: "none",
        browser_process_read_access: true,
-@@ -3063,7 +3063,7 @@
+@@ -3151,7 +3151,7 @@
        base_feature: "none",
        public: true,
        origin_trial_feature_name: "FedCmMultipleIdentityProviders",
@@ -81,7 +81,7 @@
        origin_trial_allows_third_party: true,
      },
      {
-@@ -7110,7 +7110,7 @@
+@@ -7265,7 +7265,7 @@
        name: "UnrestrictedSharedArrayBuffer",
        base_feature: "none",
        origin_trial_feature_name: "UnrestrictedSharedArrayBuffer",
@@ -90,7 +90,7 @@
      },
      // Enables using policy-controlled feature "usb-unrestricted" to allow
      // isolated context to access protected USB interface classes and to
-@@ -7357,7 +7357,7 @@
+@@ -7530,7 +7530,7 @@
      {
        name: "WebAppScopeExtensions",
        origin_trial_feature_name: "WebAppScopeExtensions",

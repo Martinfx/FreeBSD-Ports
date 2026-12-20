@@ -1,4 +1,4 @@
---- src/ui/views/window/frame_background.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/views/window/frame_background.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/views/window/frame_background.cc
 @@ -110,7 +110,7 @@ void FrameBackground::PaintMaximized(gfx
                                       int width) const {

@@ -1,6 +1,6 @@
---- src/third_party/blink/renderer/platform/wtf/stack_util.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/blink/renderer/platform/wtf/stack_util.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/blink/renderer/platform/wtf/stack_util.cc
-@@ -22,6 +22,11 @@ extern "C" void* __libc_stack_end;  // N
+@@ -29,6 +29,11 @@ extern "C" void* __libc_stack_end;  // N
  #include <sanitizer/asan_interface.h>
  #endif
  
@@ -11,8 +11,8 @@
 +
  namespace blink {
  
- size_t GetUnderestimatedStackSize() {
-@@ -66,6 +71,8 @@ size_t GetUnderestimatedStackSize() {
+ #if BUILDFLAG(IS_WIN) && defined(COMPILER_MSVC) && !defined(ADDRESS_SANITIZER)
+@@ -109,6 +114,8 @@ size_t GetUnderestimatedStackSize() {
    //    low as 512k.
    //
    return 512 * 1024;
@@ -21,7 +21,7 @@
  #elif BUILDFLAG(IS_APPLE)
    // pthread_get_stacksize_np() returns too low a value for the main thread on
    // OSX 10.9,
-@@ -157,6 +164,13 @@ void* GetStackStartImpl() {
+@@ -204,6 +211,13 @@ void* GetStackStartImpl() {
    ::GetCurrentThreadStackLimits(&low_limit, &high_limit);
    return reinterpret_cast<void*>(high_limit);
  #endif

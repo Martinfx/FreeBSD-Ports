@@ -1,4 +1,4 @@
---- src/base/allocator/partition_allocator/src/partition_alloc/page_allocator_internals_posix.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/allocator/partition_allocator/src/partition_alloc/page_allocator_internals_posix.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/allocator/partition_allocator/src/partition_alloc/page_allocator_internals_posix.cc
 @@ -45,7 +45,7 @@ uint32_t SecTaskGetCodeSignStatus(SecTas
  

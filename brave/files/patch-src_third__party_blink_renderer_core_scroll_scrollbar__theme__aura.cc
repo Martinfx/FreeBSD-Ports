@@ -1,4 +1,4 @@
---- src/third_party/blink/renderer/core/scroll/scrollbar_theme_aura.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/blink/renderer/core/scroll/scrollbar_theme_aura.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/blink/renderer/core/scroll/scrollbar_theme_aura.cc
 @@ -123,7 +123,7 @@ bool ScrollbarThemeAura::SupportsDragSna
  // Disable snapback on desktop Linux to better integrate with the desktop

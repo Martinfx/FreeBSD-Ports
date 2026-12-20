@@ -1,4 +1,4 @@
---- src/content/utility/on_device_model/on_device_model_sandbox_init.h.orig	2026-11-24 12:50:30 UTC
+--- src/content/utility/on_device_model/on_device_model_sandbox_init.h.orig	2026-12-13 22:48:31 UTC
 +++ src/content/utility/on_device_model/on_device_model_sandbox_init.h
 @@ -11,6 +11,10 @@
  #include "sandbox/policy/linux/sandbox_linux.h"
@@ -10,8 +10,8 @@
 +
  namespace on_device_model {
  
- // Must be called in the service's process before sandbox initialization.
-@@ -21,7 +25,7 @@ namespace on_device_model {
+ // This file and the corresponding .cc file require a review from Linux sandbox
+@@ -35,7 +39,7 @@ bool WasPreSandboxInitCalled();
  // Must be called in the service's process after the run loop finished.
  [[nodiscard]] bool Shutdown();
  

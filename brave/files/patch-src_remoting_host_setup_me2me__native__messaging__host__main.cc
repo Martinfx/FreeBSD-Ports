@@ -1,4 +1,4 @@
---- src/remoting/host/setup/me2me_native_messaging_host_main.cc.orig	2026-11-24 12:50:30 UTC
+--- src/remoting/host/setup/me2me_native_messaging_host_main.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/remoting/host/setup/me2me_native_messaging_host_main.cc
 @@ -42,7 +42,7 @@
  #include "base/apple/scoped_nsautorelease_pool.h"

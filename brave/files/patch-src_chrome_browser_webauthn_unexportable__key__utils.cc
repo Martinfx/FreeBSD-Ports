@@ -1,4 +1,4 @@
---- src/chrome/browser/webauthn/unexportable_key_utils.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/webauthn/unexportable_key_utils.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/webauthn/unexportable_key_utils.cc
 @@ -79,7 +79,7 @@ GetWebAuthnUnexportableKeyProvider() {
    }

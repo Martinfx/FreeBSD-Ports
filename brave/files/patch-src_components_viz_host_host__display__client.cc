@@ -1,4 +1,4 @@
---- src/components/viz/host/host_display_client.cc.orig	2026-11-24 12:50:30 UTC
+--- src/components/viz/host/host_display_client.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/components/viz/host/host_display_client.cc
 @@ -67,7 +67,7 @@ void HostDisplayClient::AddChildWindowTo
  }

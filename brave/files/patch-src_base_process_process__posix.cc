@@ -1,4 +1,4 @@
---- src/base/process/process_posix.cc.orig	2026-11-24 12:50:30 UTC
+--- src/base/process/process_posix.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/base/process/process_posix.cc
 @@ -25,7 +25,7 @@
  #include "base/trace_event/trace_event.h"

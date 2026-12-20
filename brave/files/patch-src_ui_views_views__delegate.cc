@@ -1,4 +1,4 @@
---- src/ui/views/views_delegate.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/views/views_delegate.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/views/views_delegate.cc
 @@ -92,7 +92,7 @@ bool ViewsDelegate::IsWindowInMetro(gfx:
    return false;

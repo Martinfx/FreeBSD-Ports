@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/omnibox/omnibox_pedal_implementations.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/omnibox/omnibox_pedal_implementations.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/omnibox/omnibox_pedal_implementations.cc
-@@ -2028,7 +2028,7 @@ const gfx::VectorIcon& GetSharingHubVect
+@@ -2027,7 +2027,7 @@ const gfx::VectorIcon& GetSharingHubVect
    return features::IsRoundedIconsEnabled()
               ? omnibox::kShareWindowsIcon
               : omnibox::kShareWinChromeRefreshOldIcon;

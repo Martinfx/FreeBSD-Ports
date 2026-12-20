@@ -1,6 +1,6 @@
---- src/chrome/browser/safe_browsing/safe_browsing_service.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/safe_browsing/safe_browsing_service.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/safe_browsing/safe_browsing_service.cc
-@@ -81,7 +81,7 @@
+@@ -77,7 +77,7 @@
  #include "services/preferences/public/mojom/tracked_preference_validation_delegate.mojom.h"
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN) || \
@@ -9,7 +9,7 @@
  #include "chrome/browser/safe_browsing/security_settings_bundle_toast_helper.h"
  #endif
  
-@@ -172,7 +172,7 @@ void TriggerSecuritySettingsBundleToastI
+@@ -168,7 +168,7 @@ void TriggerSecuritySettingsBundleToastI
    }
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_WIN) || \

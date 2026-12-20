@@ -1,4 +1,4 @@
---- src/ui/views/widget/desktop_aura/desktop_window_tree_host_platform.cc.orig	2026-11-24 12:50:30 UTC
+--- src/ui/views/widget/desktop_aura/desktop_window_tree_host_platform.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/ui/views/widget/desktop_aura/desktop_window_tree_host_platform.cc
 @@ -53,7 +53,7 @@
  #include "ui/wm/core/window_util.h"
@@ -18,7 +18,7 @@
        std::make_unique<DesktopDragDropClientOzoneLinux>(window(), drag_handler);
  #else
        std::make_unique<DesktopDragDropClientOzone>(window(), drag_handler);
-@@ -1342,7 +1342,7 @@ bool DesktopWindowTreeHostPlatform::Rota
+@@ -1343,7 +1343,7 @@ bool DesktopWindowTreeHostPlatform::Rota
  // DesktopWindowTreeHost:
  
  // Linux subclasses this host and adds some Linux specific bits.

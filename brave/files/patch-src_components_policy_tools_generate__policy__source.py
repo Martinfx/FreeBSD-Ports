@@ -1,4 +1,4 @@
---- src/components/policy/tools/generate_policy_source.py.orig	2026-11-24 12:50:30 UTC
+--- src/components/policy/tools/generate_policy_source.py.orig	2026-12-13 22:48:31 UTC
 +++ src/components/policy/tools/generate_policy_source.py
 @@ -36,9 +36,9 @@ PLATFORM_STRINGS = {
    'ios': ['ios'],

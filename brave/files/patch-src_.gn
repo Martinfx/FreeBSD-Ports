@@ -1,6 +1,6 @@
---- src/.gn.orig	2026-11-24 12:50:30 UTC
+--- src/.gn.orig	2026-12-13 22:48:31 UTC
 +++ src/.gn
-@@ -13,7 +13,7 @@ import("//third_party/angle/dotfile_sett
+@@ -15,7 +15,7 @@ check_includes_strict_exceptions += brav
  buildconfig = "//build/config/BUILDCONFIG.gn"
  
  # The hermetic Python interpreter to use by default.

@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/webui/certificate_manager/certificate_manager_handler.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/certificate_manager/certificate_manager_handler.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/certificate_manager/certificate_manager_handler.cc
 @@ -216,7 +216,7 @@ CertificateManagerPageHandler::GetCertSo
                  CERTIFICATE_TRUST_TYPE_DISTRUSTED,

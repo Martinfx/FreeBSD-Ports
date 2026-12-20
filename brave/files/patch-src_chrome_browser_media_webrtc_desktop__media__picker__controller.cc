@@ -1,4 +1,4 @@
---- src/chrome/browser/media/webrtc/desktop_media_picker_controller.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/media/webrtc/desktop_media_picker_controller.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/media/webrtc/desktop_media_picker_controller.cc
 @@ -115,7 +115,7 @@ bool DesktopMediaPickerController::IsSys
    } else {

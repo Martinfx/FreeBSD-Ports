@@ -1,4 +1,4 @@
---- src/chrome/browser/chrome_content_browser_client_navigation_throttles.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/chrome_content_browser_client_navigation_throttles.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/chrome_content_browser_client_navigation_throttles.cc
 @@ -151,7 +151,7 @@
  #include "chrome/browser/captive_portal/captive_portal_service_factory.h"
@@ -9,7 +9,7 @@
  #include "chrome/browser/browser_switcher/browser_switcher_navigation_throttle.h"
  #include "chrome/browser/enterprise/profile_management/oidc_auth_response_capture_navigation_throttle.h"
  #include "chrome/browser/enterprise/profile_management/profile_management_navigation_throttle.h"
-@@ -455,7 +455,7 @@ void CreateAndAddChromeThrottlesForNavig
+@@ -464,7 +464,7 @@ void CreateAndAddChromeThrottlesForNavig
      TypedNavigationUpgradeThrottle::MaybeCreateAndAdd(registry);
    }
  
@@ -18,7 +18,7 @@
    WebAppSettingsNavigationThrottle::MaybeCreateAndAdd(registry);
    profile_management::ProfileManagementNavigationThrottle::MaybeCreateAndAdd(
        registry);
-@@ -528,7 +528,7 @@ void CreateAndAddChromeThrottlesForNavig
+@@ -537,7 +537,7 @@ void CreateAndAddChromeThrottlesForNavig
        registry, ui_manager);
  #endif  // BUILDFLAG(SAFE_BROWSING_AVAILABLE)
  

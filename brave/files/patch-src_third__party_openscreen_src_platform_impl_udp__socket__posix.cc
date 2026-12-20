@@ -1,4 +1,4 @@
---- src/third_party/openscreen/src/platform/impl/udp_socket_posix.cc.orig	2026-11-24 12:50:30 UTC
+--- src/third_party/openscreen/src/platform/impl/udp_socket_posix.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/third_party/openscreen/src/platform/impl/udp_socket_posix.cc
 @@ -405,7 +405,7 @@ ErrorOr<UdpPacket> ReceiveMessageInterna
    // it's not a fatal error, we will just allocate kMaxUdpBufferSize

@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/webui/management/management_ui_constants.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/ui/webui/management/management_ui_constants.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/ui/webui/management/management_ui_constants.cc
 @@ -96,7 +96,7 @@ const char kProfileReportingExtension[]
  const char kProfileReportingPolicy[] = "profileReportingPolicy";

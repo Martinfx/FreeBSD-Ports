@@ -1,4 +1,4 @@
---- src/chrome/browser/headless/headless_mode_init.cc.orig	2026-11-24 12:50:30 UTC
+--- src/chrome/browser/headless/headless_mode_init.cc.orig	2026-12-13 22:48:31 UTC
 +++ src/chrome/browser/headless/headless_mode_init.cc
 @@ -11,7 +11,7 @@
  // New headless mode is available on Linux, Windows and Mac platforms.
@@ -15,10 +15,10 @@
  
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
- #include "ui/gl/gl_switches.h"               // nogncheck
- #include "ui/ozone/public/ozone_switches.h"  // nogncheck
- #endif
-@@ -93,7 +93,7 @@ class HeadlessModeHandleImpl : public He
+ #include "components/headless/gpu_util/headless_gpu_util.h"  // nogncheck
+ #include "ui/gl/gl_switches.h"                               // nogncheck
+ #include "ui/ozone/public/ozone_switches.h"                  // nogncheck
+@@ -94,7 +94,7 @@ class HeadlessModeHandleImpl : public He
        command_line.AppendSwitchPath(switches::kUserDataDir, user_data_dir);
      }
  

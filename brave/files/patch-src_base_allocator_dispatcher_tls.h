@@ -1,6 +1,6 @@
---- src/base/allocator/dispatcher/tls.h.orig	2026-11-24 12:50:30 UTC
+--- src/base/allocator/dispatcher/tls.h.orig	2026-12-13 22:48:31 UTC
 +++ src/base/allocator/dispatcher/tls.h
-@@ -83,7 +83,7 @@ struct BASE_EXPORT MMapAllocator {
+@@ -88,7 +88,7 @@ struct BASE_EXPORT MMapAllocator {
    constexpr static size_t AllocationChunkSize = 16384;
  #elif BUILDFLAG(IS_ANDROID) && defined(ARCH_CPU_64_BITS)
    constexpr static size_t AllocationChunkSize = 16384;

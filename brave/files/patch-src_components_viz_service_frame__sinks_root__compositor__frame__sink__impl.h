@@ -1,4 +1,4 @@
---- src/components/viz/service/frame_sinks/root_compositor_frame_sink_impl.h.orig	2026-11-24 12:50:30 UTC
+--- src/components/viz/service/frame_sinks/root_compositor_frame_sink_impl.h.orig	2026-12-13 22:48:31 UTC
 +++ src/components/viz/service/frame_sinks/root_compositor_frame_sink_impl.h
 @@ -227,7 +227,7 @@ class VIZ_SERVICE_EXPORT RootCompositorF
    base::TimeDelta display_frame_interval_ = BeginFrameArgs::DefaultInterval();

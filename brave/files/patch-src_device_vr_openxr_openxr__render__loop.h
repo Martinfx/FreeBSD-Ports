@@ -1,4 +1,4 @@
---- src/device/vr/openxr/openxr_render_loop.h.orig	2026-11-24 12:50:30 UTC
+--- src/device/vr/openxr/openxr_render_loop.h.orig	2026-12-13 22:48:31 UTC
 +++ src/device/vr/openxr/openxr_render_loop.h
 @@ -38,7 +38,7 @@
  #include "third_party/openxr/src/include/openxr/openxr.h"
