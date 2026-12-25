@@ -1,6 +1,6 @@
---- src/third_party/blink/renderer/modules/webgl/webgl_rendering_context_base.cc.orig	2026-12-13 22:48:31 UTC
+--- src/third_party/blink/renderer/modules/webgl/webgl_rendering_context_base.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/third_party/blink/renderer/modules/webgl/webgl_rendering_context_base.cc
-@@ -6882,7 +6882,7 @@ void WebGLRenderingContextBase::TexImage
+@@ -6870,7 +6870,7 @@ void WebGLRenderingContextBase::TexImag
    // unmultiply has been requested or we need to never premultiply for Image
    // creation from a VideoFrame.
  
