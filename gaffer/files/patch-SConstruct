@@ -88,3 +88,21 @@
  # Optionally add vTune requirements
  
  if os.path.exists( env.subst("$VTUNE_ROOT") ):
+@@ -1979,6 +2013,17 @@ for libraryName, libraryDef in libraries
+ 
+ 	def buildSchema( target, source, env ) :
+ 
++		# FreeBSD : graphics/openusd only has `usdGenSchema` when it is built with
++		# Python support. Without it, use the files generated in advance.
++
++		if shutil.which( "usdGenSchema", path = commandEnv["ENV"]["PATH"] ) is None :
++			for t in target :
++				shutil.copyfile(
++					os.path.join( "usdSchemas", "generated", os.path.basename( os.path.dirname( str( t ) ) ), os.path.basename( str( t ) ) ),
++					str( t )
++				)
++			return
++
+ 		# Write a basic `plugInfo.json` file.
+ 
+ 		targetDir = os.path.dirname( str( target[0] ) )
