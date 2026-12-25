@@ -1,5 +1,5 @@
 PORTNAME=	gaffer
-DISTVERSION=	1.7.3.0
+DISTVERSION=	1.7.9.0
 CATEGORIES=	graphics
 
 MAINTAINER=	freebsd@sysctl.cz

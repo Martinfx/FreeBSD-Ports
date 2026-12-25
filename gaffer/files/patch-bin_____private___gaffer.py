@@ -1,4 +1,4 @@
---- bin/__private/_gaffer.py.orig	2026-09-26 22:42:14 UTC
+--- bin/__private/_gaffer.py.orig	2026-12-23 23:42:09 UTC
 +++ bin/__private/_gaffer.py
 @@ -48,7 +48,7 @@ libraryPath = {
  	"linux" : "LD_LIBRARY_PATH",
@@ -63,7 +63,7 @@
  		return
  
  	onnxRoot = pathlib.Path( os.environ.get( "ONNX_ROOT" ) )
-@@ -375,6 +408,8 @@ setUp3rdPartyExtensions()
+@@ -378,6 +411,8 @@ setUp3rdPartyExtensions()
  
  # Enable scoped enum shortcuts to preserve compatibility with PySide2.
  os.environ["PYSIDE63_OPTION_PYTHON_ENUM"] = "0x08" # ENOPT_SCOPED_SHORTCUT

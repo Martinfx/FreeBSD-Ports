@@ -1,4 +1,4 @@
---- SConstruct.orig	2026-09-26 22:42:14 UTC
+--- SConstruct.orig	2026-12-23 23:42:09 UTC
 +++ SConstruct
 @@ -470,7 +470,8 @@ if env["PLATFORM"] != "win32" :
  
@@ -56,7 +56,17 @@
  			"LIBPATH" : [ "$ONNX_ROOT/lib" ],
  			"LIBS" : [ "GafferBindings", "GafferImage", "GafferML", "onnxruntime", "GafferScene", "IECoreScene$CORTEX_LIB_SUFFIX" ],
  		},
-@@ -1669,6 +1687,21 @@ else :
+@@ -1402,7 +1420,8 @@ libraries = {
+ 				"OpenImageIO$OIIO_LIB_SUFFIX", "OpenImageIO_Util$OIIO_LIB_SUFFIX", "oslexec$OSL_LIB_SUFFIX", "oslcomp$OSL_LIB_SUFFIX", "oslquery$OSL_LIB_SUFFIX",
+ 				"openvdb$VDB_LIB_SUFFIX", "Alembic", "osdCPU", "OpenColorIO$OCIO_LIB_SUFFIX", "embree4", "openpgl", "zstd",
+ 			],
+-			"CXXFLAGS" : [ systemIncludeArgument, "$CYCLES_ROOT/include" ] + ( [ "-msse4.2" ] if sys.platform == "linux" else [] ),
++			# FreeBSD : as on Linux, but only on amd64, because aarch64 is supported too.
++			"CXXFLAGS" : [ systemIncludeArgument, "$CYCLES_ROOT/include" ] + ( [ "-msse4.2" ] if sys.platform == "linux" or ( sys.platform.startswith( "freebsd" ) and os.uname().machine == "amd64" ) else [] ),
+ 			"CPPDEFINES" : cyclesDefines,
+ 			"FRAMEWORKS" : [ "Foundation", "Metal", "IOKit" ],
+ 		},
+@@ -1669,6 +1688,21 @@ else :
  	libraries["IECoreRenderMan"]["envAppends"]["LIBS"].extend( [ "dl" ] )
  	libraries["GafferCycles"]["envAppends"]["LIBS"].extend( [ "dl" ] )
  
