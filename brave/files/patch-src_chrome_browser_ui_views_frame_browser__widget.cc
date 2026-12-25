@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/views/frame/browser_widget.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/browser/ui/views/frame/browser_widget.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/browser/ui/views/frame/browser_widget.cc
 @@ -52,7 +52,7 @@
  #include "ui/aura/window.h"
@@ -9,7 +9,7 @@
  #include "ui/linux/linux_ui.h"
  #include "ui/views/views_features.h"
  #endif
-@@ -89,7 +89,7 @@ class ThemeChangedObserver : public view
+@@ -89,7 +89,7 @@ class ThemeChangedObserver : public vie
  };
  
  bool IsUsingLinuxSystemTheme(Profile* profile) {
@@ -27,6 +27,15 @@
    params.startup_id =
        BrowserInitState::From(browser)->create_params().startup_id;
  #endif
+@@ -217,7 +217,7 @@ void BrowserWidget::InitBrowserWidget()
+     }
+   }
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+   // Pre-select the Linux native theme before `Init()` so initial view
+   // attachment uses the final `NativeTheme`.
+   if (base::FeatureList::IsEnabled(
 @@ -228,7 +228,7 @@ void BrowserWidget::InitBrowserWidget()
  
    Init(std::move(params));
@@ -45,7 +54,7 @@
    // Use the regular NativeTheme instance if running incognito mode or
    // enterprise isolated mode, regardless of system theme (gtk, qt etc).
    ui::NativeTheme* native_theme = ui::NativeTheme::GetInstanceForNativeUi();
-@@ -601,7 +601,7 @@ void BrowserWidget::OnTouchUiChanged() {
+@@ -601,7 +601,7 @@ void BrowserWidget::OnTouchUiChanged() 
  bool BrowserWidget::RegenerateFrameOnThemeChange(
      BrowserThemeChangeType theme_change_type) {
    bool need_regenerate = false;

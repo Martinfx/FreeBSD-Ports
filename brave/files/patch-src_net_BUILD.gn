@@ -1,4 +1,4 @@
---- src/net/BUILD.gn.orig	2026-12-13 22:48:31 UTC
+--- src/net/BUILD.gn.orig	2026-12-16 21:20:48 UTC
 +++ src/net/BUILD.gn
 @@ -104,7 +104,7 @@ net_configs = [
    "//build/config:precompiled_headers",
@@ -56,7 +56,7 @@
      sources += [
        "base/address_tracker_linux_test_util.cc",
        "base/address_tracker_linux_test_util.h",
-@@ -3339,7 +3352,7 @@ target(_test_target_type, "net_unittests
+@@ -3340,7 +3353,7 @@ target(_test_target_type, "net_unittest
      ]
    }
  
@@ -65,7 +65,7 @@
      sources += [
        "base/network_change_notifier_linux_unittest.cc",
        "proxy_resolution/linux/linux_system_proxy_resolution_service_unittest.cc",
-@@ -3347,7 +3360,7 @@ target(_test_target_type, "net_unittests
+@@ -3348,7 +3361,7 @@ target(_test_target_type, "net_unittest
      ]
    }
  
@@ -74,7 +74,7 @@
      sources += [
        "base/address_tracker_linux_unittest.cc",
        "base/network_interfaces_linux_unittest.cc",
-@@ -3493,6 +3506,10 @@ target(_test_target_type, "net_unittests
+@@ -3494,6 +3507,10 @@ target(_test_target_type, "net_unittest
      ]
    }
  
@@ -85,7 +85,7 @@
    if (enable_websockets) {
      sources += [
        "server/http_connection_unittest.cc",
-@@ -3551,7 +3568,7 @@ target(_test_target_type, "net_unittests
+@@ -3552,7 +3569,7 @@ target(_test_target_type, "net_unittest
    ]
    data_deps = [ "//testing/buildbot/filters:net_unittests_filters" ]
  
@@ -94,7 +94,7 @@
      sources += [ "tools/quic/quic_simple_server_test.cc" ]
    }
  
-@@ -3687,7 +3704,7 @@ target(_test_target_type, "net_unittests
+@@ -3688,7 +3705,7 @@ target(_test_target_type, "net_unittest
    }
  
    # Use getifaddrs() on POSIX platforms, except Linux.

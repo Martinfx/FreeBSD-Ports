@@ -1,6 +1,6 @@
---- src/media/capture/video/linux/video_capture_device_factory_v4l2.cc.orig	2026-12-13 22:48:31 UTC
+--- src/media/capture/video/linux/video_capture_device_factory_v4l2.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/media/capture/video/linux/video_capture_device_factory_v4l2.cc
-@@ -44,6 +44,7 @@ bool CompareCaptureDevices(const VideoCa
+@@ -44,6 +44,7 @@ bool CompareCaptureDevices(const VideoC
    return a.descriptor < b.descriptor;
  }
  
@@ -8,7 +8,23 @@
  // USB VID and PID are both 4 bytes long.
  const size_t kVidPidSize = 4;
  const size_t kMaxInterfaceNameSize = 256;
-@@ -94,11 +95,24 @@ std::string ExtractFileNameFromDeviceId(
+@@ -54,6 +55,7 @@ const char kVidPathTemplate[] = "/sys/c
+ const char kPidPathTemplate[] = "/sys/class/video4linux/%s/device/../idProduct";
+ const char kInterfacePathTemplate[] =
+     "/sys/class/video4linux/%s/device/interface";
++#endif
+ 
+ // Common sizes tried inside a stepwise or continuous frame size range.
+ constexpr gfx::Size kCommonFrameSizes[] = {
+@@ -76,6 +78,7 @@ bool IsInStepwiseRange(const v4l2_frmsi
+          (height - stepwise.min_height) % step_height == 0;
+ }
+ 
++#if !BUILDFLAG(IS_OPENBSD)
+ bool ReadIdFile(const std::string& path, std::string* id) {
+   std::string content;
+   if (!base::ReadFileToString(base::FilePath(path), &content)) {
+@@ -94,11 +97,24 @@ std::string ExtractFileNameFromDeviceId
    DCHECK(device_id.starts_with(kDevDir));
    return device_id.substr(kDevDir.length());
  }
@@ -33,7 +49,7 @@
      const base::FilePath path("/dev/");
      base::FileEnumerator enumerator(path, false, base::FileEnumerator::FILES,
                                      "video*");
-@@ -106,9 +120,13 @@ class DevVideoFilePathsDeviceProvider
+@@ -106,9 +122,13 @@ class DevVideoFilePathsDeviceProvider
        const base::FileEnumerator::FileInfo info = enumerator.GetInfo();
        target_container->emplace_back(path.value() + info.GetName().value());
      }
@@ -47,7 +63,7 @@
      const std::string file_name = ExtractFileNameFromDeviceId(device_id);
      std::string usb_id;
      const std::string vid_path =
-@@ -125,9 +143,13 @@ class DevVideoFilePathsDeviceProvider
+@@ -125,9 +145,13 @@ class DevVideoFilePathsDeviceProvider
      }
  
      return usb_id;
@@ -61,7 +77,7 @@
      const std::string file_name = ExtractFileNameFromDeviceId(device_id);
      const std::string interface_path =
          base::StringPrintf(kInterfacePathTemplate, file_name.c_str());
-@@ -138,6 +160,7 @@ class DevVideoFilePathsDeviceProvider
+@@ -138,6 +162,7 @@ class DevVideoFilePathsDeviceProvider
        return std::string();
      }
      return display_name;
@@ -69,7 +85,7 @@
    }
  };
  
-@@ -243,7 +266,7 @@ void VideoCaptureDeviceFactoryV4L2::GetD
+@@ -243,7 +268,7 @@ void VideoCaptureDeviceFactoryV4L2::Get
    std::move(callback).Run(std::move(devices_info));
  }
  
