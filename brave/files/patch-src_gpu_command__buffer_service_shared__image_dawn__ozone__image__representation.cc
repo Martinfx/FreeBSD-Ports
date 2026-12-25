@@ -1,6 +1,6 @@
---- src/gpu/command_buffer/service/shared_image/dawn_ozone_image_representation.cc.orig	2026-12-13 22:48:31 UTC
+--- src/gpu/command_buffer/service/shared_image/dawn_ozone_image_representation.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/gpu/command_buffer/service/shared_image/dawn_ozone_image_representation.cc
-@@ -199,6 +199,7 @@ void DawnOzoneImageRepresentation::EndAc
+@@ -199,6 +199,7 @@ void DawnOzoneImageRepresentation::EndA
    if (!texture_) {
      return;
    }
@@ -8,7 +8,7 @@
    wgpu::SharedTextureMemoryEndAccessState end_access_desc = {};
    wgpu::SharedTextureMemoryVkImageLayoutEndState end_layout{};
    end_access_desc.nextInChain = &end_layout;
-@@ -249,6 +250,12 @@ void DawnOzoneImageRepresentation::EndAc
+@@ -246,6 +247,12 @@ void DawnOzoneImageRepresentation::EndA
  
    texture_.Destroy();
    texture_ = nullptr;

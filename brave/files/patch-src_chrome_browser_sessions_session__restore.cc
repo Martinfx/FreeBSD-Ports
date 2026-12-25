@@ -1,4 +1,4 @@
---- src/chrome/browser/sessions/session_restore.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/browser/sessions/session_restore.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/browser/sessions/session_restore.cc
 @@ -140,7 +140,7 @@
  #include "ui/aura/window_occlusion_tracker.h"
@@ -9,10 +9,10 @@
  #include "chrome/browser/ui/webui/whats_new/whats_new_fetcher.h"
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
-@@ -1467,7 +1467,7 @@ class SessionRestoreImpl : public Browse
-       if (BraveIsScheduledForCleanup(url, profile_)) {
-         continue;
-       }
+@@ -1451,7 +1451,7 @@ class SessionRestoreImpl : public Brows
+     bool is_first_tab = true;
+     for (const auto& startup_tab : startup_tabs) {
+       const GURL& url = startup_tab.url;
 -#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
        if (url == whats_new::GetWebUIStartupURL()) {

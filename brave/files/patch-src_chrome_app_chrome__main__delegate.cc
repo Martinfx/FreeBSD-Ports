@@ -1,4 +1,4 @@
---- src/chrome/app/chrome_main_delegate.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/app/chrome_main_delegate.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/app/chrome_main_delegate.cc
 @@ -95,7 +95,7 @@
  #include "ui/webui/buildflags.h"
@@ -9,7 +9,7 @@
  #include "components/webapps/isolated_web_apps/scheme.h"
  #endif
  
-@@ -163,16 +163,16 @@
+@@ -163,11 +163,11 @@
  #include "v8/include/v8.h"
  #endif
  
@@ -21,12 +21,6 @@
 -#if BUILDFLAG(IS_LINUX)
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
  #include "base/nix/scoped_xdg_activation_token_injector.h"
- #endif
- 
- #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_ANDROID) || \
--    BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
-+    BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_BSD)
- #include "components/crash/core/app/crashpad.h"
  #endif
  
 @@ -227,12 +227,12 @@
@@ -44,7 +38,7 @@
  #include "chrome/browser/policy/policy_path_parser.h"  // nogncheck
  #endif
  
-@@ -272,7 +272,7 @@ ChromeMainDelegate::GetNonWildcardDomain
+@@ -272,7 +272,7 @@ ChromeMainDelegate::GetNonWildcardDomai
  #endif
        chrome::kChromeSearchScheme,
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || \
@@ -53,7 +47,7 @@
        webapps::kIsolatedAppScheme,
  #endif
        content::kChromeDevToolsScheme,    content::kChromeUIScheme,
-@@ -400,7 +400,7 @@ void AdjustLinuxOOMScore(const std::stri
+@@ -400,7 +400,7 @@ void AdjustLinuxOOMScore(const std::str
  // and resources loaded.
  bool SubprocessNeedsResourceBundle(const std::string& process_type) {
    return
@@ -62,7 +56,7 @@
        // The zygote process opens the resources for the renderers.
        process_type == switches::kZygoteProcess ||
  #endif
-@@ -493,7 +493,7 @@ bool HandleCreditsSwitch(const base::Com
+@@ -493,7 +493,7 @@ bool HandleCreditsSwitch(const base::Co
    return true;
  }
  
@@ -71,7 +65,7 @@
  // Show the man page if --help or -h is on the command line.
  void HandleHelpSwitches(const base::CommandLine& command_line) {
    if (command_line.HasSwitch(switches::kHelp) ||
-@@ -505,7 +505,7 @@ void HandleHelpSwitches(const base::Comm
+@@ -505,7 +505,7 @@ void HandleHelpSwitches(const base::Com
  }
  #endif  // BUILDFLAG(IS_LINUX)
  
@@ -80,7 +74,7 @@
  void SIGTERMProfilingShutdown(int signal) {
    content::Profiling::Stop();
    struct sigaction sigact;
-@@ -596,7 +596,7 @@ std::optional<int> AcquireProcessSinglet
+@@ -596,7 +596,7 @@ std::optional<int> AcquireProcessSingle
    // process can be exited.
    ChromeProcessSingleton::CreateInstance(user_data_dir);
  
@@ -89,7 +83,7 @@
    // Read the xdg-activation token and set it in the command line for the
    // duration of the notification in order to ensure this is propagated to an
    // already running browser process if it exists.
-@@ -680,7 +680,7 @@ void InitializeUserDataDir(base::Command
+@@ -680,7 +680,7 @@ void InitializeUserDataDir(base::Comman
    std::string process_type =
        command_line->GetSwitchValueASCII(switches::kProcessType);
  
@@ -98,7 +92,7 @@
    // On Linux, Chrome does not support running multiple copies under different
    // DISPLAYs, so the profile directory can be specified in the environment to
    // support the virtual desktop use-case.
-@@ -796,7 +796,7 @@ void RecordMainStartupMetrics(const Star
+@@ -796,7 +796,7 @@ void RecordMainStartupMetrics(const Sta
  #endif
  
  #if BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || \
@@ -107,7 +101,7 @@
    // Record the startup process creation time on supported platforms. On Android
    // this is recorded in ChromeMainDelegateAndroid.
    startup_metric_utils::GetCommon().RecordStartupProcessCreationTime(
-@@ -1306,7 +1306,7 @@ std::optional<int> ChromeMainDelegate::B
+@@ -1306,7 +1306,7 @@ std::optional<int> ChromeMainDelegate::
      return 0;  // Got a --credits switch; exit with a success error code.
    }
  
@@ -116,7 +110,7 @@
    // This will directly exit if the user asked for help.
    HandleHelpSwitches(command_line);
  #endif
-@@ -1731,7 +1731,7 @@ void ChromeMainDelegate::PreSandboxStart
+@@ -1731,7 +1731,7 @@ void ChromeMainDelegate::PreSandboxStar
      CHECK(!loaded_locale.empty()) << "Locale could not be found for " << locale;
    }
  
@@ -125,7 +119,7 @@
    // Zygote needs to call InitCrashReporter() in RunZygote().
    if (process_type != switches::kZygoteProcess &&
        !command_line.HasSwitch(switches::kDisableCrashpadForTesting)) {
-@@ -1776,7 +1776,7 @@ void ChromeMainDelegate::PreSandboxStart
+@@ -1776,7 +1776,7 @@ void ChromeMainDelegate::PreSandboxStar
    if (process_type.empty()) {
      // Initialize Ozone platform and add required feature flags as per
      // platform's properties.

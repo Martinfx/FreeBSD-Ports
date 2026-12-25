@@ -1,6 +1,6 @@
---- src/content/common/features.cc.orig	2026-12-13 22:48:31 UTC
+--- src/content/common/features.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/content/common/features.cc
-@@ -245,7 +245,7 @@ BASE_FEATURE(kKillOnUnexpectedOriginHead
+@@ -245,7 +245,7 @@ BASE_FEATURE(kKillOnUnexpectedOriginHea
  BASE_FEATURE(kEmbeddingRequiresOptIn, base::FEATURE_DISABLED_BY_DEFAULT);
  
  // Enables error reporting for JS errors inside DevTools frontend host
@@ -9,7 +9,7 @@
  BASE_FEATURE(kEnableDevToolsJsErrorReporting,
               base::FEATURE_DISABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
-@@ -308,12 +308,12 @@ BASE_FEATURE(kFocusRenderWidgetHostViewA
+@@ -308,12 +308,12 @@ BASE_FEATURE(kFocusRenderWidgetHostView
  // fetch fonts from the Browser's FontDataService. It is currently scoped to
  // Linux and ChromeOS. See
  // crbug.com/335680565.
@@ -24,7 +24,7 @@
  BASE_FEATURE(kFontDataServiceLinux, base::FEATURE_ENABLED_BY_DEFAULT);
  BASE_FEATURE_ENUM_PARAM(FontDataServiceTypefaceType,
                          kFontDataServiceTypefaceType,
-@@ -339,11 +339,11 @@ BASE_FEATURE(kFontDataManagerPrewarming,
+@@ -339,11 +339,11 @@ BASE_FEATURE(kFontDataManagerPrewarming
  BASE_FEATURE(kFontDataServiceForCSSLocalFonts,
               base::FEATURE_DISABLED_BY_DEFAULT);
  
@@ -38,7 +38,7 @@
    return base::FeatureList::IsEnabled(features::kFontDataServiceLinux);
  #elif BUILDFLAG(IS_CHROMEOS)
    return base::FeatureList::IsEnabled(features::kFontDataServiceChromeOS);
-@@ -909,7 +909,7 @@ BASE_FEATURE_PARAM(bool,
+@@ -922,7 +922,7 @@ BASE_FEATURE_PARAM(bool,
  // is handled at a different level and not through the interpretation of scroll
  // events.
  BASE_FEATURE(kTouchpadOverscrollHistoryNavigation,
