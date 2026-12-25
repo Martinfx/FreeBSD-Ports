@@ -1,10 +1,12 @@
-TIMESTAMP = 1798176144
+TIMESTAMP = 1798176471
 SHA256 (chromium-159.0.8154.113-lite.tar.xz) = 6248d775156777571ae91deea670242da0027395bdf8368a52bdfc774a7d3e6d
 SIZE (chromium-159.0.8154.113-lite.tar.xz) = 981160392
 SHA256 (microsoft-TypeScript-v7.0.2_GH0.tar.gz) = 8472f284b1465f5c4826a64c88853eccba667446f31a435ed1d0b28d373dbc0b
 SIZE (microsoft-TypeScript-v7.0.2_GH0.tar.gz) = 49788068
 SHA256 (TypeScript-7.0.2-vendor.tar.gz) = 2128fab8682400f0f3c61f567344569b587102ce43accc9e97378fa4d14b6575
 SIZE (TypeScript-7.0.2-vendor.tar.gz) = 3166777
+SHA256 (brave-node-modules-1.101.68.tar.xz) = 49d24452d9ac58c751bd6cb8a9e134eff63ce68d647ce3f08812a6a66c38c7b5
+SIZE (brave-node-modules-1.101.68.tar.xz) = 88812176
 SHA256 (brave-brave-browser-v1.101.68_GH0.tar.gz) = dec57eb8e90af09938ffe41ae9e905aa6d191d4fe29b480825313a94eb40c2e3
 SIZE (brave-brave-browser-v1.101.68_GH0.tar.gz) = 223629
 SHA256 (brave-brave-core-v1.101.68_GH0.tar.gz) = 2b5d32333c905d8cfc5a962aa4404ea0a69942fbd012ca369037f1ea805df7ac
