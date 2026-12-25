@@ -1,4 +1,4 @@
---- contrib/IECoreUSD/python/IECoreUSD/__init__.py.orig	2026-09-10 21:49:58 UTC
+--- contrib/IECoreUSD/python/IECoreUSD/__init__.py.orig	2026-12-04 12:10:59 UTC
 +++ contrib/IECoreUSD/python/IECoreUSD/__init__.py
 @@ -36,9 +36,14 @@
  # we get a weird exception when we later load the pxr modules. We're not
@@ -16,5 +16,5 @@
 +except ImportError :
 +	pass
  
- from ._IECoreUSD import *
+ __import__( "IECoreScene" )
  
