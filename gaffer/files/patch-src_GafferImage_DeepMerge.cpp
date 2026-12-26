@@ -1,6 +1,6 @@
---- src/GafferImage/DeepMerge.cpp.orig	2026-09-25 06:15:48 UTC
+--- src/GafferImage/DeepMerge.cpp.orig	2026-12-23 23:42:09 UTC
 +++ src/GafferImage/DeepMerge.cpp
-@@ -260,7 +260,9 @@ void DeepMerge::compute( Gaffer::ValuePl
+@@ -432,7 +432,9 @@ void DeepMerge::compute( Gaffer::ValuePl
  
  	// Accumulate the output sample counts into a running offset
  	int accum = 0;
@@ -11,9 +11,9 @@
  	for( unsigned int o = 0; o < numInputs * ImagePlug::tilePixels(); o++ )
  	{
  		accum += *offsetPtr;
-@@ -443,7 +445,8 @@ IECore::ConstFloatVectorDataPtr DeepMerg
+@@ -739,7 +741,8 @@ IECore::ConstFloatVectorDataPtr DeepMerg
  		{
- 			channelDatas[j] = inP->channelDataPlug()->getValue();
+ 			continue;
  		}
 -		channelPtrs[j] = &channelDatas[j]->readable()[0];
 +		// `data()` rather than `&[0]`, because deep tiles may have no samples.

@@ -33,7 +33,11 @@ LOCATE_DEPENDENCY_LIBPATH = [
 	"%%LOCALBASE%%/lib",
 	"%%QT_LIBDIR%%",
 ]
-LOCATE_DEPENDENCY_PYTHONPATH = "%%PYTHON_SITELIBDIR%%:%%LOCALBASE%%/lib/python"
+# USD's Python modules, but not the directories left by a USD that has since
+# been removed, because Python would import them as empty modules.
+LOCATE_DEPENDENCY_PYTHONPATH = "%%PYTHON_SITELIBDIR%%"
+if __import__( "os" ).path.isfile( "%%LOCALBASE%%/lib/python/pxr/__init__.py" ) :
+	LOCATE_DEPENDENCY_PYTHONPATH += ":%%LOCALBASE%%/lib/python"
 LOCATE_DEPENDENCY_RESOURCESPATH = "%%WRKSRC_resources%%/resources"
 
 OSLHOME = "%%LOCALBASE%%"

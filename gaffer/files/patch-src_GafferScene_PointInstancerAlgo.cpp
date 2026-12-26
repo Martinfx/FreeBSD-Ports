@@ -1,6 +1,6 @@
---- src/GafferScene/PointInstancerAlgo.cpp.orig	2026-09-25 06:15:48 UTC
+--- src/GafferScene/PointInstancerAlgo.cpp.orig	2026-12-23 23:42:09 UTC
 +++ src/GafferScene/PointInstancerAlgo.cpp
-@@ -482,7 +482,8 @@ IECoreScene::PointInstancerPtr Private::
+@@ -506,7 +506,8 @@ IECoreScene::PointInstancerPtr Private::
  
  	PointInstancer::VisibilityQuery visibilityQuery( *instancer );
  

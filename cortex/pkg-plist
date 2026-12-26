@@ -570,6 +570,7 @@ include/IECoreUSD/PrimitiveAlgo.h
 include/IECoreUSD/PrimitiveAlgo.inl
 include/IECoreUSD/SceneCacheDataAlgo.h
 include/IECoreUSD/ShaderAlgo.h
+include/IECoreUSD/StageAlgo.h
 include/IECoreUSD/TypeTraits.h
 include/IECoreVDB/Export.h
 include/IECoreVDB/TypeIds.h

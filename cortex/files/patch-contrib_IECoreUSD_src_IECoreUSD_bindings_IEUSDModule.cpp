@@ -1,6 +1,6 @@
---- contrib/IECoreUSD/src/IECoreUSD/bindings/IEUSDModule.cpp.orig	2026-09-10 21:49:58 UTC
+--- contrib/IECoreUSD/src/IECoreUSD/bindings/IEUSDModule.cpp.orig	2026-12-04 12:10:59 UTC
 +++ contrib/IECoreUSD/src/IECoreUSD/bindings/IEUSDModule.cpp
-@@ -39,8 +39,11 @@
+@@ -40,8 +40,11 @@
  
  #include "IECore/IndexedIO.h"
  
@@ -14,7 +14,7 @@
  #endif
  
  #include "boost/python.hpp"
-@@ -90,7 +93,7 @@
+@@ -91,7 +94,7 @@
  	return vectorToList( path );
  }
  
@@ -23,7 +23,7 @@
  
  // Registers `boost::python` converters for types
  // wrapped using `pxr_boost::python`.
-@@ -119,13 +122,13 @@
+@@ -142,13 +145,13 @@
  
  };
  
