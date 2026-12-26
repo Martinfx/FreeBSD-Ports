@@ -72,7 +72,9 @@ OPTIONS_SUB=		yes
 CYCLES_DESC=		Cycles renderer (GafferCycles)
 # GafferCycles links the static libraries of Cycles and the libraries these
 # use, and Cycles needs its resource path in ${LOCALBASE}/share/cycles.
-CYCLES_BUILD_DEPENDS=	${LOCALBASE}/share/cycles/cycles_definitions.txt:graphics/cycles
+# The minimum version makes sure that the static libraries were built with the
+# same OpenVDB and OpenShadingLanguage that GafferCycles is linked with.
+CYCLES_BUILD_DEPENDS=	cycles>=5.1.0_4:graphics/cycles
 CYCLES_LIB_DEPENDS=	libAlembic.so:graphics/alembic \
 			libOpenImageDenoise.so:graphics/oidn \
 			libopenpgl.so:graphics/openpgl \
