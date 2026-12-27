@@ -1,6 +1,6 @@
 PORTNAME=	opencircuitx
 DISTVERSIONPREFIX=	v
-DISTVERSION=	1.1.0
+DISTVERSION=	1.1.1
 CATEGORIES=	devel
 
 MAINTAINER=	freebsd@sysctl.cz
