@@ -1,4 +1,4 @@
---- src/chrome/browser/about_flags.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/browser/about_flags.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/browser/about_flags.cc
 @@ -359,13 +359,13 @@
  #include "components/stylus_handwriting/win/features.h"
@@ -83,7 +83,7 @@
  
  const FeatureEntry::FeatureParam kNtpNextAllowDisablement[] = {
      {"NtpNextDisablementContextMenuParam", "true"},
-@@ -3390,7 +3407,7 @@ const FeatureEntry::FeatureVariation kCl
+@@ -3390,7 +3407,7 @@ const FeatureEntry::FeatureVariation kC
  #endif  // BUILDFLAG(IS_ANDROID)
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || \
@@ -92,7 +92,7 @@
  const flags_ui::FeatureEntry::FeatureParam kPwaNavigationCapturingDefaultOn[] =
      {{"link_capturing_state", "on_by_default"}};
  const flags_ui::FeatureEntry::FeatureParam kPwaNavigationCapturingDefaultOff[] =
-@@ -3494,7 +3511,7 @@ const FeatureEntry::FeatureVariation kCo
+@@ -3494,7 +3511,7 @@ const FeatureEntry::FeatureVariation kC
      {"30 char - 2sec", kComposeSelectionNudge_30_2s, nullptr}};
  #endif  // ENABLE_COMPOSE
  
@@ -101,7 +101,7 @@
  const FeatureEntry::FeatureParam kLocationProviderManagerModeNetworkOnly[] = {
      {"LocationProviderManagerMode", "NetworkOnly"}};
  const FeatureEntry::FeatureParam kLocationProviderManagerModePlatformOnly[] = {
-@@ -3584,7 +3601,7 @@ const FeatureEntry::FeatureVariation kSe
+@@ -3584,7 +3601,7 @@ const FeatureEntry::FeatureVariation kS
  #endif  // BUILDFLAG(IS_ANDROID)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -110,7 +110,7 @@
  const FeatureEntry::FeatureParam kContextualCueingEnabledNoEngagementCap[] = {
      {"BackoffTime", "0h"},
      {"BackoffMultiplierBase", "0.0"},
-@@ -4493,7 +4510,7 @@ const FeatureEntry::FeatureVariation kXp
+@@ -4493,7 +4510,7 @@ const FeatureEntry::FeatureVariation kX
  };
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -119,7 +119,7 @@
  const FeatureEntry::FeatureParam kCrossDeviceSigninFromDesktopDefaultUrl[] = {
      {"url",
       "https://www.google.com/chrome/go-mobile?entry_point_id=1&email=$1"},
-@@ -6048,7 +6065,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -6048,7 +6065,7 @@ const FeatureEntry kFeatureEntries[] = 
       flag_descriptions::kEnableProcessIsolationUiDescription, kOsWin,
       FEATURE_VALUE_TYPE(features::kProcessIsolationSettings)},
  #endif  // BUILDFLAG(IS_WIN)
@@ -128,7 +128,7 @@
      {"enable-iwa-key-distribution-component",
       flag_descriptions::kEnableIwaKeyDistributionComponentName,
       flag_descriptions::kEnableIwaKeyDistributionComponentDescription,
-@@ -6250,7 +6267,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -6250,7 +6267,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(media::kUseSCContentSharingPicker)},
  #endif  // BUILDFLAG(IS_MAC)
  
@@ -137,7 +137,7 @@
      {"pulseaudio-loopback-for-cast",
       flag_descriptions::kPulseaudioLoopbackForCastName,
       flag_descriptions::kPulseaudioLoopbackForCastDescription, kOsLinux,
-@@ -6265,6 +6282,16 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -6265,6 +6282,16 @@ const FeatureEntry kFeatureEntries[] = 
       flag_descriptions::kWaylandSessionManagementName,
       flag_descriptions::kWaylandSessionManagementDescription, kOsLinux,
       FEATURE_VALUE_TYPE(features::kWaylandSessionManagement)},
@@ -154,7 +154,7 @@
  #endif  // BUILDFLAG(IS_LINUX)
  
  #if BUILDFLAG(ENABLE_VR)
-@@ -6642,7 +6669,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -6642,7 +6669,7 @@ const FeatureEntry kFeatureEntries[] = 
       flag_descriptions::kFillOnAccountSelectDescription, kOsAll,
       FEATURE_VALUE_TYPE(password_manager::features::kFillOnAccountSelect)},
  
@@ -163,7 +163,7 @@
      {"enterprise-signin-dialogs-refresh",
       flag_descriptions::kEnterpriseSigninDialogsRefreshName,
       flag_descriptions::kEnterpriseSigninDialogsRefreshDescription,
-@@ -6910,7 +6937,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -6910,7 +6937,7 @@ const FeatureEntry kFeatureEntries[] = 
                                      "MlUrlScoring")},
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_MAC) || \
@@ -172,7 +172,7 @@
      {"contextual-search-box-uses-contextual-search-provider",
       flag_descriptions::kContextualSearchBoxUsesContextualSearchProviderName,
       flag_descriptions::
-@@ -7644,7 +7671,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -7644,7 +7671,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(omnibox::kContextMenuAnimationLimiting)},
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || \
@@ -181,7 +181,7 @@
      {"ntp-customize-chrome-auto-open",
       flag_descriptions::kNtpCustomizeChromeAutoOpenName,
       flag_descriptions::kNtpCustomizeChromeAutoOpenDescription, kOsDesktop,
-@@ -7909,7 +7936,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -7909,7 +7936,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(
           printing::features::kAlignPdfDefaultPrintSettingsWithHTML)},
  
@@ -190,7 +190,7 @@
      {"cups-ipp-printing-backend",
       flag_descriptions::kCupsIppPrintingBackendName,
       flag_descriptions::kCupsIppPrintingBackendDescription, kOsDesktop,
-@@ -8150,7 +8177,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -8150,7 +8177,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(media::kHeadlessCaptionEarlyStart)},
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -199,7 +199,7 @@
      {"enable-input-protection", flag_descriptions::kEnableInputProtectionName,
       flag_descriptions::kEnableInputProtectionDescription, kOsDesktop,
       FEATURE_VALUE_TYPE(views::features::kEnableInputProtection)},
-@@ -8535,7 +8562,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -8535,7 +8562,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(ash::features::kGesturePropertiesDBusService)},
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
@@ -208,7 +208,7 @@
      {"enable-network-service-sandbox",
       flag_descriptions::kEnableNetworkServiceSandboxName,
       flag_descriptions::kEnableNetworkServiceSandboxDescription,
-@@ -8611,7 +8638,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -8611,7 +8638,7 @@ const FeatureEntry kFeatureEntries[] = 
       flag_descriptions::kViewportSegmentsDescription, kOsAll,
       FEATURE_VALUE_TYPE(blink::features::kViewportSegments)},
  
@@ -217,7 +217,7 @@
      {"enable-location-provider-manager",
       flag_descriptions::kLocationProviderManagerName,
       flag_descriptions::kLocationProviderManagerDescription,
-@@ -8909,7 +8936,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -8909,7 +8936,7 @@ const FeatureEntry kFeatureEntries[] = 
       flag_descriptions::kGlobalVaapiLockDescription, kOsCrOS | kOsLinux,
       FEATURE_VALUE_TYPE(media::kGlobalVaapiLock)},
  
@@ -226,7 +226,7 @@
      {
          "ui-debug-tools",
          flag_descriptions::kUIDebugToolsName,
-@@ -9393,7 +9420,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -9393,7 +9420,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -235,7 +235,7 @@
      {"auto-picture-in-picture-on-window-occluded",
       flag_descriptions::kAutoPictureInPictureOnWindowOccludedName,
       flag_descriptions::kAutoPictureInPictureOnWindowOccludedDescription,
-@@ -9559,7 +9586,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -9559,7 +9586,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -244,7 +244,7 @@
      {"approximate-geolocation-permission",
       flag_descriptions::kApproximateGeolocationPermissionName,
       flag_descriptions::kApproximateGeolocationPermissionDescription,
-@@ -10061,7 +10088,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -10061,7 +10088,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || \
@@ -253,7 +253,16 @@
      {"enable-user-navigation-capturing-pwa",
       flag_descriptions::kPwaNavigationCapturingName,
       flag_descriptions::kPwaNavigationCapturingDescription,
-@@ -10774,7 +10801,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -10446,7 +10473,7 @@ const FeatureEntry kFeatureEntries[] = 
+      FEATURE_VALUE_TYPE(
+          net::features::kDeviceBoundSessionsIncludeAudienceClaim)},
+ 
+-#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || BUILDFLAG(IS_BSD)
+     {"uno-phase-2-follow-up", flag_descriptions::kUnoPhase2FollowUpName,
+      flag_descriptions::kUnoPhase2FollowUpDescription, kOsDesktop,
+      FEATURE_VALUE_TYPE(syncer::kUnoPhase2FollowUp)},
+@@ -10774,7 +10801,7 @@ const FeatureEntry kFeatureEntries[] = 
           segmentation_platform::features::kSegmentationSurveyPage)},
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -262,7 +271,7 @@
      {"autofill-enable-buy-now-pay-later",
       flag_descriptions::kAutofillEnableBuyNowPayLaterName,
       flag_descriptions::kAutofillEnableBuyNowPayLaterDescription,
-@@ -11390,7 +11417,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11390,7 +11417,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(display::features::kFastDrmMasterDrop)},
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
@@ -271,7 +280,7 @@
      {"automatic-usb-detach", flag_descriptions::kAutomaticUsbDetachName,
       flag_descriptions::kAutomaticUsbDetachDescription, kOsAndroid | kOsLinux,
       FEATURE_VALUE_TYPE(features::kAutomaticUsbDetach)},
-@@ -11413,7 +11440,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11413,7 +11440,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif  // !BUILDFLAG(IS_ANDROID)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -280,7 +289,7 @@
      {"autofill-enable-amount-extraction",
       flag_descriptions::kAutofillEnableAmountExtractionName,
       flag_descriptions::kAutofillEnableAmountExtractionDescription,
-@@ -11540,7 +11567,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11540,7 +11567,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(
           feature_engagement::kIPHAutofillCreditCardBenefitFeature)},
  
@@ -289,7 +298,7 @@
      {"chrome-web-store-navigation-throttle",
       flag_descriptions::kChromeWebStoreNavigationThrottleName,
       flag_descriptions::kChromeWebStoreNavigationThrottleDescription,
-@@ -11550,7 +11577,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11550,7 +11577,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -298,7 +307,7 @@
      {"autofill-enable-amount-extraction-testing",
       flag_descriptions::kAutofillEnableAmountExtractionTestingName,
       flag_descriptions::kAutofillEnableAmountExtractionTestingDescription,
-@@ -11560,7 +11587,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11560,7 +11587,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) ||
          // BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_ANDROID)
  
@@ -307,7 +316,7 @@
      {"root-scrollbar-follows-browser-theme",
       flag_descriptions::kRootScrollbarFollowsTheme,
       flag_descriptions::kRootScrollbarFollowsThemeDescription,
-@@ -11704,7 +11731,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11704,7 +11731,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || \
@@ -316,7 +325,7 @@
      {"tab-group-home", tabs::flag_descriptions::kTabGroupHomeName,
       tabs::flag_descriptions::kTabGroupHomeDescription, kOsDesktop,
       FEATURE_VALUE_TYPE(tabs::kTabGroupHome)},
-@@ -11800,7 +11827,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11800,7 +11827,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif  // !BUILDFLAG(IS_ANDROID)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -325,7 +334,7 @@
      {"autofill-enable-buy-now-pay-later-for-klarna",
       flag_descriptions::kAutofillEnableBuyNowPayLaterForKlarnaName,
       flag_descriptions::kAutofillEnableBuyNowPayLaterForKlarnaDescription,
-@@ -11830,7 +11857,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11830,7 +11857,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -334,7 +343,7 @@
      {"autofill-enable-buy-now-pay-later-for-externally-linked",
       flag_descriptions::kAutofillEnableBuyNowPayLaterForExternallyLinkedName,
       flag_descriptions::
-@@ -11913,7 +11940,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -11913,7 +11940,7 @@ const FeatureEntry kFeatureEntries[] = 
  
  #endif  // BUILDFLAG(IS_ANDROID)
  
@@ -343,7 +352,7 @@
      {"cross-device-signin-from-desktop",
       flag_descriptions::kCrossDeviceSigninFromDesktopName,
       flag_descriptions::kCrossDeviceSigninFromDesktopDescription,
-@@ -12176,7 +12203,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -12176,7 +12203,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_MAC) || \
@@ -352,7 +361,7 @@
      {"contextual-suggestion-ui-improvements",
       flag_descriptions::kContextualSuggestionsUiImprovementsName,
       flag_descriptions::kContextualSuggestionsUiImprovementsDescription,
-@@ -12532,7 +12559,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -12532,7 +12559,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(features::kCryptographyComplianceCnsa)},
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -361,7 +370,7 @@
      {"lens-reinvocation-affordance",
       flag_descriptions::kLensSearchReinvocationAffordanceName,
       flag_descriptions::kLensSearchReinvocationAffordanceDescription,
-@@ -12568,7 +12595,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -12568,7 +12595,7 @@ const FeatureEntry kFeatureEntries[] = 
       STRING_VALUE_TYPE(variations::switches::kVariationsSeedCorpus, "")},
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -370,7 +379,7 @@
      {"passkey-unlock-error-ui", flag_descriptions::kPasskeyUnlockErrorUiName,
       flag_descriptions::kPasskeyUnlockErrorUiDescription, kOsDesktop,
       FEATURE_VALUE_TYPE(device::kPasskeyUnlockErrorUi)},
-@@ -12603,7 +12630,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -12603,7 +12630,7 @@ const FeatureEntry kFeatureEntries[] = 
       flag_descriptions::kHandleMdmErrorsForDasherAccountsDescription, kOsAll,
       FEATURE_VALUE_TYPE(switches::kHandleMdmErrorsForDasherAccounts)},
  
@@ -379,7 +388,7 @@
      {"profile-creation-decline-signin-cta-experiment",
       flag_descriptions::kProfileCreationDeclineSigninCTAExperimentName,
       flag_descriptions::kProfileCreationDeclineSigninCTAExperimentDescription,
-@@ -12618,7 +12645,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -12618,7 +12645,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -388,7 +397,7 @@
      {"organizer-panel", flag_descriptions::kOrganizerPanelName,
       flag_descriptions::kOrganizerPanelDescription, kOsDesktop,
       FEATURE_VALUE_TYPE(organizer_panel::kOrganizerPanel)},
-@@ -12686,7 +12713,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -12686,7 +12713,7 @@ const FeatureEntry kFeatureEntries[] = 
       MULTI_VALUE_TYPE(kConnectionAllowlistsChoices)},
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -397,7 +406,7 @@
      {"read-anything-with-readability-enabled",
       flag_descriptions::kReadAnythingWithReadabilityName,
       flag_descriptions::kReadAnythingWithReadabilityDescription, kOsDesktop,
-@@ -12694,7 +12721,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -12694,7 +12721,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -406,7 +415,7 @@
      {"read-anything-omnibox-chip",
       flag_descriptions::kReadAnythingOmniboxChipName,
       flag_descriptions::kReadAnythingOmniboxChipDescription, kOsDesktop,
-@@ -12726,7 +12753,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -12726,7 +12753,7 @@ const FeatureEntry kFeatureEntries[] = 
               kAutofillDisableWalletDirectOffersLocaleCountryCheckForTesting)},
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -415,7 +424,7 @@
      {"lens-overlay-non-blocking-privacy-notice",
       flag_descriptions::kLensOverlayNonBlockingPrivacyNoticeName,
       flag_descriptions::kLensOverlayNonBlockingPrivacyNoticeDescription,
-@@ -13692,7 +13719,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -13692,7 +13719,7 @@ const FeatureEntry kFeatureEntries[] = 
       flag_descriptions::kLongScreenshotsNoMemoryCheckDescription, kOsAndroid,
       FEATURE_VALUE_TYPE(chrome::android::kLongScreenshotsNoMemoryCheck)},
  #endif
@@ -424,7 +433,7 @@
      {"device-signals-backfill-disclaimer",
       flag_descriptions::kDeviceSignalsBackfillDisclaimerName,
       flag_descriptions::kDeviceSignalsBackfillDisclaimerDescription,
-@@ -13799,7 +13826,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -13799,7 +13826,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -433,7 +442,7 @@
      {"read-anything-improved-ui",
       flag_descriptions::kReadAnythingImprovedUiName,
       flag_descriptions::kReadAnythingImprovedUiDescription, kOsDesktop,
-@@ -13898,7 +13925,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -13898,7 +13925,7 @@ const FeatureEntry kFeatureEntries[] = 
               kAutofillIgnorePaymentsChurnedUsersStrikesForTesting)},
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -442,7 +451,7 @@
      {"read-anything-distiller-refactor",
       flag_descriptions::kReadAnythingDistillerRefactorName,
       flag_descriptions::kReadAnythingDistillerRefactorDescription, kOsDesktop,
-@@ -14179,7 +14206,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -14179,7 +14206,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(
           autofill::features::kAutofillEnableCardholderNameFixFlow)},
  
@@ -451,7 +460,7 @@
      // Guarded to Windows, Mac, and Linux because the QR code URL relies on
      // `switches::kCrossDeviceSigninFromDesktopUrl` in
      // `components/signin/public/base/signin_switches.h`.
-@@ -14191,7 +14218,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -14191,7 +14218,7 @@ const FeatureEntry kFeatureEntries[] = 
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -460,7 +469,7 @@
      {"immersive-read-anything-print",
       flag_descriptions::kImmersiveReadAnythingPrintName,
       flag_descriptions::kImmersiveReadAnythingPrintDescription, kOsDesktop,
-@@ -14307,7 +14334,7 @@ const FeatureEntry kFeatureEntries[] = {
+@@ -14307,7 +14334,7 @@ const FeatureEntry kFeatureEntries[] = 
       FEATURE_VALUE_TYPE(features::kInfoBarQueuedCountPill)},
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -469,3 +478,12 @@
      {"read-anything-send-feedback",
       flag_descriptions::kReadAnythingSendFeedbackName,
       flag_descriptions::kReadAnythingSendFeedbackDescription, kOsDesktop,
+@@ -14421,7 +14448,7 @@ const FeatureEntry kFeatureEntries[] = 
+      flag_descriptions::kChroMenuSearchDescription, kOsDesktop,
+      FEATURE_VALUE_TYPE(features::kChroMenuSearch)},
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+     {"middle-click-autoscroll", flag_descriptions::kMiddleClickAutoscrollName,
+      flag_descriptions::kMiddleClickAutoscrollDescription, kOsLinux,
+      FEATURE_VALUE_TYPE(blink::features::kMiddleClickAutoscroll)},

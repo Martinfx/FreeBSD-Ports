@@ -1,6 +1,6 @@
 PORTNAME=	brave
 DISTVERSIONPREFIX=	v
-DISTVERSION=	1.101.63
+DISTVERSION=	1.101.68
 TSV=		7.0.2
 CATEGORIES=	www
 MASTER_SITES=	https://commondatastorage.googleapis.com/chromium-browser-official/:chromium \
@@ -40,12 +40,12 @@ ONLY_FOR_ARCHS_REASON=	the Chromium build is only supported on amd64 and aarch64
 # Google's official -lite one, the same www/chromium fetches: it leaves out
 # test data and the like, which the brave target does not need.  (Up to 1.99
 # this came from chromium-linux-tarballs, which publishes only some releases.)
-CHROME_VERSION=	159.0.8154.59
+CHROME_VERSION=	159.0.8154.113
 
 # The FreeBSD patches for the Chromium tree in files/ are the ones of
 # www/chromium, rewritten for the src/ prefix this port unpacks Chromium into
 # and regenerated against the tree as brave-core patches it.  They follow
-# www/chromium 159.0.8154.58.
+# www/chromium 159.0.8154.112.
 #
 # Chromium generates the C++ side of some of its Rust code (web bundles and
 # isolated web apps, private verification tokens, incremental font transfer,
@@ -107,7 +107,7 @@ CARGO_TEST=		no
 # www/chromium does it.  Since 157 Chromium's own WebUI is compiled with it as
 # well, whatever use_typescript_go says, through third_party/typescript's
 # typescript.py; that has to find this tsgo and not the tsc of
-# lang/typescript-go in PATH, whose lib.dom.d.ts lacks Chromium's change
+# lang/typescript in PATH, whose lib.dom.d.ts lacks Chromium's change
 # (innerHTML taking TrustedHTML) and fails the WebUI sources on TS2322.
 _ESBUILD_VERSION=	${MAKE} -C ${PORTSDIR}/devel/esbuild -V DISTVERSION
 
@@ -125,7 +125,7 @@ BUILD_DEPENDS=	${LOCALBASE}/include/linux/videodev2.h:multimedia/v4l_compat \
 		gperf:devel/gperf \
 		libva>0:multimedia/libva \
 		rust>=1.99.1_2:lang/rust \
-		tsc:lang/typescript-go \
+		tsc:lang/typescript \
 		xcb-proto>0:x11/xcb-proto
 
 LIB_DEPENDS=	libatk-bridge-2.0.so:accessibility/at-spi2-core \

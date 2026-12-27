@@ -1,4 +1,4 @@
---- src/content/browser/renderer_host/render_process_host_impl.cc.orig	2026-12-13 22:48:31 UTC
+--- src/content/browser/renderer_host/render_process_host_impl.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/content/browser/renderer_host/render_process_host_impl.cc
 @@ -233,7 +233,7 @@
  #include "third_party/blink/public/mojom/android_font_lookup/android_font_lookup.mojom.h"
@@ -9,7 +9,7 @@
  #include <sys/resource.h>
  
  #include "components/services/font/public/mojom/font_service.mojom.h"  // nogncheck
-@@ -1213,7 +1213,7 @@ static constexpr size_t kUnknownPlatform
+@@ -1219,7 +1219,7 @@ static constexpr size_t kUnknownPlatfor
  // to indicate failure and std::numeric_limits<size_t>::max() to indicate
  // unlimited.
  size_t GetPlatformProcessLimit() {
@@ -18,7 +18,7 @@
    struct rlimit limit;
    if (getrlimit(RLIMIT_NPROC, &limit) != 0)
      return kUnknownPlatformProcessLimit;
-@@ -1491,7 +1491,7 @@ RenderProcessHostImpl::IOThreadHostImpl:
+@@ -1497,7 +1497,7 @@ RenderProcessHostImpl::IOThreadHostImpl
  
  void RenderProcessHostImpl::IOThreadHostImpl::SetPid(
      base::ProcessId child_pid) {
@@ -27,7 +27,7 @@
    child_thread_type_switcher_.SetPid(child_pid);
  #endif  // BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS)
  }
-@@ -3911,7 +3911,7 @@ void RenderProcessHostImpl::AppendRender
+@@ -3917,7 +3917,7 @@ void RenderProcessHostImpl::AppendRende
    command_line->AppendSwitchASCII(switches::kRendererClientId,
                                    base::NumberToString(GetID().value()));
  
@@ -36,7 +36,7 @@
    // Append `kDisableVideoCaptureUseGpuMemoryBuffer` flag if there is no support
    // for NV12 GPU memory buffer.
    if (switches::IsVideoCaptureUseGpuMemoryBufferEnabled() &&
-@@ -3970,6 +3970,7 @@ void RenderProcessHostImpl::PropagateBro
+@@ -3976,6 +3976,7 @@ void RenderProcessHostImpl::PropagateBr
        switches::kDisableSkiaRuntimeOpts,
        switches::kDisableSpeechAPI,
        switches::kDisableThreadedCompositing,
@@ -44,7 +44,7 @@
        switches::kDisableV8IdleTasks,
        switches::kDisableVideoCaptureUseGpuMemoryBuffer,
        switches::kDomAutomationController,
-@@ -6003,7 +6004,7 @@ uint64_t RenderProcessHostImpl::GetPriva
+@@ -6009,7 +6010,7 @@ uint64_t RenderProcessHostImpl::GetPriv
    // - Win: https://crbug.com/707022 .
    uint64_t total_size = 0;
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_ANDROID) || \

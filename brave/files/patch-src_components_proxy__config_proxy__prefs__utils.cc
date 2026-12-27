@@ -1,6 +1,6 @@
---- src/components/proxy_config/proxy_prefs_utils.cc.orig	2026-12-13 22:48:31 UTC
+--- src/components/proxy_config/proxy_prefs_utils.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/components/proxy_config/proxy_prefs_utils.cc
-@@ -67,7 +67,7 @@ bool AreUserProxyOverrideRulesAllowed(co
+@@ -67,7 +67,7 @@ bool AreUserProxyOverrideRulesAllowed(c
                                        policy::PolicyService* policy_service) {
    CHECK(pref_service);
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || \
@@ -9,3 +9,12 @@
    if (pref_service->GetInteger(prefs::kEnableProxyOverrideRulesForAllUsers) ==
        1) {
      return true;
+@@ -94,7 +94,7 @@ bool ProxyOverrideRulesAllowed(const Pr
+                                policy::PolicyService* policy_service) {
+   CHECK(pref_service);
+ #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || \
+-    BUILDFLAG(IS_ANDROID)
++    BUILDFLAG(IS_ANDROID) || BUILDFLAG(IS_BSD)
+   if (AreUserProxyOverrideRulesAllowed(pref_service, policy_service)) {
+     return true;
+   }

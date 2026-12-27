@@ -1,6 +1,6 @@
---- src/content/browser/web_contents/web_contents_impl.cc.orig	2026-12-13 22:48:31 UTC
+--- src/content/browser/web_contents/web_contents_impl.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/content/browser/web_contents/web_contents_impl.cc
-@@ -1467,7 +1467,7 @@ WebContentsImpl::WebContentsImpl(Browser
+@@ -1493,7 +1493,7 @@ WebContentsImpl::WebContentsImpl(Browse
    renderer_preferences_.caret_blink_interval =
        native_theme->caret_blink_interval();
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -9,7 +9,7 @@
    renderer_preferences_.use_overlay_scrollbar =
        native_theme->use_overlay_scrollbar();
  #endif
-@@ -13012,7 +13012,7 @@ void WebContentsImpl::OnNativeThemeUpdat
+@@ -13099,7 +13099,7 @@ void WebContentsImpl::OnNativeThemeUpda
  
    const auto caret_blink_interval = observed_theme->caret_blink_interval();
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -18,7 +18,7 @@
    const auto use_overlay_scrollbar = observed_theme->use_overlay_scrollbar();
  #endif
    bool renderer_preference_changed = false;
-@@ -13021,7 +13021,7 @@ void WebContentsImpl::OnNativeThemeUpdat
+@@ -13108,7 +13108,7 @@ void WebContentsImpl::OnNativeThemeUpda
      renderer_preference_changed = true;
    }
  #if BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \

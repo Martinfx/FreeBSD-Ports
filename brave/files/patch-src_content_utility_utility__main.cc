@@ -1,4 +1,4 @@
---- src/content/utility/utility_main.cc.orig	2026-12-13 22:48:31 UTC
+--- src/content/utility/utility_main.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/content/utility/utility_main.cc
 @@ -45,22 +45,31 @@
  #include "services/tracing/public/cpp/trace_startup.h"
@@ -42,7 +42,7 @@
  #include "content/services/isolated_xr_device/xr_sandbox_hook_linux.h"
  #endif  // BUILDFLAG(IS_LINUX) && BUILDFLAG(ENABLE_VR)
  
-@@ -127,7 +136,7 @@ sandbox::TargetServices* g_utility_targe
+@@ -127,7 +136,7 @@ sandbox::TargetServices* g_utility_targ
  #endif  // BUILDFLAG(IS_WIN)
  
  #if BUILDFLAG(ENABLE_ON_DEVICE_TRANSLATION) && \
@@ -60,7 +60,14 @@
  std::vector<std::string> GetNetworkContextsParentDirectories() {
    base::MemoryMappedFile::Region region;
    base::ScopedFD read_pipe_fd = base::FileDescriptorStore::GetInstance().TakeFD(
-@@ -307,7 +316,7 @@ int UtilityMain(MainFunctionParams param
+@@ -301,13 +310,13 @@ int UtilityMain(MainFunctionParams para
+   // so the broker process can be safely forked before driver warming spawns
+   // threads. Any threads spawned by `PreSandboxInit()` are then covered by
+   // Seccomp-BPF via TSYNC.
+-#if !BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CHROMEOS)
++#if !BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CHROMEOS) && !BUILDFLAG(IS_BSD)
+   if (utility_sub_type == on_device_model::mojom::OnDeviceModelService::Name_) {
+     CHECK(on_device_model::PreSandboxInit());
    }
  #endif
  
@@ -69,7 +76,7 @@
  
  #if BUILDFLAG(ENABLE_OOP_VIDEO_DECODER) && BUILDFLAG(USE_VAAPI)
    // Regardless of the sandbox status, the VaapiWrapper needs to be initialized
-@@ -322,7 +331,10 @@ int UtilityMain(MainFunctionParams param
+@@ -322,7 +331,10 @@ int UtilityMain(MainFunctionParams para
    // thread type change in ChildProcess constructor. It also needs to be
    // registered before the process has multiple threads, which may race with
    // application of the sandbox.
@@ -80,7 +87,7 @@
  
    // Initializes the sandbox before any threads are created.
    // TODO(jorgelo): move this after GTK initialization when we enable a strict
-@@ -360,13 +372,13 @@ int UtilityMain(MainFunctionParams param
+@@ -363,13 +375,13 @@ int UtilityMain(MainFunctionParams para
                           parameters.command_line->GetSwitchValuePath(
                               speech::GetSodaBinaryPathSwitch()));
        break;
@@ -96,7 +103,7 @@
      case sandbox::mojom::Sandbox::kOnDeviceTranslation:
        pre_sandbox_hook = base::BindOnce(
            &on_device_translation::OnDeviceTranslationSandboxHook);
-@@ -383,7 +395,7 @@ int UtilityMain(MainFunctionParams param
+@@ -386,7 +398,7 @@ int UtilityMain(MainFunctionParams para
  #else
        NOTREACHED();
  #endif
@@ -105,7 +112,7 @@
      case sandbox::mojom::Sandbox::kShapeDetection:
        pre_sandbox_hook =
            base::BindOnce(&shape_detection::ShapeDetectionPreSandboxHook);
-@@ -412,11 +424,17 @@ int UtilityMain(MainFunctionParams param
+@@ -415,11 +427,17 @@ int UtilityMain(MainFunctionParams para
      default:
        break;
    }

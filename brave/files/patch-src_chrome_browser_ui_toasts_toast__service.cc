@@ -1,6 +1,6 @@
---- src/chrome/browser/ui/toasts/toast_service.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/browser/ui/toasts/toast_service.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/browser/ui/toasts/toast_service.cc
-@@ -144,7 +144,7 @@ void ToastService::RegisterToasts() {
+@@ -145,7 +145,7 @@ void ToastService::RegisterToasts() {
                                    IDS_CLEAR_BROWSING_DATA_TOAST_BODY)
            .Build());
  

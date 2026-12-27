@@ -1,6 +1,15 @@
---- src/gpu/ipc/service/gpu_init_2.cc.orig	2026-12-13 22:48:31 UTC
+--- src/gpu/ipc/service/gpu_init_2.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/gpu/ipc/service/gpu_init_2.cc
-@@ -744,7 +744,7 @@ void GpuInit2::ConfigureGpuSelection() {
+@@ -39,7 +39,7 @@
+ #include "ui/gl/gpu_preference.h"
+ #include "ui/gl/init/gl_factory.h"
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+ #include <unistd.h>
+ #endif
+ 
+@@ -744,7 +744,7 @@ void GpuInit2::ConfigureGpuSelection() 
  }
  
  void GpuInit2::StartWatchdogAndMaybeSandboxEarly(InitState& state) {
@@ -9,7 +18,7 @@
    bool gpu_sandbox_start_early = gpu_preferences_.gpu_sandbox_start_early;
  #else   // !(BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS))
    // For some reasons MacOSX's VideoToolbox might crash when called after
-@@ -772,7 +772,7 @@ void GpuInit2::StartWatchdogAndMaybeSand
+@@ -772,7 +772,7 @@ void GpuInit2::StartWatchdogAndMaybeSan
              state.command_line));
    }
  
@@ -18,7 +27,7 @@
    // On Chrome OS ARM Mali, GPU driver userspace creates threads when
    // initializing a GL context, so start the sandbox early.
    // TODO(zmo): Need to collect OS version before this.
-@@ -801,7 +801,7 @@ bool GpuInit2::InitializeGLBindingsAndDi
+@@ -801,7 +801,7 @@ bool GpuInit2::InitializeGLBindingsAndD
      }
    }
  
@@ -27,7 +36,7 @@
    // The ContentSandboxHelper is currently the only one implementation of
    // GpuSandboxHelper and it has no dependency. Except on Linux where
    // VaapiWrapper checks the GL implementation to determine which display
-@@ -969,7 +969,7 @@ bool GpuInit2::FinalizeGLInitialization(
+@@ -969,7 +969,7 @@ bool GpuInit2::FinalizeGLInitialization
      }
    }
  

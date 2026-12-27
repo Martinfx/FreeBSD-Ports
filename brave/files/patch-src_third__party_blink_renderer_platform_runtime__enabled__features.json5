@@ -1,4 +1,4 @@
---- src/third_party/blink/renderer/platform/runtime_enabled_features.json5.orig	2026-12-13 22:48:31 UTC
+--- src/third_party/blink/renderer/platform/runtime_enabled_features.json5.orig	2026-12-16 21:20:48 UTC
 +++ src/third_party/blink/renderer/platform/runtime_enabled_features.json5
 @@ -531,7 +531,7 @@
          "default": "",
@@ -45,7 +45,7 @@
        base_feature: "WebAppEnableAppTitle",
      },
      {
-@@ -1634,7 +1634,7 @@
+@@ -1639,7 +1639,7 @@
        name: "CSPHashesV1",
        base_feature: "none",
        origin_trial_feature_name: "CSPExtendedScriptSrcHashes",
@@ -54,7 +54,7 @@
        status: "experimental",
        public: true,
      },
-@@ -2704,7 +2704,7 @@
+@@ -2715,7 +2715,7 @@
        name: "DocumentIsolationPolicy",
        status: "experimental",
        origin_trial_feature_name: "DocumentIsolationPolicy",
@@ -63,7 +63,7 @@
        base_feature: "none",
      },
      {
-@@ -2929,7 +2929,7 @@
+@@ -2945,7 +2945,7 @@
        public: true,
        origin_trial_feature_name: "EmailVerificationProtocol",
        origin_trial_allows_third_party: true,
@@ -72,7 +72,7 @@
        status: "experimental",
        base_feature: "none",
        browser_process_read_access: true,
-@@ -3151,7 +3151,7 @@
+@@ -3167,7 +3167,7 @@
        base_feature: "none",
        public: true,
        origin_trial_feature_name: "FedCmMultipleIdentityProviders",
@@ -81,7 +81,7 @@
        origin_trial_allows_third_party: true,
      },
      {
-@@ -7265,7 +7265,7 @@
+@@ -7347,7 +7347,7 @@
        name: "UnrestrictedSharedArrayBuffer",
        base_feature: "none",
        origin_trial_feature_name: "UnrestrictedSharedArrayBuffer",
@@ -90,7 +90,7 @@
      },
      // Enables using policy-controlled feature "usb-unrestricted" to allow
      // isolated context to access protected USB interface classes and to
-@@ -7530,7 +7530,7 @@
+@@ -7612,7 +7612,7 @@
      {
        name: "WebAppScopeExtensions",
        origin_trial_feature_name: "WebAppScopeExtensions",

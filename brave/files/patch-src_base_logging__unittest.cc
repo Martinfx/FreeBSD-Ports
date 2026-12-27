@@ -1,6 +1,6 @@
---- src/base/logging_unittest.cc.orig	2026-12-13 22:48:31 UTC
+--- src/base/logging_unittest.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/base/logging_unittest.cc
-@@ -37,7 +37,7 @@
+@@ -39,7 +39,7 @@
  #include "base/posix/eintr_wrapper.h"
  #endif  // BUILDFLAG(IS_POSIX)
  
@@ -9,7 +9,7 @@
  #include <ucontext.h>
  #endif
  
-@@ -614,14 +614,18 @@ void CheckCrashTestSighandler(int, sigin
+@@ -621,14 +621,18 @@ void CheckCrashTestSighandler(int, sigi
    // need the arch-specific boilerplate below, which is inspired by breakpad.
    // At the same time, on OSX, ucontext.h is deprecated but si_addr works fine.
    uintptr_t crash_addr = 0;

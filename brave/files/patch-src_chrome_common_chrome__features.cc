@@ -1,6 +1,6 @@
---- src/chrome/common/chrome_features.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/common/chrome_features.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/common/chrome_features.cc
-@@ -69,7 +69,7 @@ BASE_FEATURE(kKeychainKeyProviderUserDat
+@@ -69,7 +69,7 @@ BASE_FEATURE(kKeychainKeyProviderUserDa
  #endif  // BUILDFLAG(IS_MAC)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX) || \
@@ -9,7 +9,7 @@
  // Enables or disables the Autofill survey triggered by opening a prompt to
  // save address info.
  BASE_FEATURE(kAutofillAddressSurvey, base::FEATURE_DISABLED_BY_DEFAULT);
-@@ -240,7 +240,7 @@ BASE_FEATURE(kEnableFullscreenToAnyScree
+@@ -240,7 +240,7 @@ BASE_FEATURE(kEnableFullscreenToAnyScre
               base::FEATURE_DISABLED_BY_DEFAULT);
  #endif
  
@@ -18,7 +18,7 @@
  // Controls whether Chrome Apps are supported. See https://crbug.com/40186761.
  // If the feature is disabled, Chrome Apps continue to work. If enabled, Chrome
  // Apps will not launch and will be marked in the UI as deprecated.
-@@ -1355,7 +1355,7 @@ BASE_FEATURE(kIsolatedWebAppUnmanagedIns
+@@ -1358,7 +1358,7 @@ BASE_FEATURE(kIsolatedWebAppUnmanagedIn
  BASE_FEATURE(kIsolatedWebAppBundleCache, base::FEATURE_ENABLED_BY_DEFAULT);
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
@@ -27,7 +27,7 @@
  BASE_FEATURE(kLinuxLowMemoryMonitor, base::FEATURE_DISABLED_BY_DEFAULT);
  // Values taken from the low-memory-monitor documentation and also apply to the
  // portal API:
-@@ -1366,7 +1366,7 @@ constexpr base::FeatureParam<int> kLinux
+@@ -1369,7 +1369,7 @@ constexpr base::FeatureParam<int> kLinu
      &kLinuxLowMemoryMonitor, "critical_level", 255};
  #endif  // BUILDFLAG(IS_LINUX) && !BUILDFLAG(IS_CHROMEOS)
  

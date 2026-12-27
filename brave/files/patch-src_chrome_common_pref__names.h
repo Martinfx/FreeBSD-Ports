@@ -1,6 +1,6 @@
---- src/chrome/common/pref_names.h.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/common/pref_names.h.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/common/pref_names.h
-@@ -567,7 +567,7 @@ inline constexpr char kVoiceTypingHotkey
+@@ -567,7 +567,7 @@ inline constexpr char kVoiceTypingHotke
  inline constexpr char kAllowedDomainsForApps[] =
      "settings.allowed_domains_for_apps";
  
@@ -9,7 +9,7 @@
  // Linux specific preference on whether we should match the system theme.
  inline constexpr char kSystemTheme[] = "extensions.theme.system_theme";
  #endif
-@@ -724,7 +724,7 @@ inline constexpr char kShowUpdatePromoti
+@@ -724,7 +724,7 @@ inline constexpr char kShowUpdatePromot
      "browser.show_update_promotion_info_bar";
  #endif
  
@@ -18,7 +18,7 @@
  // Boolean that is false if we should show window manager decorations.  If
  // true, we draw a custom chrome frame (thicker title bar and blue border).
  inline constexpr char kUseCustomChromeFrame[] = "browser.custom_chrome_frame";
-@@ -1300,7 +1300,7 @@ inline constexpr char kPinInfoBarTimesSh
+@@ -1300,7 +1300,7 @@ inline constexpr char kPinInfoBarTimesS
      "browser.pin_infobar_times_shown";
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC)
  
@@ -27,7 +27,7 @@
  
  // How many times the session restore infobar has been shown.
  inline constexpr char kSessionRestoreInfoBarTimesShown[] =
-@@ -1351,7 +1351,7 @@ static_assert(std::string_view(kDownload
+@@ -1351,7 +1351,7 @@ static_assert(std::string_view(kDownloa
  inline constexpr char kDownloadDirUpgraded[] = "download.directory_upgrade";
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || \
@@ -36,7 +36,7 @@
  inline constexpr char kOpenPdfDownloadInSystemReader[] =
      "download.open_pdf_in_system_reader";
  #endif
-@@ -1442,7 +1442,7 @@ inline constexpr char kRestartLastSessio
+@@ -1442,7 +1442,7 @@ inline constexpr char kRestartLastSessi
  inline constexpr char kRestartInBackgroundOnShutdown[] =
      "restart.in.background.on.shutdown";
  
@@ -45,7 +45,7 @@
  // Timestamp of when the scheduled restart nudge dialog was last shown
  // to the user, used for nudge cooldown calculations.
  inline constexpr char kScheduledRestartLastNudgeTime[] =
-@@ -1850,7 +1850,7 @@ inline constexpr char kMediaStorageIdSal
+@@ -1850,7 +1850,7 @@ inline constexpr char kMediaStorageIdSa
  inline constexpr char kMediaCdmOriginData[] = "media.cdm.origin_data";
  #endif  // BUILDFLAG(IS_WIN)
  
@@ -54,7 +54,7 @@
  // A boolean pref to determine whether or not the network service is running
  // sandboxed.
  inline constexpr char kNetworkServiceSandboxEnabled[] =
-@@ -1864,7 +1864,7 @@ inline constexpr char kNetworkServiceSan
+@@ -1864,7 +1864,7 @@ inline constexpr char kNetworkServiceSa
  inline constexpr char kNetworkServiceFailedLaunchMajorVersion[] =
      "net.network_service_failed_launch_major_version";
  
@@ -63,7 +63,7 @@
  // Records whether the user has seen an HTTP auth "negotiate" header.
  inline constexpr char kReceivedHttpAuthNegotiateHeader[] =
      "net.received_http_auth_negotiate_headers";
-@@ -1973,7 +1973,7 @@ inline constexpr char kKioskIwaCachePoli
+@@ -1973,7 +1973,7 @@ inline constexpr char kKioskIwaCachePol
  inline constexpr char kIsolatedWebAppPendingInitializationCount[] =
      "profile.isolated_web_app.install.pending_initialization_count";
  
@@ -72,7 +72,7 @@
  // Boolean that specifies whether OK-AS-DELEGATE flag from KDC is respected
  // along with kAuthNegotiateDelegateAllowlist.
  inline constexpr char kAuthNegotiateDelegateByKdcPolicy[] =
-@@ -2237,7 +2237,7 @@ inline constexpr char kHardwareSecureDec
+@@ -2237,7 +2237,7 @@ inline constexpr char kHardwareSecureDe
  #endif  // BUILDFLAG(IS_WIN)
  
  #if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_WIN) || \
@@ -81,7 +81,16 @@
  // Defines administrator-set availability of Chrome for Testing.
  inline constexpr char kChromeForTestingAllowed[] = "chrome_for_testing.allowed";
  #endif
-@@ -2686,7 +2686,7 @@ inline constexpr char kScreenCaptureWith
+@@ -2298,7 +2298,7 @@ inline constexpr char kNotifyWhenAppsKe
+ // Set to true if background mode is enabled on this browser.
+ inline constexpr char kBackgroundModeEnabled[] = "background_mode.enabled";
+ 
+-#if BUILDFLAG(IS_LINUX)
++#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_BSD)
+ // Set to true while the XDG Background portal has autostart enabled for the
+ // browser, so that a stale autostart entry can be removed on the next startup
+ // if there are no longer any background apps.
+@@ -2686,7 +2686,7 @@ inline constexpr char kScreenCaptureWit
  inline constexpr char kSandboxExternalProtocolBlocked[] =
      "profile.sandbox_external_protocol_blocked";
  
@@ -90,7 +99,7 @@
  // Boolean that indicates if system notifications are allowed to be used in
  // place of Chrome notifications.
  inline constexpr char kAllowSystemNotifications[] =
-@@ -2834,7 +2834,7 @@ inline constexpr char kLensRegionSearchE
+@@ -2834,7 +2834,7 @@ inline constexpr char kLensRegionSearch
  inline constexpr char kLensDesktopNTPSearchEnabled[] =
      "policy.lens_desktop_ntp_search_enabled";
  

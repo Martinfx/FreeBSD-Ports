@@ -1,6 +1,6 @@
---- src/chrome/browser/file_system_access/chrome_file_system_access_permission_context.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/browser/file_system_access/chrome_file_system_access_permission_context.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/browser/file_system_access/chrome_file_system_access_permission_context.cc
-@@ -643,7 +643,7 @@ GenerateBlockPaths(bool should_normalize
+@@ -644,7 +644,7 @@ GenerateBlockPaths(bool should_normaliz
            FILE_PATH_LITERAL("Library/Mobile Documents/com~apple~CloudDocs"),
            BlockType::kDontBlockChildren),
  #endif

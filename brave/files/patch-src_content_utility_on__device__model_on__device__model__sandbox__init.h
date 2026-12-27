@@ -1,4 +1,4 @@
---- src/content/utility/on_device_model/on_device_model_sandbox_init.h.orig	2026-12-13 22:48:31 UTC
+--- src/content/utility/on_device_model/on_device_model_sandbox_init.h.orig	2026-12-16 21:20:48 UTC
 +++ src/content/utility/on_device_model/on_device_model_sandbox_init.h
 @@ -11,6 +11,10 @@
  #include "sandbox/policy/linux/sandbox_linux.h"
@@ -19,4 +19,4 @@
 +#if BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || BUILDFLAG(IS_BSD)
  void AddSandboxLinuxOptions(sandbox::policy::SandboxLinux::Options& options);
  
- [[nodiscard]] bool PreSandboxHook(
+ // Starts the syscall broker and preloads GPU libraries. When

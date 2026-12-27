@@ -1,4 +1,4 @@
---- src/chrome/browser/metrics/chrome_metrics_service_client.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/browser/metrics/chrome_metrics_service_client.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/browser/metrics/chrome_metrics_service_client.cc
 @@ -214,7 +214,7 @@
  #include "chrome/browser/metrics/task_info_metrics_provider_mac.h"
@@ -18,7 +18,7 @@
  #include "chrome/browser/updates/update_metrics_provider.h"
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
  
-@@ -599,7 +599,7 @@ void ChromeMetricsServiceClient::Registe
+@@ -599,7 +599,7 @@ void ChromeMetricsServiceClient::Regist
  #endif  // BUILDFLAG(IS_CHROMEOS)
  
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_CHROMEOS) || \
@@ -27,7 +27,7 @@
    metrics::structured::StructuredMetricsService::RegisterPrefs(registry);
  
  #if !BUILDFLAG(IS_CHROMEOS)
-@@ -697,12 +697,14 @@ void ChromeMetricsServiceClient::OnEnvir
+@@ -697,12 +697,14 @@ void ChromeMetricsServiceClient::OnEnvi
    // Updates the environment (system profile) for the crash reporter. Note that
    // there is a window from startup to this point during which crash reports
    // will not have an environment set.
@@ -42,7 +42,7 @@
  
    // TODO(crbug.com/514425492): The old SystemProfile to crashpad sharing
    // flow is deprecated and will be removed once
-@@ -804,7 +806,7 @@ void ChromeMetricsServiceClient::Initial
+@@ -804,7 +806,7 @@ void ChromeMetricsServiceClient::Initia
          this, local_state);
    }
  #if BUILDFLAG(IS_WIN) || BUILDFLAG(IS_LINUX) || BUILDFLAG(IS_MAC) || \
@@ -51,7 +51,7 @@
    metrics::structured::Recorder::GetInstance()->SetUiTaskRunner(
        base::SequencedTaskRunner::GetCurrentDefault());
  #endif
-@@ -864,7 +866,7 @@ void ChromeMetricsServiceClient::Registe
+@@ -864,7 +866,7 @@ void ChromeMetricsServiceClient::Regist
    metrics_service_->RegisterMetricsProvider(
        std::make_unique<metrics::CPUMetricsProvider>());
  
@@ -60,7 +60,7 @@
    metrics_service_->RegisterMetricsProvider(
        std::make_unique<metrics::MotherboardMetricsProvider>());
  #endif
-@@ -971,7 +973,7 @@ void ChromeMetricsServiceClient::Registe
+@@ -971,7 +973,7 @@ void ChromeMetricsServiceClient::Regist
    }
  #endif
  
@@ -69,7 +69,7 @@
    metrics_service_->RegisterMetricsProvider(
        std::make_unique<DesktopPlatformFeaturesMetricsProvider>());
  #endif  // BUILDFLAG(IS_WIN) || BUILDFLAG(IS_MAC) || BUILDFLAG(IS_LINUX)
-@@ -1078,7 +1080,7 @@ void ChromeMetricsServiceClient::Registe
+@@ -1078,7 +1080,7 @@ void ChromeMetricsServiceClient::Regist
        std::make_unique<PowerMetricsProvider>());
  #endif
  
@@ -78,7 +78,7 @@
    metrics_service_->RegisterMetricsProvider(
        metrics::CreateDesktopSessionMetricsProvider());
    metrics_service_->RegisterMetricsProvider(
-@@ -1302,7 +1304,7 @@ bool ChromeMetricsServiceClient::Registe
+@@ -1300,7 +1302,7 @@ bool ChromeMetricsServiceClient::Regist
    }
  #endif
  
@@ -87,7 +87,7 @@
    // This creates the DesktopProfileSessionDurationsServices if it didn't exist
    // already.
    metrics::DesktopProfileSessionDurationsServiceFactory::GetForBrowserContext(
-@@ -1747,7 +1749,7 @@ void ChromeMetricsServiceClient::CreateS
+@@ -1745,7 +1747,7 @@ void ChromeMetricsServiceClient::Create
    recorder =
        std::make_unique<metrics::structured::AshStructuredMetricsRecorder>(
            cros_system_profile_provider_.get());

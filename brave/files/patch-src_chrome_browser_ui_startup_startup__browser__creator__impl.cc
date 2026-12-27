@@ -1,4 +1,4 @@
---- src/chrome/browser/ui/startup/startup_browser_creator_impl.cc.orig	2026-12-13 22:48:31 UTC
+--- src/chrome/browser/ui/startup/startup_browser_creator_impl.cc.orig	2026-12-16 21:20:48 UTC
 +++ src/chrome/browser/ui/startup/startup_browser_creator_impl.cc
 @@ -72,7 +72,7 @@
  #include "url/gurl.h"
@@ -18,7 +18,7 @@
  #include "chrome/browser/search_integrity/search_integrity.h"
  #include "chrome/browser/search_integrity/search_integrity_factory.h"
  #include "chrome/browser/ui/webui/whats_new/whats_new_fetcher.h"
-@@ -176,7 +176,7 @@ BrowserWindowInterface* GetExistingBrows
+@@ -176,7 +176,7 @@ BrowserWindowInterface* GetExistingBrow
        BrowserCollection::Order::kActivation);
  #endif
  
@@ -36,7 +36,7 @@
    // Check for DSE integrity if flag is enabled.
    if (base::FeatureList::IsEnabled(features::kDseIntegrity)) {
      if (auto* search_integrity_service =
-@@ -317,7 +317,7 @@ BrowserWindowInterface* StartupBrowserCr
+@@ -317,7 +317,7 @@ BrowserWindowInterface* StartupBrowserC
      profile_ = browser->GetProfile();
    }
  
@@ -45,7 +45,7 @@
    // Consume the stored token every time, so a later activation cannot reuse the
    // old or outdated token.
    auto token = base::nix::TakeXdgActivationToken();
-@@ -356,7 +356,7 @@ BrowserWindowInterface* StartupBrowserCr
+@@ -356,7 +356,7 @@ BrowserWindowInterface* StartupBrowserC
      BrowserWindowCreateParams params(profile_, false);
      params.creation_source =
          BrowserWindowCreateParams::CreationSource::kStartupCreator;
@@ -54,7 +54,7 @@
      params.startup_id = startup_id;
  #endif
      if (command_line_->HasSwitch(switches::kWindowName)) {
-@@ -389,7 +389,7 @@ BrowserWindowInterface* StartupBrowserCr
+@@ -386,7 +386,7 @@ BrowserWindowInterface* StartupBrowserC
        continue;
      }
  
@@ -63,7 +63,7 @@
      // Start the What's New fetch but don't add the tab at this point. The tab
      // will open as the foreground tab only if the remote content can be
      // retrieved successfully. This prevents needing to automatically close the
-@@ -482,7 +482,7 @@ BrowserWindowInterface* StartupBrowserCr
+@@ -481,7 +481,7 @@ BrowserWindowInterface* StartupBrowserC
      }
    }
  
