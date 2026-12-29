@@ -1,7 +1,7 @@
 PORTNAME=	clion
-DISTVERSION=	2026.3
+DISTVERSION=	2026.3.2.1
 CATEGORIES=	devel
-MASTER_SITES=	https://download-cdn.jetbrains.com/cpp/ \
+MASTER_SITES=	https://download.jetbrains.com/cpp/ \
 		https://packages.jetbrains.team/files/p/clion/ports/2025.2/freebsd/clang/:clang
 PKGNAMEPREFIX=	jetbrains-
 DISTFILES=	CLion-${PORTVERSION}.tar.gz
@@ -71,7 +71,9 @@ PLIST_SUB+=	CLANG=""
 .endif
 
 post-patch:
-	${REINPLACE_CMD} -E '1s/^.{6}//' \
+# Invalidate the index so the IDE scans the plugins directory instead.  The
+# header is binary, so force the C locale to match arbitrary bytes.
+	@${SETENV} LC_ALL=C ${REINPLACE_CMD} -E '1s/^.{6}//' \
 		${WRKSRC}/plugins/plugin-classpath.txt
 
 do-install:
@@ -79,7 +81,6 @@ do-install:
 	@${RM} -r \
 		${WRKSRC}/bin/clang \
 		${WRKSRC}/bin/clion \
-		${WRKSRC}/bin/cmake/linux \
 		${WRKSRC}/bin/fsnotifier \
 		${WRKSRC}/bin/gdb \
 		${WRKSRC}/bin/lldb/linux \
@@ -87,7 +88,9 @@ do-install:
 		${WRKSRC}/bin/remote-dev-server \
 		${WRKSRC}/bin/remote-dev-server.sh \
 		${WRKSRC}/bin/restarter \
+		${WRKSRC}/plugins/air-plugin/air-session \
 		${WRKSRC}/plugins/clion-radler \
+		${WRKSRC}/plugins/cmake/bin \
 		${WRKSRC}/plugins/gateway-plugin/lib/remote-dev-workers \
 		${WRKSRC}/plugins/intellij-rust/bin \
 		${WRKSRC}/plugins/jcef-plugin \
