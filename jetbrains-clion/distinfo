@@ -1,6 +1,6 @@
-TIMESTAMP = 1793895312
-SHA256 (jetbrains/CLion-2026.3.tar.gz) = 136b6c22c984cc31734480ce4acf12f6af5b4838653af216601032f21cd35382
-SIZE (jetbrains/CLion-2026.3.tar.gz) = 2011616743
+TIMESTAMP = 1798542352
+SHA256 (jetbrains/CLion-2026.3.2.1.tar.gz) = 5d49fcf318a7fe14c07bb823453baa72c9fc462aa480a10580522957de171650
+SIZE (jetbrains/CLion-2026.3.2.1.tar.gz) = 2170446319
 SHA256 (jetbrains/clang-clion2025.2-freebsd-aarch64.tar.gz) = e08334c7cd86ab9744ded226a42acf93929fed380e3b88620482c5dabc0cc8eb
 SIZE (jetbrains/clang-clion2025.2-freebsd-aarch64.tar.gz) = 86762678
 SHA256 (jetbrains/clang-clion2025.2-freebsd-x86_64.tar.gz) = 3c4b2bc193c247e276b28fd77835824f3f4f99428c9d5e9a64437cbab3a9d7e5
