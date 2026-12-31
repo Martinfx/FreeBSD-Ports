@@ -1,9 +1,9 @@
---- src/plugins/intel_gpu/thirdparty/CMakeLists.txt.orig	2026-10-17 16:10:00 UTC
+--- src/plugins/intel_gpu/thirdparty/CMakeLists.txt.orig	2026-11-27 08:42:13 UTC
 +++ src/plugins/intel_gpu/thirdparty/CMakeLists.txt
-@@ -181,6 +181,11 @@
-                 ${onednn_gpu_cache_args}
+@@ -203,6 +203,11 @@
              # Build Step Options:
-             BUILD_BYPRODUCTS ${ONEDNN_GPU_LIB_PATH}
+             BUILD_BYPRODUCTS ${onednn_lib_path}
+             BUILD_ALWAYS ${ONEDNN_GPU_BUILD_ALWAYS}
 +            # Install Step Options:
 +            # DESTDIR from the environment would put oneDNN outside
 +            # ONEDNN_INSTALL_DIR, where the GPU plugin looks for it
@@ -12,11 +12,11 @@
              # Target Options:
              EXCLUDE_FROM_ALL ON
          )
-@@ -217,7 +222,6 @@
-         set_target_properties(onednn_gpu_tgt PROPERTIES
-             INTERFACE_LINK_LIBRARIES $<BUILD_INTERFACE:${ONEDNN_GPU_LIB_PATH}>
+@@ -240,7 +245,6 @@
+         set_target_properties(onednn_gpu_tgt${SUFFIX} PROPERTIES
+             INTERFACE_LINK_LIBRARIES $<BUILD_INTERFACE:${onednn_lib_path}>
              INTERFACE_INCLUDE_DIRECTORIES "$<BUILD_INTERFACE:${LIB_INCLUDE_DIRS}>"
 -            INTERFACE_SYSTEM_INCLUDE_DIRECTORIES "$<BUILD_INTERFACE:${LIB_INCLUDE_DIRS}>"
              INTERFACE_COMPILE_DEFINITIONS "${LIB_DEFINITIONS}"
          )
-         add_dependencies(onednn_gpu_tgt onednn_gpu_build)
+         add_dependencies(onednn_gpu_tgt${SUFFIX} onednn_gpu_build${SUFFIX})
