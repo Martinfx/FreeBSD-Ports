@@ -1,5 +1,5 @@
 PORTNAME=	openvino
-DISTVERSION=	2026.4.1
+DISTVERSION=	2026.5.1
 CATEGORIES=	devel
 
 MAINTAINER=	freebsd@sysctl.cz
@@ -32,7 +32,7 @@ GH_ACCOUNT=	openvinotoolkit
 GH_PROJECT=	openvino
 GH_TUPLE=	madler:zlib:51b7f2a:zlib/thirdparty/zlib/zlib \
 		zeux:pugixml:ee86beb:pugixml/thirdparty/pugixml \
-		gflags:gflags:e171aa2:gflags/thirdparty/gflags/gflags \
+		gflags:gflags:8f30ebf:gflags/thirdparty/gflags/gflags \
 		openvinotoolkit:googletest:03e2ed1:gtest/thirdparty/gtest/gtest \
 		KhronosGroup:OpenCL-ICD-Loader:b7bd280:icd/thirdparty/ocl/icd_loader \
 		KhronosGroup:OpenCL-Headers:6fe718c:head/thirdparty/ocl/cl_headers \
@@ -40,18 +40,19 @@ GH_TUPLE=	madler:zlib:51b7f2a:zlib/thirdparty/zlib/zlib \
 		pybind:pybind11:45fab40:pybind/src/bindings/python/thirdparty/pybind11 \
 		intel:ittapi:ca45fef:ittapy/thirdparty/ittapi/ittapi \
 		nithinn:ncc:63e59ed:ncc/cmake/developer_package/ncc_naming_style/ncc \
-		oneapi-src:level-zero:46cf801:zero/thirdparty/level_zero/level-zero \
+		oneapi-src:level-zero:934714b:zero/thirdparty/level_zero/level-zero \
 		google:flatbuffers:595bf00:flatbuffers/thirdparty/flatbuffers/flatbuffers \
 		google:snappy:2c94e11:snapppy/thirdparty/snappy \
 		intel:level-zero-npu-extensions:b11dc98:npu/src/plugins/intel_npu/thirdparty/level-zero-ext \
 		jbeder:yaml-cpp:da82fd9:yaml/src/plugins/intel_npu/thirdparty/yaml-cpp \
 		openvinotoolkit:telemetry:8abddc3:telemetry/thirdparty/telemetry \
 		libxsmm:libxsmm:13df674:libxsmm/src/plugins/intel_cpu/thirdparty/libxsmm \
-		openvinotoolkit:oneDNN:1289c3b:onednn_/src/plugins/intel_cpu/thirdparty/onednn \
+		openvinotoolkit:oneDNN:12bc410:onednn_/src/plugins/intel_cpu/thirdparty/onednn \
 		ARM-software:kleidiai:dc50c2e:kleidiai/src/plugins/intel_cpu/thirdparty/kleidiai \
-		herumi:xbyak_riscv:07139a6:xbyak/src/plugins/intel_cpu/thirdparty/xbyak_riscv \
+		herumi:xbyak_riscv:420449e:xbyak/src/plugins/intel_cpu/thirdparty/xbyak_riscv \
 		openvinotoolkit:mlas:d1bc25e:mlas/src/plugins/intel_cpu/thirdparty/mlas \
-		oneapi-src:oneDNN:a3d4597:onednn/src/plugins/intel_gpu/thirdparty/onednn_gpu
+		oneapi-src:oneDNN:ea401d0:onednn/src/plugins/intel_gpu/thirdparty/onednn_gpu \
+		libxsmm:TernOCL:43ce83e:ternocl/src/plugins/intel_gpu/thirdparty/TernOCL
 
 CMAKE_ARGS=	-DCMAKE_INSTALL_PREFIX=${STAGEDIR}${PREFIX} \
 		-DDNNL_GPU_RUNTIME:STRING=OCL \
