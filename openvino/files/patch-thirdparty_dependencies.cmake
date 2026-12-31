@@ -8,7 +8,7 @@
 +        # protobuf's CONFIG package version omits the C++ major: 5.29.6 is reported as 29.6.0.
          # it cannot be checked by find_package, whose version argument requires an exact major match
 -        if(Protobuf_VERSION_MINOR VERSION_LESS 26)
-+        if(Protobuf_VERSION VERSION_LESS 26)
++        if(Protobuf_VERSION_MAJOR VERSION_LESS 26 AND Protobuf_VERSION_MINOR VERSION_LESS 26)
              message(FATAL_ERROR "Protobuf 26 (5.26) or newer is required, but ${Protobuf_VERSION} is found")
          endif()
          # exported into OpenVINOConfig.cmake for static build
