@@ -12,9 +12,9 @@
 @@ -75,7 +75,7 @@
      return static_cast<int64_t>(std::round(mem_counters.PeakWorkingSetSize / bytes_in_kilobyte));
  }
- 
+
 -#elif defined(__APPLE__)
 +#elif defined(__APPLE__) || defined(__FreeBSD__)
- 
+
  int64_t get_peak_memory_usage() {
      struct rusage usage;

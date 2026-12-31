@@ -1,6 +1,6 @@
---- src/core/src/any.cpp.orig	2026-10-17 22:40:00 UTC
+--- src/core/src/any.cpp.orig	2026-04-10 00:35:51 UTC
 +++ src/core/src/any.cpp
-@@ -27,7 +27,7 @@
+@@ -26,7 +26,7 @@ bool util::equal(std::type_index lhs, std::type_index 
  
  bool util::equal(std::type_index lhs, std::type_index rhs) {
      auto result = lhs == rhs;

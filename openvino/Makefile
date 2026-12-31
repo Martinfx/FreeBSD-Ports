@@ -3,7 +3,7 @@ DISTVERSION=	2026.4.1
 CATEGORIES=	devel
 
 MAINTAINER=	freebsd@sysctl.cz
-COMMENT=	OpenVINO™ is an open source toolkit for optimizing and deploying AI inference
+COMMENT=	Open-source toolkit for optimizing and deploying AI inference
 WWW=		https://docs.openvino.ai/
 
 LICENSE=	APACHE20
@@ -23,7 +23,8 @@ LIB_DEPENDS=	libOpenCL.so:devel/ocl-icd \
 		libtbb.so:devel/onetbb
 RUN_DEPENDS=	${PYNUMPY}
 
-USES=		cmake pkgconfig python
+USES=		cmake cpe pkgconfig python
+CPE_VENDOR=	intel
 
 USE_GITHUB=	yes
 USE_LDCONFIG=	yes
@@ -83,11 +84,6 @@ CMAKE_ARGS+=	-DARM_COMPUTE_INCLUDE_DIR=${LOCALBASE}/include/computelibrary \
 		-DARM_COMPUTE_LIB_DIR=${LOCALBASE}/lib
 .endif
 
-post-install:
-	${RM} ${STAGEDIR}${PREFIX}/setupvars.sh
-	${RM} -rf ${STAGEDIR}${PREFIX}/install_dependencies
-	${RM} -rf ${STAGEDIR}${PREFIX}/licenses
-
 do-install:
 	${MKDIR} ${STAGEDIR}${PYTHONPREFIX_SITELIBDIR}/${PORTNAME}
 	cd ${WRKSRC}/src/bindings/python/src/${PORTNAME} && ${COPYTREE_SHARE} . ${STAGEDIR}${PYTHONPREFIX_SITELIBDIR}/${PORTNAME}
@@ -109,5 +105,10 @@ do-install:
 		for f in $$(${FIND} . -name '*.so'); do \
 			${INSTALL_LIB} $${f} ${STAGEDIR}${PYTHONPREFIX_SITELIBDIR}/${PORTNAME}/$${f}; \
 		done
+
+post-install:
+	${RM} ${STAGEDIR}${PREFIX}/setupvars.sh
+	${RM} -rf ${STAGEDIR}${PREFIX}/install_dependencies
+	${RM} -rf ${STAGEDIR}${PREFIX}/licenses
 
 .include <bsd.port.post.mk>
