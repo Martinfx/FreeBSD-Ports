@@ -1,0 +1,13 @@
+--- CMakeLists.txt.orig	2026-12-18 00:00:00 UTC
++++ CMakeLists.txt
+@@ -90,7 +90,9 @@ find_package(TBB REQUIRED)
+ # ================================================
+ add_subdirectory(arras)
+ add_subdirectory(moonray)
+-add_subdirectory(rats)
++if(EXISTS ${CMAKE_CURRENT_SOURCE_DIR}/rats/CMakeLists.txt)
++    add_subdirectory(rats)
++endif()
+ add_subdirectory(scripts)
+ 
+ if(GLD STREQUAL "$ENV{STUDIO}")

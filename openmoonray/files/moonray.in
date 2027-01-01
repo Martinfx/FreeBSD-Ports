@@ -1,0 +1,14 @@
+#!/bin/sh
+# Runs the program of OpenMoonRay with the name of this script, in the
+# environment of %%MOONRAY_ROOT%%/scripts/setup.sh.
+
+root="%%MOONRAY_ROOT%%"
+
+# moonray and Arras (which has to find execComp) search in PATH
+export PATH="${root}/bin:${PATH}"
+export RDL2_DSO_PATH="${RDL2_DSO_PATH:+${RDL2_DSO_PATH}:}${root}/rdl2dso"
+export REZ_MOONRAY_ROOT="${root}"
+export ARRAS_SESSION_PATH="${ARRAS_SESSION_PATH:-${root}/sessions}"
+export MOONRAY_CLASS_PATH="${MOONRAY_CLASS_PATH:-${root}/shader_json}"
+
+exec "${root}/bin/${0##*/}" "$@"

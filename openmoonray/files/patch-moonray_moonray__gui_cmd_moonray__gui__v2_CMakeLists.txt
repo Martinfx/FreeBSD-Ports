@@ -1,0 +1,17 @@
+--- moonray/moonray_gui/cmd/moonray_gui_v2/CMakeLists.txt.orig	2026-12-18 00:00:00 UTC
++++ moonray/moonray_gui/cmd/moonray_gui_v2/CMakeLists.txt
+@@ -9,12 +9,14 @@ find_package(glfw3 REQUIRED)
+ # subproject with MakeAvailable(). Note that imgui_SOURCE_DIR will be defined
+ # after the Populate() call, and we can use it to reference the ImGui source
+ # files and headers.
++if(NOT imgui_SOURCE_DIR)
+ include(FetchContent)
+ FetchContent_Populate(imgui
+     QUIET
+     URL https://github.com/ocornut/imgui/archive/refs/tags/v1.92.6.tar.gz # v1.92.6
+     URL_HASH SHA256=5b17c01f69545bde732b14936d89ce0f508adb83e8b56fa82448371845172bc3
+ )
++endif()
+ 
+ # If the target 'moonray_gui' already exists, create a new target 'moonray_gui_v2' so that
+ # users have the option to use either version.

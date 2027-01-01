@@ -1,0 +1,10 @@
+--- arras/distributed/arras4_node/cmd/node/CMakeLists.txt.orig	2026-12-18 00:00:00 UTC
++++ arras/distributed/arras4_node/cmd/node/CMakeLists.txt
+@@ -34,6 +34,7 @@ target_link_libraries(${CmdName}
+         Boost::program_options
+         Boost::filesystem
+         pthread
++        $<$<PLATFORM_ID:FreeBSD>:execinfo>
+ )
+ 
+ if(IsDarwinPlatform)
