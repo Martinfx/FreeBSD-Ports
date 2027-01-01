@@ -1,6 +1,6 @@
 PORTNAME=	computelibrary
 DISTVERSIONPREFIX=	v
-DISTVERSION=	52.8.0
+DISTVERSION=	53.3.3
 CATEGORIES=	devel
 
 MAINTAINER=	freebsd@sysctl.cz
@@ -18,7 +18,6 @@ USES=		scons
 USE_GITHUB=	yes
 GH_ACCOUNT=	ARM-software
 GH_PROJECT=	ComputeLibrary
-GH_TAGNAME=	450bb88
 INSTALL_TARGET=	install-strip
 
 .include <bsd.port.pre.mk>
