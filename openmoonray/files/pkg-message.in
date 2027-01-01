@@ -1,0 +1,19 @@
+[
+{ type: install
+  message: <<EOM
+OpenMoonRay is installed in %%MOONRAY_ROOT%%. It needs a CPU with AVX2.
+
+To render a scene:
+
+	moonray -in scene.rdla -out image.exr
+
+To use the Hydra render delegate (hdMoonray) in an application that uses
+graphics/openusd, e.g. usdview or usdrecord, set up its environment first:
+
+	. %%MOONRAY_ROOT%%/scripts/setup.sh
+	usdrecord --renderer Moonray scene.usda image.png
+
+The XPU mode is not available, as it needs CUDA and OptiX.
+EOM
+}
+]

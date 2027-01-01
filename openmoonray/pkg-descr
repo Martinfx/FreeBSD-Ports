@@ -1,0 +1,8 @@
+MoonRay is the production path tracer of DreamWorks Animation, used for
+feature films such as How to Train Your Dragon: The Hidden World, The Bad
+Guys and Puss in Boots: The Last Wish. It renders with a vectorized,
+ISPC-based CPU renderer on top of Embree.
+
+The port includes the moonray command line renderer, an interactive viewer,
+the Moonshine shader library, a Hydra render delegate (hdMoonray) to render
+USD scenes, and Arras, the framework for multi-machine rendering.

@@ -1,0 +1,10 @@
+--- moonray/moonray/lib/rendering/mcrt_common/CMakeLists.txt.orig	2026-12-18 00:00:00 UTC
++++ moonray/moonray/lib/rendering/mcrt_common/CMakeLists.txt
+@@ -92,6 +92,7 @@ target_link_libraries(${component}
+         SceneRdl2::render_util
+         SceneRdl2::scene_rdl2
+         TBB::tbb
++        $<$<PLATFORM_ID:FreeBSD>:execinfo>
+ )
+ 
+ add_dependencies(${component} ${objLib})

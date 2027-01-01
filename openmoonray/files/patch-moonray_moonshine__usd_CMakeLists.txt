@@ -1,0 +1,15 @@
+--- moonray/moonshine_usd/CMakeLists.txt.orig	2026-12-18 00:00:00 UTC
++++ moonray/moonshine_usd/CMakeLists.txt
+@@ -68,6 +68,12 @@ if(NOT pxr_FOUND)
+     find_package(pxr REQUIRED)
+ endif()
+ 
++if(TARGET usd_m)
++    # In a monolithic USD, the targets of the components don't link the library.
++    # All of them depend on arch.
++    set_property(TARGET arch APPEND PROPERTY INTERFACE_LINK_LIBRARIES $<TARGET_FILE:usd_m>)
++endif()
++
+ if(TARGET usd_ms)
+     foreach(pxr_lib gf tf trace vt work cameraUtil hd hdx hf sdf usd usdGeom usdImaging usdSkel usdShade usdLux usdVol ndr sdr ar)
+         if(NOT TARGET ${pxr_lib})
