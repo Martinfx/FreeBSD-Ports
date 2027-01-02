@@ -1,6 +1,6 @@
---- include/GafferScene/SceneAlgo.h.orig	2026-09-25 06:15:48 UTC
+--- include/GafferScene/SceneAlgo.h.orig	2026-12-23 23:42:09 UTC
 +++ include/GafferScene/SceneAlgo.h
-@@ -225,7 +225,11 @@ GAFFERSCENE_API IECore::ConstCompoundDat
+@@ -239,7 +239,11 @@ GAFFERSCENE_API IECore::ConstInternedStr
  /// Methods to query the tree of upstream computations involved in computing
  /// a property of the scene.
  
@@ -13,7 +13,7 @@
  {
  	IE_CORE_DECLAREMEMBERPTR( History )
  	using Predecessors = std::vector<Ptr>;
-@@ -244,7 +248,7 @@ GAFFERSCENE_API History::Ptr history( co
+@@ -258,7 +262,7 @@ GAFFERSCENE_API History::Ptr history( co
  /// Extends History to provide information on the history of a specific attribute.
  /// Attributes may be renamed by ShuffleAttributes nodes and this is reflected
  /// in the `attributeName` field.
@@ -22,7 +22,7 @@
  {
  	IE_CORE_DECLAREMEMBERPTR( AttributeHistory )
  	AttributeHistory(
-@@ -267,7 +271,7 @@ GAFFERSCENE_API AttributeHistory::Ptr at
+@@ -281,7 +285,7 @@ GAFFERSCENE_API AttributeHistory::Ptr at
  GAFFERSCENE_API AttributeHistory::Ptr attributeHistory( const History *attributesHistory, const IECore::InternedString &attribute );
  
  /// Extends History to provide information on the history of a specific option.
@@ -31,7 +31,7 @@
  {
  	IE_CORE_DECLAREMEMBERPTR( OptionHistory )
  	OptionHistory(
-@@ -286,7 +290,7 @@ GAFFERSCENE_API OptionHistory::Ptr optio
+@@ -300,7 +304,7 @@ GAFFERSCENE_API OptionHistory::Ptr optio
  /// Extends History to provide information on the history of a specific primitive variable.
  /// Primitive variables may be renamed by ShufflePrimitiveVariables nodes and this is reflected
  /// in the `primitiveVariableName` field.

@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
+<!-- The system's fonts, but with the cache in the build directory: fontconfig
+     writes it to the first cache directory that is writable. -->
+<fontconfig>
+	<cachedir>%%WRKDIR%%/fontconfig</cachedir>
+	<include>%%LOCALBASE%%/etc/fonts/fonts.conf</include>
+</fontconfig>

@@ -7,6 +7,7 @@ lib/gaffer/apps/env/env-1.py
 lib/gaffer/apps/execute/execute-1.py
 lib/gaffer/apps/gui/gui-1.py
 lib/gaffer/apps/license/license-1.py
+lib/gaffer/apps/mcp/mcp-1.py
 lib/gaffer/apps/python/python-1.py
 lib/gaffer/apps/screengrab/screengrab-1.py
 lib/gaffer/apps/stats/stats-1.py
@@ -89,6 +90,8 @@ lib/gaffer/graphics/colorFieldSecondaryIcon.png
 lib/gaffer/graphics/colorFieldSpacerIcon.png
 lib/gaffer/graphics/colorPlugValueWidgetSlidersOff.png
 lib/gaffer/graphics/colorPlugValueWidgetSlidersOn.png
+lib/gaffer/graphics/compactColumnsOff.png
+lib/gaffer/graphics/compactColumnsOn.png
 lib/gaffer/graphics/compareModeAdd.png
 lib/gaffer/graphics/compareModeDifference.png
 lib/gaffer/graphics/compareModeNone.png
@@ -139,6 +142,7 @@ lib/gaffer/graphics/gafferSceneUICameraTool.png
 lib/gaffer/graphics/gafferSceneUICropWindowTool.png
 lib/gaffer/graphics/gafferSceneUILightPositionTool.png
 lib/gaffer/graphics/gafferSceneUILightTool.png
+lib/gaffer/graphics/gafferSceneUIPaintTool.png
 lib/gaffer/graphics/gafferSceneUIRotateTool.png
 lib/gaffer/graphics/gafferSceneUIScaleTool.png
 lib/gaffer/graphics/gafferSceneUISelectionTool.png
@@ -233,6 +237,7 @@ lib/gaffer/graphics/pointerContextMenu.png
 lib/gaffer/graphics/pointerCrossHair.png
 lib/gaffer/graphics/pointerCut.png
 lib/gaffer/graphics/pointerDetachedPanel.png
+lib/gaffer/graphics/pointerInvisible.png
 lib/gaffer/graphics/pointerNotEditable.png
 lib/gaffer/graphics/pointerPivot.png
 lib/gaffer/graphics/pointerRemove.png
@@ -759,6 +764,7 @@ lib/gaffer/include/GafferScene/PointsType.h
 lib/gaffer/include/GafferScene/PrimitiveQuery.h
 lib/gaffer/include/GafferScene/PrimitiveSampler.h
 lib/gaffer/include/GafferScene/PrimitiveVariableExists.h
+lib/gaffer/include/GafferScene/PrimitiveVariablePaint.h
 lib/gaffer/include/GafferScene/PrimitiveVariableProcessor.h
 lib/gaffer/include/GafferScene/PrimitiveVariableQuery.h
 lib/gaffer/include/GafferScene/PrimitiveVariableTweaks.h
@@ -855,6 +861,7 @@ lib/gaffer/include/GafferSceneUI/CropWindowTool.h
 lib/gaffer/include/GafferSceneUI/Export.h
 lib/gaffer/include/GafferSceneUI/LightPositionTool.h
 lib/gaffer/include/GafferSceneUI/LightTool.h
+lib/gaffer/include/GafferSceneUI/PaintTool.h
 lib/gaffer/include/GafferSceneUI/Private/AttributeInspector.h
 lib/gaffer/include/GafferSceneUI/Private/BasicInspector.h
 lib/gaffer/include/GafferSceneUI/Private/BasicInspector.inl
@@ -958,6 +965,7 @@ lib/gaffer/include/GafferUSD/TypeIds.h
 lib/gaffer/include/GafferUSD/USDAttributes.h
 lib/gaffer/include/GafferUSD/USDLayerWriter.h
 lib/gaffer/include/GafferUSD/USDLight.h
+lib/gaffer/include/GafferUSD/USDMeshLight.h
 lib/gaffer/include/GafferUSD/USDShader.h
 lib/gaffer/include/GafferVDB/DeleteGrids.h
 lib/gaffer/include/GafferVDB/Export.h
@@ -1006,6 +1014,16 @@ lib/gaffer/python/Gaffer/ExtensionAlgo.py
 lib/gaffer/python/Gaffer/FileNamePathFilter.py
 lib/gaffer/python/Gaffer/GraphComponentPath.py
 lib/gaffer/python/Gaffer/InfoPathFilter.py
+lib/gaffer/python/Gaffer/MCP/HTTPServer.py
+lib/gaffer/python/Gaffer/MCP/Server.py
+lib/gaffer/python/Gaffer/MCP/StreamServer.py
+lib/gaffer/python/Gaffer/MCP/Tool.py
+lib/gaffer/python/Gaffer/MCP/__init__.py
+lib/gaffer/python/Gaffer/MCP/__pycache__/HTTPServer%%PYTHON_TAG%%.pyc
+lib/gaffer/python/Gaffer/MCP/__pycache__/Server%%PYTHON_TAG%%.pyc
+lib/gaffer/python/Gaffer/MCP/__pycache__/StreamServer%%PYTHON_TAG%%.pyc
+lib/gaffer/python/Gaffer/MCP/__pycache__/Tool%%PYTHON_TAG%%.pyc
+lib/gaffer/python/Gaffer/MCP/__pycache__/__init__%%PYTHON_TAG%%.pyc
 lib/gaffer/python/Gaffer/Monitor.py
 lib/gaffer/python/Gaffer/NodeAlgo.py
 lib/gaffer/python/Gaffer/OutputRedirection.py
@@ -1066,6 +1084,7 @@ lib/gaffer/python/Gaffer/__pycache__/__init__%%PYTHON_TAG%%.pyc
 %%CYCLES%%lib/gaffer/python/GafferCyclesTest/__pycache__/ModuleTest%%PYTHON_TAG%%.pyc
 %%CYCLES%%lib/gaffer/python/GafferCyclesTest/__pycache__/RenderPassAdaptorTest%%PYTHON_TAG%%.pyc
 %%CYCLES%%lib/gaffer/python/GafferCyclesTest/__pycache__/__init__%%PYTHON_TAG%%.pyc
+%%CYCLES%%lib/gaffer/python/GafferCyclesTest/images/background.exr
 %%CYCLES%%lib/gaffer/python/GafferCyclesTest/scripts/cyclesAttributes-1.5.14.0.gfr
 %%CYCLES%%lib/gaffer/python/GafferCyclesTest/scripts/cyclesOptions-1.5.14.0.gfr
 %%CYCLES%%lib/gaffer/python/GafferCyclesTest/scripts/principledBSDF-3.x.gfr
@@ -1255,12 +1274,14 @@ lib/gaffer/python/GafferImage/ContactSheet.py
 lib/gaffer/python/GafferImage/DeepTidy.py
 lib/gaffer/python/GafferImage/MetadataOverlay.py
 lib/gaffer/python/GafferImage/_GafferImage.so
+lib/gaffer/python/GafferImage/_MCP.py
 lib/gaffer/python/GafferImage/__init__.py
 lib/gaffer/python/GafferImage/__pycache__/Anaglyph%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImage/__pycache__/BleedFill%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImage/__pycache__/ContactSheet%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImage/__pycache__/DeepTidy%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImage/__pycache__/MetadataOverlay%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferImage/__pycache__/_MCP%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImage/__pycache__/__init__%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageTest/AnaglyphTest.py
 lib/gaffer/python/GafferImageTest/AtomicFormatPlugTest.py
@@ -1318,6 +1339,7 @@ lib/gaffer/python/GafferImageTest/ImageTransformTest.py
 lib/gaffer/python/GafferImageTest/ImageWriterTest.py
 lib/gaffer/python/GafferImageTest/LUTTest.py
 lib/gaffer/python/GafferImageTest/LookTransformTest.py
+lib/gaffer/python/GafferImageTest/MCPTest.py
 lib/gaffer/python/GafferImageTest/MedianTest.py
 lib/gaffer/python/GafferImageTest/MergeTest.py
 lib/gaffer/python/GafferImageTest/MetadataOverlayTest.py
@@ -1401,6 +1423,7 @@ lib/gaffer/python/GafferImageTest/__pycache__/ImageTransformTest%%PYTHON_TAG%%.p
 lib/gaffer/python/GafferImageTest/__pycache__/ImageWriterTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageTest/__pycache__/LUTTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageTest/__pycache__/LookTransformTest%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferImageTest/__pycache__/MCPTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageTest/__pycache__/MedianTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageTest/__pycache__/MergeTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageTest/__pycache__/MetadataOverlayTest%%PYTHON_TAG%%.pyc
@@ -1715,12 +1738,14 @@ lib/gaffer/python/GafferImageUITest/FormatPlugValueWidgetTest.py
 lib/gaffer/python/GafferImageUITest/ImageGadgetTest.py
 lib/gaffer/python/GafferImageUITest/ImageViewTest.py
 lib/gaffer/python/GafferImageUITest/NodeUITest.py
+lib/gaffer/python/GafferImageUITest/RGBAChannelsPlugValueWidgetTest.py
 lib/gaffer/python/GafferImageUITest/__init__.py
 lib/gaffer/python/GafferImageUITest/__pycache__/DocumentationTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageUITest/__pycache__/FormatPlugValueWidgetTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageUITest/__pycache__/ImageGadgetTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageUITest/__pycache__/ImageViewTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageUITest/__pycache__/NodeUITest%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferImageUITest/__pycache__/RGBAChannelsPlugValueWidgetTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferImageUITest/__pycache__/__init__%%PYTHON_TAG%%.pyc
 %%ML%%lib/gaffer/python/GafferML/_GafferML.so
 %%ML%%lib/gaffer/python/GafferML/__init__.py
@@ -2008,6 +2033,7 @@ lib/gaffer/python/GafferSceneTest/PointInstancerTest.py
 lib/gaffer/python/GafferSceneTest/PointsTypeTest.py
 lib/gaffer/python/GafferSceneTest/PrimitiveQueryTest.py
 lib/gaffer/python/GafferSceneTest/PrimitiveVariableExistsTest.py
+lib/gaffer/python/GafferSceneTest/PrimitiveVariablePaintTest.py
 lib/gaffer/python/GafferSceneTest/PrimitiveVariableQueryTest.py
 lib/gaffer/python/GafferSceneTest/PrimitiveVariableTweaksTest.py
 lib/gaffer/python/GafferSceneTest/PrimitiveVariableTypeTest.py
@@ -2181,6 +2207,7 @@ lib/gaffer/python/GafferSceneTest/__pycache__/PointInstancerTest%%PYTHON_TAG%%.p
 lib/gaffer/python/GafferSceneTest/__pycache__/PointsTypeTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneTest/__pycache__/PrimitiveQueryTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneTest/__pycache__/PrimitiveVariableExistsTest%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferSceneTest/__pycache__/PrimitiveVariablePaintTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneTest/__pycache__/PrimitiveVariableQueryTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneTest/__pycache__/PrimitiveVariableTweaksTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneTest/__pycache__/PrimitiveVariableTypeTest%%PYTHON_TAG%%.pyc
@@ -2387,6 +2414,7 @@ lib/gaffer/python/GafferSceneUI/OptionTweaksUI.py
 lib/gaffer/python/GafferSceneUI/OptionsUI.py
 lib/gaffer/python/GafferSceneUI/OrientationUI.py
 lib/gaffer/python/GafferSceneUI/OutputsUI.py
+lib/gaffer/python/GafferSceneUI/PaintToolUI.py
 lib/gaffer/python/GafferSceneUI/ParametersUI.py
 lib/gaffer/python/GafferSceneUI/ParentConstraintUI.py
 lib/gaffer/python/GafferSceneUI/ParentUI.py
@@ -2401,6 +2429,7 @@ lib/gaffer/python/GafferSceneUI/PrimitiveInspector.py
 lib/gaffer/python/GafferSceneUI/PrimitiveQueryUI.py
 lib/gaffer/python/GafferSceneUI/PrimitiveSamplerUI.py
 lib/gaffer/python/GafferSceneUI/PrimitiveVariableExistsUI.py
+lib/gaffer/python/GafferSceneUI/PrimitiveVariablePaintUI.py
 lib/gaffer/python/GafferSceneUI/PrimitiveVariableProcessorUI.py
 lib/gaffer/python/GafferSceneUI/PrimitiveVariableQueryUI.py
 lib/gaffer/python/GafferSceneUI/PrimitiveVariableTweaksUI.py
@@ -2578,6 +2607,7 @@ lib/gaffer/python/GafferSceneUI/__pycache__/OptionTweaksUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/OptionsUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/OrientationUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/OutputsUI%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferSceneUI/__pycache__/PaintToolUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/ParametersUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/ParentConstraintUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/ParentUI%%PYTHON_TAG%%.pyc
@@ -2592,6 +2622,7 @@ lib/gaffer/python/GafferSceneUI/__pycache__/PrimitiveInspector%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/PrimitiveQueryUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/PrimitiveSamplerUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/PrimitiveVariableExistsUI%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferSceneUI/__pycache__/PrimitiveVariablePaintUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/PrimitiveVariableProcessorUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/PrimitiveVariableQueryUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferSceneUI/__pycache__/PrimitiveVariableTweaksUI%%PYTHON_TAG%%.pyc
@@ -2796,6 +2827,8 @@ lib/gaffer/python/GafferTest/IECorePreviewTest/__pycache__/__init__%%PYTHON_TAG%
 lib/gaffer/python/GafferTest/KeywordPlugNode.py
 lib/gaffer/python/GafferTest/LeafPathFilterTest.py
 lib/gaffer/python/GafferTest/LoopTest.py
+lib/gaffer/python/GafferTest/MCPApplicationTest.py
+lib/gaffer/python/GafferTest/MCPTest.py
 lib/gaffer/python/GafferTest/MatchPatternPathFilterTest.py
 lib/gaffer/python/GafferTest/MetadataAlgoTest.py
 lib/gaffer/python/GafferTest/MetadataTest.py
@@ -2903,6 +2936,8 @@ lib/gaffer/python/GafferTest/__pycache__/HiddenFilePathFilterTest%%PYTHON_TAG%%.
 lib/gaffer/python/GafferTest/__pycache__/KeywordPlugNode%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferTest/__pycache__/LeafPathFilterTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferTest/__pycache__/LoopTest%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferTest/__pycache__/MCPApplicationTest%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferTest/__pycache__/MCPTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferTest/__pycache__/MatchPatternPathFilterTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferTest/__pycache__/MetadataAlgoTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferTest/__pycache__/MetadataTest%%PYTHON_TAG%%.pyc
@@ -2979,6 +3014,7 @@ lib/gaffer/python/GafferTest/scripts/boxIOOutsideBoxVersion-0.52.0.0.gfr
 lib/gaffer/python/GafferTest/scripts/boxPassThroughVersion-0.52.0.0.gfr
 lib/gaffer/python/GafferTest/scripts/boxVersion-0.52.0.0.gfr
 lib/gaffer/python/GafferTest/scripts/previousSerialisationVersion.gfr
+lib/gaffer/python/GafferTest/scripts/rampPlug-1.8.0.0.gfr
 lib/gaffer/python/GafferTest/scripts/stringPlugSubstitutions-0.55.4.0.gfr
 lib/gaffer/python/GafferTest/scripts/stringPlugSubstitutions-0.56.0.0.gfr
 lib/gaffer/python/GafferTest/scripts/tweakPlug-1.5.16.1.gfr
@@ -3200,6 +3236,7 @@ lib/gaffer/python/GafferUI/WidgetAlgo.py
 lib/gaffer/python/GafferUI/Window.py
 lib/gaffer/python/GafferUI/_GafferUI.so
 lib/gaffer/python/GafferUI/_HeaderView.py
+lib/gaffer/python/GafferUI/_MCP.py
 lib/gaffer/python/GafferUI/_PlugAdder.py
 lib/gaffer/python/GafferUI/_PlugVisibilityGadget.py
 lib/gaffer/python/GafferUI/_Pointer.py
@@ -3374,6 +3411,7 @@ lib/gaffer/python/GafferUI/__pycache__/Widget%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUI/__pycache__/WidgetAlgo%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUI/__pycache__/Window%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUI/__pycache__/_HeaderView%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferUI/__pycache__/_MCP%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUI/__pycache__/_PlugAdder%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUI/__pycache__/_PlugVisibilityGadget%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUI/__pycache__/_Pointer%%PYTHON_TAG%%.pyc
@@ -3429,6 +3467,7 @@ lib/gaffer/python/GafferUITest/LayoutsTest.py
 lib/gaffer/python/GafferUITest/LazyMethodTest.py
 lib/gaffer/python/GafferUITest/LinearContainerTest.py
 lib/gaffer/python/GafferUITest/ListContainerTest.py
+lib/gaffer/python/GafferUITest/MCPTest.py
 lib/gaffer/python/GafferUITest/MenuBarTest.py
 lib/gaffer/python/GafferUITest/MenuTest.py
 lib/gaffer/python/GafferUITest/MessageWidgetTest.py
@@ -3532,6 +3571,7 @@ lib/gaffer/python/GafferUITest/__pycache__/LayoutsTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUITest/__pycache__/LazyMethodTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUITest/__pycache__/LinearContainerTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUITest/__pycache__/ListContainerTest%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferUITest/__pycache__/MCPTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUITest/__pycache__/MenuBarTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUITest/__pycache__/MenuTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUITest/__pycache__/MessageWidgetTest%%PYTHON_TAG%%.pyc
@@ -3601,6 +3641,7 @@ lib/gaffer/python/GafferUSDTest/PromotePointInstancesTest.py
 lib/gaffer/python/GafferUSDTest/USDAttributesTest.py
 lib/gaffer/python/GafferUSDTest/USDLayerWriterTest.py
 lib/gaffer/python/GafferUSDTest/USDLightTest.py
+lib/gaffer/python/GafferUSDTest/USDMeshLightTest.py
 lib/gaffer/python/GafferUSDTest/USDShaderTest.py
 lib/gaffer/python/GafferUSDTest/_PointInstancerAdaptorTest.py
 lib/gaffer/python/GafferUSDTest/__init__.py
@@ -3609,6 +3650,7 @@ lib/gaffer/python/GafferUSDTest/__pycache__/PromotePointInstancesTest%%PYTHON_TA
 lib/gaffer/python/GafferUSDTest/__pycache__/USDAttributesTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDTest/__pycache__/USDLayerWriterTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDTest/__pycache__/USDLightTest%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferUSDTest/__pycache__/USDMeshLightTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDTest/__pycache__/USDShaderTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDTest/__pycache__/_PointInstancerAdaptorTest%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDTest/__pycache__/__init__%%PYTHON_TAG%%.pyc
@@ -3617,6 +3659,7 @@ lib/gaffer/python/GafferUSDUI/PromotePointInstancesUI.py
 lib/gaffer/python/GafferUSDUI/USDAttributesUI.py
 lib/gaffer/python/GafferUSDUI/USDLayerWriterUI.py
 lib/gaffer/python/GafferUSDUI/USDLightUI.py
+lib/gaffer/python/GafferUSDUI/USDMeshLightUI.py
 lib/gaffer/python/GafferUSDUI/USDShaderUI.py
 lib/gaffer/python/GafferUSDUI/_PointInstancerAdaptorUI.py
 lib/gaffer/python/GafferUSDUI/__init__.py
@@ -3624,6 +3667,7 @@ lib/gaffer/python/GafferUSDUI/__pycache__/PromotePointInstancesUI%%PYTHON_TAG%%.
 lib/gaffer/python/GafferUSDUI/__pycache__/USDAttributesUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDUI/__pycache__/USDLayerWriterUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDUI/__pycache__/USDLightUI%%PYTHON_TAG%%.pyc
+lib/gaffer/python/GafferUSDUI/__pycache__/USDMeshLightUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDUI/__pycache__/USDShaderUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDUI/__pycache__/_PointInstancerAdaptorUI%%PYTHON_TAG%%.pyc
 lib/gaffer/python/GafferUSDUI/__pycache__/__init__%%PYTHON_TAG%%.pyc
@@ -3888,6 +3932,7 @@ lib/gaffer/startup/Gaffer/contextProcessorCompatibility.py
 lib/gaffer/startup/Gaffer/loopCompatibility.py
 lib/gaffer/startup/Gaffer/metadataCompatibility.py
 lib/gaffer/startup/Gaffer/plugFlagsCompatibility.py
+lib/gaffer/startup/Gaffer/rampPlugCompatibility.py
 lib/gaffer/startup/Gaffer/randomCompatibility.py
 lib/gaffer/startup/Gaffer/signalsCompatibility.py
 lib/gaffer/startup/Gaffer/splinePlugCompatibility.py
@@ -3912,6 +3957,7 @@ lib/gaffer/startup/GafferImage/defaultColorSpace.py
 lib/gaffer/startup/GafferImage/gradeCompatibility.py
 lib/gaffer/startup/GafferImage/imageStatsCompatibility.py
 lib/gaffer/startup/GafferImage/loopCompatibility.py
+lib/gaffer/startup/GafferImage/mergeCompatibility.py
 lib/gaffer/startup/GafferImage/oiioConfig.py
 lib/gaffer/startup/GafferImage/shuffleCompatibility.py
 lib/gaffer/startup/GafferImage/switchCompatibility.py
@@ -4033,6 +4079,7 @@ lib/gaffer/startup/gui/shaderPresets.py
 lib/gaffer/startup/gui/shaderView.py
 lib/gaffer/startup/gui/usd.py
 lib/gaffer/startup/gui/viewer.py
+lib/gaffer/startup/mcp/image.py
 lib/gaffer/startup/view/ocio.py
 lib/gaffer/startup/view/ocioCompatibility.py
 lib/gaffer/startup/view/previews.py

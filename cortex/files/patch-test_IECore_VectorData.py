@@ -1,6 +1,6 @@
---- test/IECore/VectorData.py.orig	2026-09-10 21:49:58 UTC
+--- test/IECore/VectorData.py.orig	2026-12-04 12:10:59 UTC
 +++ test/IECore/VectorData.py
-@@ -1301,8 +1301,12 @@
+@@ -1300,8 +1300,12 @@
  		secondTime = t.stop()
  
  		self.assertNotEqual( h, hm )
@@ -15,7 +15,7 @@
  
  		t = IECore.Timer()
  		h2 = d2.hash()
-@@ -1318,8 +1322,9 @@
+@@ -1317,8 +1321,9 @@
  		secondTime = t.stop()
  
  		self.assertEqual( hm, hm2 )

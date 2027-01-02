@@ -1,5 +1,5 @@
 PORTNAME=	gaffer
-DISTVERSION=	1.7.3.0
+DISTVERSION=	1.7.9.0
 CATEGORIES=	graphics
 
 MAINTAINER=	freebsd@sysctl.cz
@@ -72,7 +72,9 @@ OPTIONS_SUB=		yes
 CYCLES_DESC=		Cycles renderer (GafferCycles)
 # GafferCycles links the static libraries of Cycles and the libraries these
 # use, and Cycles needs its resource path in ${LOCALBASE}/share/cycles.
-CYCLES_BUILD_DEPENDS=	${LOCALBASE}/share/cycles/cycles_definitions.txt:graphics/cycles
+# The static libraries must have been built with the same OpenVDB and
+# OpenShadingLanguage that GafferCycles is linked with.
+CYCLES_BUILD_DEPENDS=	cycles>=5.1.0:graphics/cycles
 CYCLES_LIB_DEPENDS=	libAlembic.so:graphics/alembic \
 			libOpenImageDenoise.so:graphics/oidn \
 			libopenpgl.so:graphics/openpgl \
@@ -87,7 +89,7 @@ ML_LIB_DEPENDS=		libonnxruntime.so:misc/onnxruntime
 ML_SUB_LIST=		ONNX_ROOT="${LOCALBASE}"
 ML_SUB_LIST_OFF=	ONNX_ROOT=""
 
-SUB_FILES=	gaffer.options pkg-message
+SUB_FILES=	fonts.conf gaffer.options pkg-message
 SUB_LIST=	CXX="${CXX}" \
 		CXXFLAGS="${CXXFLAGS}" \
 		LDFLAGS="${LDFLAGS}" \
@@ -103,7 +105,10 @@ SUB_LIST=	CXX="${CXX}" \
 # The icons are rendered by many Inkscape processes in parallel, which abort
 # with Gio::DBus::Error when they find a D-Bus session bus and hand their
 # work to each other, so keep them off it.
+# Inkscape also makes fontconfig update its cache, which root would write to
+# /var/db/fontconfig, so files/fonts.conf.in puts it in ${WRKDIR}.
 MAKE_ENV+=	DBUS_SESSION_BUS_ADDRESS=disabled: \
+		FONTCONFIG_FILE=${WRKDIR}/fonts.conf \
 		OSL_ROOT=${LOCALBASE}/share/openshadinglanguage \
 		PYTHONDONTWRITEBYTECODE=1 \
 		PYTHONUTF8=1
